@@ -2739,5 +2739,136 @@
   },
   "rule": 1,
   "held": true
+ },
+ "1322": {
+  "csm": {
+   "age": 4,
+   "v": 2,
+   "s": 0,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-27"
+  },
+  "rule": 1
+ },
+ "1323": {
+  "csm": {
+   "age": 11,
+   "v": 1,
+   "s": 1,
+   "l": 4,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-27"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1324": {
+  "csm": {
+   "age": 10,
+   "v": 1,
+   "s": 0,
+   "l": 2,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-27"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1325": {
+  "csm": {
+   "age": 3,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-27"
+  },
+  "rule": 1
+ },
+ "1326": {
+  "csm": {
+   "age": 3,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-27"
+  },
+  "rule": 1
+ },
+ "1327": {
+  "csm": {
+   "age": 3,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-27"
+  },
+  "rule": 1
+ },
+ "1328": {
+  "csm": {
+   "age": 5,
+   "v": 0,
+   "s": 0,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-27"
+  },
+  "rule": 1
+ },
+ "1329": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 1,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-27"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1330": {
+  "csm": {
+   "age": 12,
+   "v": 1,
+   "s": 2,
+   "l": 3,
+   "d": 2,
+   "src": "page",
+   "on": "2026-11-27"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1331": {
+  "csm": {
+   "age": 7,
+   "v": 2,
+   "s": 1,
+   "l": 2,
+   "d": 2,
+   "src": "page",
+   "on": "2026-11-27"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "The battle plays gunfire and mortar blasts for laughs",
+    "why": "Gunfire and explosions occur during the battle scene, alongside repeated kicks shown in the slapstick."
+   }
+  }
  }
 }
