@@ -777,3 +777,32 @@ Both phases passed the build, version stamp, data and guidance validators, and a
 [Titles PR](https://github.com/tokim25/movie-app-repo/pull/255) and [flags PR](https://github.com/tokim25/movie-app-repo/pull/256).
 
 Co-authored with ChatGPT.
+
+2026-11-28 (Draft Codex catalog batch) — Prepared 10 titles, nums 1322–1331.
+
+- 1322 Clifford's Really Big Movie (2004), CSM 4+, 73 min, Warner Bros.. Poster verified with TMDB fallback.
+- 1323 Coded Bias (2020), CSM 11+, 90 min, 7th Empire Media. Poster verified with TMDB fallback.
+- 1324 Confetti (2020), CSM 10+, 86 min, Dada Films. Poster verified with TMDB fallback.
+- 1325 Curious George: A Halloween Boo Fest (2013), CSM 3+, 57 min, Universal Pictures. Poster verified with TMDB fallback.
+- 1326 Curious George: A Very Monkey Christmas (2009), CSM 3+, 58 min, Universal Pictures. Poster verified with TMDB fallback.
+- 1327 Curious George: Cape Ahoy (2021), CSM 3+, 90 min, Universal Pictures. Poster verified with TMDB fallback.
+- 1328 Deep Sky (2023), CSM 5+, 40 min, IMAX. Poster verified with TMDB fallback.
+- 1329 Dracula (1931), CSM 10+, 75 min, Universal Pictures. Poster verified with TMDB fallback.
+- 1330 Drumline (2002), CSM 12+, 118 min, 20th Century Fox. Poster verified with TMDB fallback.
+- 1331 Duck Soup (1933), CSM 7+, 68 min, Paramount Pictures. Poster verified with TMDB fallback.
+
+- **Chris & Martina: The Final Set.** Editorial hold. CSM age 12, language 4, and extended footage of cancer treatment and discussion of a death from cancer.
+- **Curious George 3: Back to the Jungle.** Evidence hold. The cached review does not establish all four structured scores. Keep the missing score unknown.
+- **Dancing in Jaffa.** Editorial hold. The CSM 12+ review describes military police grappling with protesters, sustained regional tension, and children and adults discussing the deaths of relatives.
+- **Dolores.** CSM 11+, with actual footage of police clubbing protesters and the bloody aftermath of a fatal shooting. Hold the title for family-catalog review.
+- **Dr. Dolittle 3.** Runtime hold. Cached CSM gives 98 minutes, Disney+ lists 95, and TMDB lists 93. Find the runtime for the intended release before stamping the source.
+
+The backlog has 1,378 unchecked candidates.
+
+This backlog-only run made zero source requests. The 10 title reviews and runtime evidence came from the saved Common Sense Media reviews. All 10 posters use verified TMDB images.
+
+The bundle, data version, catalog and guidance validators, and all 21 unit tests passed. Chromium reported 314 first-pass, 2 passed on retry, and 1 failed. The decade-rail drag failed to focus the 1990s heading. The focused test passed four times each on clean master and the Batch 9 parent and failed four times on this batch.
+
+[Draft titles PR](https://github.com/tokim25/movie-app-repo/pull/257). The flags PR is pending while the browser failure blocks the titles.
+
+Co-authored with ChatGPT.
