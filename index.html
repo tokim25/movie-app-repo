@@ -8556,11 +8556,18 @@ function loadNextShelfPage(focusNew){
   const totalPages = Math.max(1, Math.ceil(lastVisibleOrder.length / LIST_PAGE_SIZE));
   if(listPage >= totalPages) return -1;
   const firstNew = listPage * LIST_PAGE_SIZE;
+  const active = document.activeElement;
+  let jumpTarget;
+  if(!focusNew && listEl.contains(active)){
+    if(active.matches('.chapterHead')) jumpTarget = `#${active.id}`;
+    else if(active.matches('.rowMain')) jumpTarget = `.rowMain[data-idx="${active.dataset.idx}"]`;
+  }
   listPage += 1;
   render();
-  // A manual load carries keyboard and screen-reader users to the first
-  // new title. Automatic loading never moves focus or scroll position.
+  // Manual paging advances focus. Automatic paging recreates existing jump
+  // targets, so restore focus to the same heading or title without scrolling.
   if(focusNew) focusShelfRow(firstNew);
+  else if(jumpTarget) listEl.querySelector(jumpTarget)?.focus({ preventScroll:true });
   return firstNew;
 }
 
