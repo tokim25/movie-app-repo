@@ -705,3 +705,39 @@ The flags derivation and its own build, validators, and 21 unit tests also passe
 Pull requests: [titles PR](https://github.com/tokim25/movie-app-repo/pull/250) and [flags PR](https://github.com/tokim25/movie-app-repo/pull/251).
 
 Co-authored with ChatGPT.
+
+2026-11-28 (Codex catalog batch) — Added 15 titles, nums 1292–1306.
+
+- 1292 A Mile in His Shoes (2011), CSM 8+, 91 min, Vivendi Entertainment. Poster verified with TMDB fallback.
+- 1293 A Place at the Table (2012), CSM 9+, 84 min, Magnolia Pictures. Poster verified with TMDB fallback.
+- 1294 A Ripple of Hope (2008), CSM 10+, 54 min, PBS. Poster verified with TMDB fallback.
+- 1295 African Cats (2011), CSM 6+, 90 min, Disneynature. Poster verified with TMDB fallback.
+- 1296 Alien Xmas (2020), CSM 6+, 42 min, Netflix. Poster verified with TMDB fallback.
+- 1297 An American Girl: McKenna Shoots for the Stars (2012), CSM 6+, 94 min, Universal Pictures. Poster verified with TMDB fallback.
+- 1298 Apollo 13: Survival (2024), CSM 10+, 98 min, Netflix. Poster verified with TMDB fallback.
+- 1299 Back from the Brink: Saved from Extinction (2019), CSM 6+, 39 min, AGBO. Poster verified with TMDB fallback.
+- 1300 Ballerina (2006), CSM 9+, 77 min, First Run Features. Poster verified with TMDB fallback.
+- 1301 Banjo the Woodpile Cat (1979), CSM 5+, 28 min, Don Bluth Productions. Poster verified with TMDB fallback.
+- 1302 Barbara Lee: Speaking Truth to Power (2021), CSM 10+, 83 min, Greenwich Entertainment. Poster verified with TMDB fallback.
+- 1303 Barbie and the Secret Door (2014), CSM 5+, 81 min, Mattel Television. Poster verified with TMDB fallback.
+- 1304 Barbie & Chelsea: The Lost Birthday (2021), CSM 5+, 60 min, Mattel Television. Poster verified with TMDB fallback.
+- 1305 Barbie & Her Sisters in a Puppy Chase (2016), CSM 4+, 75 min, Mattel Television. Poster verified with TMDB fallback.
+- 1306 Barbie in a Mermaid Tale (2010), CSM 5+, 75 min, Mattel Television. Poster verified with TMDB fallback.
+
+- **The Snowy Day.** CSM gives 59 minutes and Karrot, the producer, gives 38. Wikipedia has no exact film infobox.
+- **Wallace & Gromit: Vengeance Most Fowl.** The existing franchise entry uses DreamWorks. This film’s different production credit needs a studio choice.
+- **What Rhymes with Reason.** The film depicts injuries and discusses suicidal thoughts.
+- **13 Going on 30.** CSM 11+ with recurring sexual references and an underage drinking storyline.
+- **A Call to Spy.** CSM 12+ with both violence and substance use scored 4.
+- **A Shine of Rainbows.** The cached CSM review gives 111 minutes. REEL CANADA lists 101 and Australian Classification lists 103 for its home-video cut. Confirm the reviewed version.
+- **Barbie Fairytopia: Mermaidia.** The cached CSM review gives 85 minutes. BBFC lists a 74:34 feature and separately lists 10:32 of extras. Confirm which runtime corresponds to the reviewed feature.
+
+The backlog has 1,403 unchecked candidates.
+
+This backlog-only run made zero source requests. Title reviews and runtimes came from the saved Common Sense Media evidence. All 15 posters use individually verified TMDB images.
+
+Both phases passed the build, version stamp, data and guidance validators, and all 21 unit tests. Chromium reported 315 first-pass, 2 passed on retry, 0 skipped, and 0 failed for titles and 317 first-pass, 0 passed on retry, 0 skipped, and 0 failed for flags.
+
+[Titles PR](https://github.com/tokim25/movie-app-repo/pull/253) and [flags PR](https://github.com/tokim25/movie-app-repo/pull/254).
+
+Co-authored with ChatGPT.
