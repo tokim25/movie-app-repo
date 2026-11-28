@@ -741,3 +741,39 @@ Both phases passed the build, version stamp, data and guidance validators, and a
 [Titles PR](https://github.com/tokim25/movie-app-repo/pull/253) and [flags PR](https://github.com/tokim25/movie-app-repo/pull/254).
 
 Co-authored with ChatGPT.
+
+2026-11-28 (Codex catalog batch) — Added 15 titles, nums 1307–1321.
+
+- 1307 Barbie in a Mermaid Tale 2 (2012), CSM 5+, 74 min, Mattel Television. Poster verified with TMDB fallback.
+- 1308 Benny and Joon (1993), CSM 11+, 98 min, MGM. Poster verified with TMDB fallback.
+- 1309 Beyoncé Bowl (2024), CSM 10+, 13 min, Netflix. Poster verified with TMDB fallback.
+- 1310 Bill & Ted's Excellent Adventure (1989), CSM 10+, 90 min, Orion Pictures. Poster verified with TMDB fallback.
+- 1311 Blackpink: The Movie (2021), CSM 10+, 100 min, Trafalgar Releasing. Poster verified with TMDB fallback.
+- 1312 Blink (2024), CSM 8+, 84 min, National Geographic. Poster verified with TMDB fallback.
+- 1313 Bluey's Big Play (2026), CSM 4+, 49 min, BBC Studios. Poster verified with TMDB fallback.
+- 1314 Boathouse Detectives (2010), CSM 7+, 85 min, MTI Home Video. Poster verified with TMDB fallback.
+- 1315 Brian's Song (1971), CSM 10+, 74 min, Sony Pictures. Poster verified with TMDB fallback.
+- 1316 Buena Vista Social Club (1999), CSM 10+, 105 min, Artisan Entertainment. Poster verified with TMDB fallback.
+- 1317 Bye Bye Barry (2023), CSM 10+, 92 min, Amazon Studios. Poster verified with TMDB fallback.
+- 1318 Camp Cool Kids (2017), CSM 8+, 104 min, Vision Films. Poster verified with TMDB fallback.
+- 1319 Cats & Dogs 3: Paws Unite (2020), CSM 5+, 84 min, Warner Bros.. Poster verified with TMDB fallback.
+- 1320 Chariots of Fire (1981), CSM 11+, 124 min, Warner Bros.. Poster verified with TMDB fallback.
+- 1321 Chicken for Linda! (2023), CSM 10+, 76 min, GKIDS. Poster verified with TMDB fallback.
+
+- **Believe in Me.** The saved review labels violence, romance and language “Not present” even though those sections describe depicted fights and kissing and identify profanity. Resolve the conflicting score evidence before approval.
+- **Belle and Sebastian.** Cached CSM and the TMDB snapshot list 104 minutes. Unifrance and the U.S. distributor press kit list 98 minutes. Confirm the cut.
+- **Betty & Coretta.** The review describes a depicted assassination with blood, police beatings, and a fatal house fire. Hold for an editorial decision about whether it fits this family catalog.
+- **Bill & Ted Face the Music.** Cached CSM lists 78 minutes, while MGM lists 92. Hold until a matching runtime source is verified.
+- **Breakthrough.** CSM’s violence and scariness score is 4. The film depicts a frightening near drowning and sustained distress about a child’s survival.
+- **Casablanca.** Multiple depicted killings and implied sexual coercion warrant an editorial decision for the family catalog.
+- **Catherine Called Birdy.** CSM rated violence and romance 4, including stillbirth, corporal punishment, and a bloody sword wound.
+
+The backlog has 1,388 unchecked candidates.
+
+This backlog-only run made zero source requests. Title reviews and runtimes came from the saved Common Sense Media evidence. All 15 posters use individually verified TMDB images.
+
+Both phases passed the build, version stamp, data and guidance validators, and all 21 unit tests. Chromium reported 317 first-pass, 0 passed on retry, 0 skipped, and 0 failed for titles and 317 first-pass, 0 passed on retry, 0 skipped, and 0 failed for flags.
+
+[Titles PR](https://github.com/tokim25/movie-app-repo/pull/255) and [flags PR](https://github.com/tokim25/movie-app-repo/pull/256).
+
+Co-authored with ChatGPT.
