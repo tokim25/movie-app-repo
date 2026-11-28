@@ -133,3 +133,18 @@ test('nearing the end automatically loads the next 50 without moving focus', asy
   await expect(page.locator('#list > li.row')).toHaveCount(100);
   await expect(page.locator('#search')).toBeFocused();
 });
+
+
+test('automatic pagination keeps focus on a recreated decade heading', async ({ page }) => {
+  await page.goto('/');
+  await setupSampleFamily(page);
+  await page.locator('#tabBrowse').click();
+  await expect(page.locator('#list > li.row')).toHaveCount(50);
+
+  const heading = page.locator('#list .chapterHead').first();
+  await heading.focus();
+  await page.locator('#listPagination').scrollIntoViewIfNeeded();
+
+  await expect(page.locator('#list > li.row')).toHaveCount(100);
+  await expect(heading).toBeFocused();
+});
