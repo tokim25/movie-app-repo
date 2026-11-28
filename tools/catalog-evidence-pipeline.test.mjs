@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
-import { readEvidence, readJson, repoRoot, writeJson } from './catalog-evidence.mjs';
+import { git, pendingQueue, readEvidence, readJson, repoRoot, writeEvidence, writeJson } from './catalog-evidence.mjs';
 import { extractWikipediaFilm, hasVerifiedImageHeaders } from './enrich-catalog-candidates.mjs';
 
 const slug = 'tiny-sky-catalog-fixture';
@@ -152,8 +152,49 @@ ${tmdbPoster.u}
   const titlesPr = fs.readFileSync(path.join(reports, 'titles-pr.md'), 'utf8');
   assert.match(titlesPr, /Full build and validation are pending/);
   assert.match(titlesPr, /Yes \(TMDB fallback\)/);
+  assert.match(titlesPr, /New-release scan used 0 requests\. Fixture only\./);
   assert.equal(readJson(path.join(reports, 'batch-identities.json')).titles[0].srcUrl, review);
   const flags = tool('run-catalog-batch.mjs', ['flags', '--output', reports, '--titles-pr', 'https://github.com/example/fixture/pull/1']);
   assert.equal(flags.status, 1);
   assert.match(fs.readFileSync(path.join(reports, 'flags-pr.md'), 'utf8'), /Titles and flags disagree/);
+});
+
+test('a backlog selection produces a reviewed manifest without a new-release scan', t => {
+  const directory = fixture(t);
+  const revision = git('rev-parse', 'HEAD');
+  const queue = pendingQueue(JSON.parse(git('show', `${revision}:tools/csm-sweep-queue.json`)));
+  const [backlogSlug] = queue.unchecked.keys();
+  const cache = path.join(directory, 'cache');
+  const selection = path.join(directory, 'selection.json');
+  const packet = path.join(directory, 'packet.json');
+  const decisions = path.join(directory, 'decisions.json');
+  const manifest = path.join(directory, 'manifest.json');
+  const baseSelection = { date: '2026-01-12', entries: [{ slug: backlogSlug }] };
+  writeEvidence(cache, backlogSlug, 'screen', { revision, row: {
+    status: 'editorial-candidate', type: 'Movie', title, rating: 'PG', age: 7, studio: 'Netflix',
+    url: `https://www.commonsensemedia.org/movie-reviews/${backlogSlug}`, fetchedAt: '2026-01-11T00:00:00Z',
+    scores: { violence: 1, sex: 0, language: 0, drugs: 0 }, release: { theatrical: 'January 5, 2006' }
+  } });
+  writeEvidence(cache, backlogSlug, 'wikipedia', {
+    status: 'complete', pageTitle: title, year: 2006, runtimeMinutes: 97, studios: ['Netflix']
+  });
+  const editorial = ['--ref', 'HEAD', '--cache', cache, '--selection', selection];
+  const pack = ['pack', ...editorial, '--output', packet];
+
+  writeJson(selection, { ...baseSelection, releaseScan: { checkedAt: baseSelection.date, requestsUsed: 16, note: 'Over budget.' } });
+  assert.match(tool('catalog-editorial-packet.mjs', pack).stderr, /When supplied, releaseScan needs/);
+
+  writeJson(selection, baseSelection);
+  passed(tool('catalog-editorial-packet.mjs', pack));
+  const data = readJson(packet);
+  assert.equal(Object.hasOwn(data, 'releaseScan'), false);
+  writeJson(decisions, [{
+    slug: backlogSlug, evidenceId: data.entries[0].evidenceId, action: 'approve', reviewed: true,
+    full: 'Two sisters draw a map of the stars.', genre: ['Animation']
+  }]);
+  passed(tool('catalog-editorial-packet.mjs', ['manifest', ...editorial, '--output', manifest, '--decisions', decisions]));
+  const reviewed = readJson(manifest);
+  assert.equal(Object.hasOwn(reviewed, 'releaseScan'), false);
+  assert.equal(reviewed.entries[0].slug, backlogSlug);
+  assert.equal(reviewed.entries[0].newRelease, undefined);
 });
