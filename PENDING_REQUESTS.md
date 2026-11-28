@@ -778,7 +778,7 @@ Both phases passed the build, version stamp, data and guidance validators, and a
 
 Co-authored with ChatGPT.
 
-2026-11-28 (Draft Codex catalog batch) — Prepared 10 titles, nums 1322–1331.
+2026-11-28 (Codex catalog batch) — Added 10 titles, nums 1322–1331.
 
 - 1322 Clifford's Really Big Movie (2004), CSM 4+, 73 min, Warner Bros.. Poster verified with TMDB fallback.
 - 1323 Coded Bias (2020), CSM 11+, 90 min, 7th Empire Media. Poster verified with TMDB fallback.
@@ -801,8 +801,8 @@ The backlog has 1,378 unchecked candidates.
 
 This backlog-only run made zero source requests. The 10 title reviews and runtime evidence came from the saved Common Sense Media reviews. All 10 posters use verified TMDB images.
 
-The bundle, data version, catalog and guidance validators, and all 21 unit tests passed. Chromium reported 314 first-pass, 2 passed on retry, and 1 failed. The decade-rail drag failed to focus the 1990s heading. The focused test passed four times each on clean master and the Batch 9 parent and failed four times on this batch.
+The initial check found a decade-rail focus regression. The [separate Shelf fix](https://github.com/tokim25/movie-app-repo/pull/258) restored focus during automatic pagination. Both catalog phases passed the bundle, data version, catalog and guidance validators, 21 unit tests, and all 318 browser tests after the fix.
 
-[Draft titles PR](https://github.com/tokim25/movie-app-repo/pull/257). The flags PR is pending while the browser failure blocks the titles.
+[Titles PR](https://github.com/tokim25/movie-app-repo/pull/257) and [flags PR](https://github.com/tokim25/movie-app-repo/pull/259).
 
 Co-authored with ChatGPT.
