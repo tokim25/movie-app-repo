@@ -223,4 +223,5 @@ const MOVIE_PREREQUISITES = Object.freeze({
   1134: 13, // Zootopia 2 (2025) <- Zootopia (2016)
   1239: 412, // Freakier Friday (2025) <- Freaky Friday (2003)
   1241: 645, // Ice Age: The Meltdown (2006) <- Ice Age (2002)
+  1307: 1306, // Barbie in a Mermaid Tale 2 (2012) <- Barbie in a Mermaid Tale (2010)
 });
