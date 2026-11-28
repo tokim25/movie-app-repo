@@ -69,10 +69,12 @@ function issuesFor(row, wiki, facts) {
 function loadSelection(file, cache, revision) {
   const input = readJson(file);
   const { date, releaseScan, entries, skips = [] } = input;
-  if (!today(date) || releaseScan?.checkedAt !== date || !requiredText(releaseScan.note) ||
-      !Number.isInteger(releaseScan.requestsUsed) || releaseScan.requestsUsed < 0 || releaseScan.requestsUsed > 15 ||
-      !Array.isArray(entries) || !entries.length || entries.length > 15 || !Array.isArray(skips)) {
-    throw new Error('Selection needs a date, a same-day new-release check with its note and request count, and 1–15 entries.');
+  if (!today(date) || !Array.isArray(entries) || !entries.length || entries.length > 15 || !Array.isArray(skips)) {
+    throw new Error('Selection needs a date and 1–15 entries. Skips must be an array when supplied.');
+  }
+  if (releaseScan !== undefined && (releaseScan?.checkedAt !== date || !requiredText(releaseScan.note) ||
+      !Number.isInteger(releaseScan.requestsUsed) || releaseScan.requestsUsed < 0 || releaseScan.requestsUsed > 15)) {
+    throw new Error('When supplied, releaseScan needs the batch date, a note, and a request count from 0 to 15.');
   }
   const { resolved, unchecked } = pendingQueue(JSON.parse(git('show', `${revision}:tools/csm-sweep-queue.json`)));
   const queueOrder = new Map([...unchecked.keys()].map((slug, index) => [slug, index]));
@@ -107,7 +109,12 @@ function loadSelection(file, cache, revision) {
     const reason = row.status === 'duplicate' ? `Already cataloged as ${row.title} (#${row.num}) with the same CSM review.` : `${row.reason} Source: ${row.url}`;
     return { slug, reason };
   });
-  return { date, releaseScan: { checkedAt: date, url: sourceURL, note: releaseScan.note.trim(), requestsUsed: releaseScan.requestsUsed }, records, skipped };
+  return {
+    date,
+    releaseScan: releaseScan && { checkedAt: date, url: sourceURL, note: releaseScan.note.trim(), requestsUsed: releaseScan.requestsUsed },
+    records,
+    skipped
+  };
 }
 
 function pack(selection, revision) {

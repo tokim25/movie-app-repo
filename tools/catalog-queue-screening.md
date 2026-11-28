@@ -1,6 +1,6 @@
 # Catalog queue screening
 
-The screener collects evidence in windows of 100 entries by default. Follow the catalog batch guide when preparing a release, including the new-release check, the 15-title limit, and the two PRs. [Catalog batch guide](../docs/codex-catalog-batch.md)
+The screener collects evidence in windows of 100 entries by default. Follow the catalog batch guide when preparing a release, including the 15-title limit and the two PRs. [Catalog batch guide](../docs/codex-catalog-batch.md)
 
 ```sh
 git fetch origin master
@@ -39,12 +39,11 @@ The pipeline collects source evidence once, prepares a small editorial packet, t
 
 ### Screen and enrich the next titles
 
-1. Fetch current `master` and check for overlapping catalog PRs. Check the CSM new-release list first as described in the batch guide. For shortlisted release slugs, use the same guarded review parser with `--release-slug` once per slug. Set `--request-budget` to what remains after the list and any other CSM release lookups. The budget includes redirects. Backlog scanning for the batch follows the release check.
-2. Take the remaining candidates in queue order from screening. `--held SLUG --hold-reason REASON` records a hold in the evidence cache. `--clear-hold SLUG` clears it for reconsideration. Rerun screening against fresh `master` after upstream changes. The scanner recalculates eligibility and matches using locally cached evidence.
+1. Fetch current `master` and check for overlapping catalog PRs. Start with the backlog unless you choose to run the optional new-release scan in the batch guide. For shortlisted releases, use the guarded review parser with `--release-slug` once per slug. Set `--request-budget` to what remains after the list and any other CSM release lookups, including redirects.
+2. Take backlog candidates in queue order from screening. `--held SLUG --hold-reason REASON` records a hold in the evidence cache. `--clear-hold SLUG` clears it for reconsideration. Rerun screening against fresh `master` after upstream changes. The scanner recalculates eligibility and matches using locally cached evidence.
 3. Nominate only the next batch for Wikipedia. In `nominations.json`, supply an array of objects such as `{"slug":"example-film","wikipediaTitle":"Example Film"}`. Include `year` when the CSM release information has no unique year. The tool checks the film title and year against the infobox before accepting metadata. An ambiguous page gets `needs-review`. If the article has no usable infobox image, the result records that finding.
 
 ```sh
-node tools/screen-catalog-queue.mjs --release-slug example-film --request-budget 10
 node tools/screen-catalog-queue.mjs --limit 100
 node tools/enrich-catalog-candidates.mjs --input nominations.json
 ```
@@ -53,7 +52,7 @@ The cache stores stage receipts under `evidence/<slug>/`, alongside raw reviews 
 
 ### Send the editorial work as a compact packet
 
-Create `selection.json` with the batch `date`, `releaseScan` containing `checkedAt`, `requestsUsed`, and a short `note`, and `entries` containing `{slug, newRelease?}`. Put confirmed new releases first and then backlog entries in queue order, with at most 15 selected titles. An optional `skips` array records specifically selected, freshly screened exact duplicates or deterministic ineligible results. Possible matches stay in review.
+Create `selection.json` with the batch `date` and 1–15 `entries` containing `{slug, newRelease?}`. Put backlog entries in queue order. If you include confirmed new releases, mark them with `newRelease: true` and put them before the backlog entries. If you ran a scan on the batch date, you can report it with `releaseScan` containing `checkedAt`, `requestsUsed`, and a short `note`. An optional `skips` array records specifically selected, freshly screened exact duplicates or deterministic ineligible results. Possible matches stay in review.
 
 ```sh
 node tools/catalog-editorial-packet.mjs pack --selection selection.json --output editorial.json
