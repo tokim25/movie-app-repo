@@ -103,7 +103,7 @@ const MOVIE_LISTS = Object.freeze([
     copy: 'Friendly ghosts and goofy monsters.',
     blurb: 'Pumpkins, friendly ghosts and goofy monsters for October.',
     season: { from: '10-01', to: '10-31' },
-    pins: [1139, 1146, 929, 1103, 1104, 1106, 142, 143, 202, 213, 1094, 1098, 1099, 209, 216, 139, 626, 642, 87, 1109, 1110, 1028, 1029, 594, 475, 1191, 1262, 1269, 1325]
+    pins: [1139, 1146, 929, 1103, 1104, 1106, 142, 143, 202, 213, 1094, 1098, 1099, 209, 216, 139, 626, 642, 87, 1109, 1110, 1028, 1029, 594, 475, 1191, 1262, 1269, 1325, 1334]
   },
   {
     // Sits after Spooky so Spooky comes first on Tonight through October 31.
@@ -123,7 +123,7 @@ const MOVIE_LISTS = Object.freeze([
     copy: 'Sandlots, big leagues, one good dog.',
     blurb: 'Sandlots, big leagues and one very good dog, for baseball season.',
     season: { from: '03-20', to: '10-31' },
-    pins: [71, 1067, 391, 410, 445, 583, 196, 1205, 1232, 1291, 1292]
+    pins: [71, 1067, 391, 410, 445, 583, 196, 1205, 1232, 1291, 1292, 1339, 1345]
   },
   {
     id: 'nothing-but-net',
@@ -222,7 +222,7 @@ const MOVIE_LISTS = Object.freeze([
     name: 'Sibling teams',
     copy: 'Built-in teammates, occasional rivals.',
     blurb: 'Brothers and sisters who squabble, solve problems and show up for one another.',
-    pins: [103, 305, 35, 292, 489, 11, 53, 294, 1184, 1191, 1221, 1226, 1304, 1305, 1313, 1318]
+    pins: [103, 305, 35, 292, 489, 11, 53, 294, 1184, 1191, 1221, 1226, 1304, 1305, 1313, 1318, 1332]
   },
   {
     id: 'girls-lead-the-way',
@@ -230,7 +230,7 @@ const MOVIE_LISTS = Object.freeze([
     name: 'Girls lead the way',
     copy: 'Brave choices and big ideas.',
     blurb: 'Girls taking the lead with courage, curiosity and their own point of view.',
-    pins: [303, 286, 48, 491, 118, 125, 80, 104, 650, 93, 1184, 1185, 1194, 1195, 1198, 1200, 1208, 1213, 1214, 1218, 1219, 1220, 1224, 1226, 1231, 1235, 1237, 1239, 1246, 1254, 1255, 1256, 1258, 1260, 1261, 1263, 1271, 1283, 1289, 1303, 1304, 1306, 1307, 1321]
+    pins: [303, 286, 48, 491, 118, 125, 80, 104, 650, 93, 1184, 1185, 1194, 1195, 1198, 1200, 1208, 1213, 1214, 1218, 1219, 1220, 1224, 1226, 1231, 1235, 1237, 1239, 1246, 1254, 1255, 1256, 1258, 1260, 1261, 1263, 1271, 1283, 1289, 1303, 1304, 1306, 1307, 1321, 1334, 1335, 1337, 1338]
   },
   {
     id: 'food-family-and-the-table',
@@ -246,14 +246,14 @@ const MOVIE_LISTS = Object.freeze([
     name: 'Inventors and problem-solvers',
     copy: 'Tinker, test, fail, try again.',
     blurb: 'Curious kids and grown-ups who build, experiment and find another way through.',
-    pins: [302, 297, 397, 382, 548, 646, 109, 93, 78, 53, 1189, 1196, 1202, 1204, 1207, 1217, 1222, 1224, 1246, 1272, 1277, 1285, 1298, 1299, 1314, 1323, 1328]
+    pins: [302, 297, 397, 382, 548, 646, 109, 93, 78, 53, 1189, 1196, 1202, 1204, 1207, 1217, 1222, 1224, 1246, 1272, 1277, 1285, 1298, 1299, 1314, 1323, 1328, 1346]
   },
   {
     id: 'around-the-world',
     name: 'Around the world',
     copy: 'A passport full of stories.',
     blurb: 'Family stories and adventures rooted in places and cultures around the world.',
-    pins: [1, 111, 657, 637, 63, 80, 78, 72, 655, 1158, 104, 1193, 1194, 1205, 1210, 1215, 1221, 1230, 1231, 1236, 1244, 1254, 1270, 1279, 1312, 1316]
+    pins: [1, 111, 657, 637, 63, 80, 78, 72, 655, 1158, 104, 1193, 1194, 1205, 1210, 1215, 1221, 1230, 1231, 1236, 1244, 1254, 1270, 1279, 1312, 1316, 1344]
   },
   {
     id: 'good-teammates',
@@ -268,7 +268,7 @@ const MOVIE_LISTS = Object.freeze([
     name: 'Underdogs who never quit',
     copy: 'Long shots who keep on going.',
     blurb: 'Long shots who keep going when nobody expects them to.',
-    pins: [1119, 523, 488, 1080, 1085, 435, 387, 1067, 410, 420, 414, 664, 571, 991, 96, 448, 445, 90, 424, 132, 1196, 1199, 1207, 1218, 1222, 1227, 1231, 1232, 1250, 1252, 1255, 1258, 1260, 1267, 1286, 1287, 1288, 1318, 1320]
+    pins: [1119, 523, 488, 1080, 1085, 435, 387, 1067, 410, 420, 414, 664, 571, 991, 96, 448, 445, 90, 424, 132, 1196, 1199, 1207, 1218, 1222, 1227, 1231, 1232, 1250, 1252, 1255, 1258, 1260, 1267, 1286, 1287, 1288, 1318, 1320, 1339]
   },
   {
     id: 'eighties',
@@ -276,7 +276,7 @@ const MOVIE_LISTS = Object.freeze([
     name: 'What Mom & Dad watched: the ’80s',
     copy: 'The ones you wore out on tape.',
     blurb: 'The movies a lot of parents grew up on.',
-    pins: [36, 70, 88, 114, 119, 1, 621, 617, 279, 382, 379, 901, 872, 840, 841, 912, 913, 104, 866, 129, 1059, 90, 902, 906, 876, 1310, 1320]
+    pins: [36, 70, 88, 114, 119, 1, 621, 617, 279, 382, 379, 901, 872, 840, 841, 912, 913, 104, 866, 129, 1059, 90, 902, 906, 876, 1310, 1320, 1345]
   },
   {
     id: 'nineties',
@@ -284,7 +284,7 @@ const MOVIE_LISTS = Object.freeze([
     name: 'What Mom & Dad watched: the ’90s',
     copy: 'Big musicals and the first Toy Story.',
     blurb: 'Nineties classics, from Disney musicals to the Sandlot.',
-    pins: [101, 281, 282, 4, 286, 110, 389, 116, 118, 1066, 71, 387, 1067, 596, 115, 624, 626, 929, 395, 397, 869, 606, 605, 594, 599, 602, 881, 1203, 1207, 1222, 1257, 1263, 1291]
+    pins: [101, 281, 282, 4, 286, 110, 389, 116, 118, 1066, 71, 387, 1067, 596, 115, 624, 626, 929, 395, 397, 869, 606, 605, 594, 599, 602, 881, 1203, 1207, 1222, 1257, 1263, 1291, 1338, 1342]
   },
   {
     id: 'summer-break',
@@ -292,7 +292,7 @@ const MOVIE_LISTS = Object.freeze([
     copy: 'Beaches, camps and long, lazy days.',
     blurb: 'Beaches, camps, road trips and long summer days.',
     season: { from: '06-01', to: '08-31' },
-    pins: [12, 1, 9, 71, 632, 1105, 292, 303, 1119, 606, 150, 156, 603, 578, 654, 407, 227, 561, 1091, 1077, 1126, 92, 1240, 1318, 1327]
+    pins: [12, 1, 9, 71, 632, 1105, 292, 303, 1119, 606, 150, 156, 603, 578, 654, 407, 227, 561, 1091, 1077, 1126, 92, 1240, 1318, 1327, 1341]
   },
   {
     id: 'back-to-school',
@@ -322,7 +322,7 @@ const MOVIE_LISTS = Object.freeze([
     name: 'Read the book first',
     copy: 'Read it at bedtime, watch it Friday.',
     blurb: 'Films of children’s books, from picture books to chapter books, to read before you watch.',
-    pins: [1132, 1144, 1018, 1071, 6, 5, 641, 994, 396, 113, 67, 118, 116, 542, 1010, 974, 531, 74, 47, 14, 39, 870, 92, 425, 98, 57, 105, 1014, 1016, 1017, 1021, 70, 30, 1190, 1194, 1206, 1207, 1224, 1248, 1258, 1268, 1270, 1271, 1274, 1280]
+    pins: [1132, 1144, 1018, 1071, 6, 5, 641, 994, 396, 113, 67, 118, 116, 542, 1010, 974, 531, 74, 47, 14, 39, 870, 92, 425, 98, 57, 105, 1014, 1016, 1017, 1021, 70, 30, 1190, 1194, 1206, 1207, 1224, 1248, 1258, 1268, 1270, 1271, 1274, 1280, 1334, 1336, 1337]
   },
   {
     id: 'award-winners',
@@ -353,14 +353,14 @@ const MOVIE_LISTS = Object.freeze([
     name: 'Real-life adventures',
     copy: 'Penguins, polar bears, true stories.',
     blurb: 'True stories and nature documentaries, from penguins and polar bears to a girl who hunts with an eagle.',
-    pins: [21, 471, 470, 446, 455, 478, 16, 17, 66, 61, 63, 58, 86, 85, 60, 83, 1186, 1188, 1194, 1195, 1196, 1197, 1198, 1200, 1204, 1205, 1207, 1210, 1213, 1219, 1220, 1222, 1225, 1227, 1235, 1238, 1243, 1244, 1247, 1251, 1253, 1256, 1259, 1263, 1267, 1272, 1276, 1277, 1279, 1281, 1282, 1283, 1287, 1290, 1295, 1298, 1299, 1312, 1315, 1316, 1317, 1320, 1328]
+    pins: [21, 471, 470, 446, 455, 478, 16, 17, 66, 61, 63, 58, 86, 85, 60, 83, 1186, 1188, 1194, 1195, 1196, 1197, 1198, 1200, 1204, 1205, 1207, 1210, 1213, 1219, 1220, 1222, 1225, 1227, 1235, 1238, 1243, 1244, 1247, 1251, 1253, 1256, 1259, 1263, 1267, 1272, 1276, 1277, 1279, 1281, 1282, 1283, 1287, 1290, 1295, 1298, 1299, 1312, 1315, 1316, 1317, 1320, 1328, 1333, 1340, 1346]
   },
   {
     id: 'sing-along-musicals',
     name: 'Sing-along musicals',
     copy: 'Songs you will hum all week.',
     blurb: 'Big, hummable songs the whole family ends up singing, from Disney favorites to the classic stage musicals.',
-    pins: [270, 101, 103, 300, 286, 19, 29, 30, 282, 279, 303, 11, 67, 612, 28, 615, 299, 285, 353, 1001, 1037, 385, 1201, 1206, 1215, 1216, 1229, 1242, 1246, 1268, 1271, 1278, 1303]
+    pins: [270, 101, 103, 300, 286, 19, 29, 30, 282, 279, 303, 11, 67, 612, 28, 615, 299, 285, 353, 1001, 1037, 385, 1201, 1206, 1215, 1216, 1229, 1242, 1246, 1268, 1271, 1278, 1303, 1344]
   }
 ]);
 

@@ -8472,7 +8472,22 @@
   "deep-sky",
   "dracula",
   "drumline",
-  "duck-soup"
+  "duck-soup",
+  "dw-and-the-beastly-birthday",
+  "earth",
+  "elli-and-her-monster-team",
+  "elvis-the-pig",
+  "emma-0",
+  "ernest-and-celestine-a-trip-to-gibberitia",
+  "ever-after",
+  "everyones-hero",
+  "faith-of-angels",
+  "family-camp",
+  "father-of-the-bride",
+  "father-of-the-bride-1950",
+  "fiddler-on-the-roof",
+  "field-of-dreams",
+  "fight-for-space"
  ],
  "skipped": [
   {
@@ -8786,6 +8801,22 @@
   {
    "slug": "a-haunting-in-venice",
    "reason": "CSM age above 12."
+  },
+  {
+   "slug": "elvis",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/elvis"
+  },
+  {
+   "slug": "flamin-hot",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/flamin-hot"
+  },
+  {
+   "slug": "goldfinger",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/goldfinger"
+  },
+  {
+   "slug": "greyhound",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/greyhound"
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",
