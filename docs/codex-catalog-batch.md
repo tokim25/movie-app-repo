@@ -43,11 +43,10 @@ Hold a borderline title for tokim25 instead of adding it: list it in the log and
 ## Order of work in each run
 
 1. **Sync.** `git fetch origin` and branch from the current `origin/master`. Check the open pull requests that touch any `data-*.js` file. If one adds titles, wait or build on top of it, and never reuse its `num` values.
-2. **New releases first.** Look for family films, TV movies and specials released in the last 14 days, or opening this week. Start with CSM's list at `https://www.commonsensemedia.org/lists/new-kids-movies`. Read each candidate's CSM page and add the ones that qualify with `addedVia: "discovery"`. Spend at most about 15 CSM requests on this step.
-3. **Then the backlog.** Fill the rest of the 15 from `tools/csm-sweep-queue.json` (below) with `addedVia: "discovery"`.
-4. **Write every file** for each title (the checklist below), then build and validate.
-5. **Open the titles PR**, then the **flags PR**.
-6. **Log the run** in `PENDING_REQUESTS.md` and update the queue (both go in the titles PR).
+2. **Select up to 15 titles.** Start with the unchecked entries in `tools/csm-sweep-queue.json` (below) in queue order. A new-release scan is optional. If you choose to scan, start with [CSM's new kids movies list](https://www.commonsensemedia.org/lists/new-kids-movies), spend up to 15 CSM requests, and put any confirmed releases from the last 14 days before the backlog entries. Use `addedVia: "discovery"` for the whole batch.
+3. **Write every file** for each title (the checklist below), then build and validate.
+4. **Open the titles PR**, then the **flags PR**.
+5. **Log the run** in `PENDING_REQUESTS.md` and update the queue (both go in the titles PR).
 
 A Claude weekly run also adds new releases on Thursdays. That is why step 1 matters: re-fetch `origin/master` right before you push, and if a title or `num` you used has landed there in the meantime, drop the duplicate or renumber yours.
 
