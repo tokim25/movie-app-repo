@@ -806,3 +806,39 @@ The initial check found a decade-rail focus regression. The [separate Shelf fix]
 [Titles PR](https://github.com/tokim25/movie-app-repo/pull/257) and [flags PR](https://github.com/tokim25/movie-app-repo/pull/259).
 
 Co-authored with ChatGPT.
+
+2026-11-28 (Codex catalog batch) — Added 15 titles, nums 1332–1346.
+
+- 1332 D.W. and the Beastly Birthday (2017), CSM 4+, 56 min, PBS Distribution. Poster verified with TMDB fallback.
+- 1333 Earth (2009), CSM 6+, 90 min, Disneynature. Poster verified with TMDB fallback.
+- 1334 Elli and Her Monster Team (2024), CSM 6+, 87 min, Viva Pictures. Poster verified with TMDB fallback.
+- 1335 Elvis the Pig (2022), CSM 5+, 70 min, Vision Films. Poster verified with TMDB fallback.
+- 1336 Emma. (2020), CSM 12+, 124 min, Focus Features. Poster verified with TMDB fallback.
+- 1337 Ernest and Celestine: A Trip to Gibberitia (2022), CSM 6+, 80 min, StudioCanal. Poster verified with TMDB fallback.
+- 1338 Ever After (1998), CSM 8+, 121 min, 20th Century Fox. Poster verified with TMDB fallback.
+- 1339 Everyone's Hero (2006), CSM 5+, 87 min, IDT Entertainment. Poster verified with TMDB fallback.
+- 1340 Faith of Angels (2024), CSM 8+, 100 min, Purdie Distribution. Poster verified with TMDB fallback.
+- 1341 Family Camp (2022), CSM 8+, 111 min, Roadside Attractions. Poster verified with TMDB fallback.
+- 1342 Father of the Bride (1991), CSM 10+, 105 min, Disney. Poster verified with TMDB fallback.
+- 1343 Father of the Bride (1950) (1950), CSM 9+, 92 min, MGM. Poster verified with TMDB fallback.
+- 1344 Fiddler on the Roof (1971), CSM 10+, 181 min, MGM. Poster verified with TMDB fallback.
+- 1345 Field of Dreams (1989), CSM 10+, 107 min, Universal Pictures. Poster verified with TMDB fallback.
+- 1346 Fight for Space (2016), CSM 8+, 92 min, Gravitas Ventures. Poster verified with TMDB fallback.
+
+- **Exodus.** Editorial hold. Sustained wartime violence includes a hanging, a young woman dying in a massacre and Holocaust torture recounting. The CSM review also emphasizes the film’s one-sided framing. CSM lists 208 minutes versus AFI’s 212-minute original print.
+- **Fire of Love.** CSM 10+. Documentary footage includes a bloody burn, actual bodies covered in ash, dead animals, and a human arm in rubble. Hold for family-catalog review.
+- **First Man.** CSM 12+ and PG-13. A child’s funeral and the lead-up to a fatal cabin fire, including astronauts crying for help, merit family-catalog review.
+- **Elvis.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/elvis
+- **Flamin' Hot.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/flamin-hot
+- **Goldfinger.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/goldfinger
+- **Greyhound.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/greyhound
+
+The backlog has 1,359 unchecked candidates.
+
+At the owner’s direction, this run made a one-batch exception to the earlier shared Wikimedia pause. The normal request pacing and stop detection remained active. Used 30 CSM review requests and 3 Wikipedia article requests to confirm runtimes. No new source blocks occurred, and no Wikimedia image requests were made. All 15 posters were verified on TMDB.
+
+Both branches passed build, version stamping, the catalog and guidance validators, and all 21 unit tests. Playwright reported 317 first-pass, 1 passed on retry, and 0 skipped for titles and 318 first-pass, 0 passed on retry, and 0 skipped for flags.
+
+[Titles PR](https://github.com/tokim25/movie-app-repo/pull/260) and [flags PR](https://github.com/tokim25/movie-app-repo/pull/261).
+
+Co-authored with ChatGPT.
