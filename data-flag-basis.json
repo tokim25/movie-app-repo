@@ -2870,5 +2870,236 @@
     "why": "Gunfire and explosions occur during the battle scene, alongside repeated kicks shown in the slapstick."
    }
   }
+ },
+ "1332": {
+  "csm": {
+   "age": 4,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-28"
+  },
+  "rule": 1
+ },
+ "1333": {
+  "csm": {
+   "age": 6,
+   "v": 2,
+   "s": 1,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-28"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "An animal dies on camera from hunger and exhaustion.",
+    "why": "The death from starvation and exhaustion is shown as it happens, and the film directly depicts predator attacks."
+   }
+  }
+ },
+ "1334": {
+  "csm": {
+   "age": 6,
+   "v": 3,
+   "s": 1,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-28"
+  },
+  "rule": 1
+ },
+ "1335": {
+  "csm": {
+   "age": 5,
+   "v": 2,
+   "s": 0,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-28"
+  },
+  "rule": 1
+ },
+ "1336": {
+  "csm": {
+   "age": 12,
+   "v": 1,
+   "s": 3,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-28"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1337": {
+  "csm": {
+   "age": 6,
+   "v": 3,
+   "s": 0,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-28"
+  },
+  "rule": 1
+ },
+ "1338": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 1,
+   "l": 3,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-28"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "There are punches, a sword slash to the face and a woman with whip marks on her back.",
+    "why": "The punches and slash to the face occur on screen, and a separate shot shows marks on a woman’s back."
+   }
+  }
+ },
+ "1339": {
+  "csm": {
+   "age": 5,
+   "v": 2,
+   "s": 0,
+   "l": 1,
+   "d": 3,
+   "src": "page",
+   "on": "2026-11-28"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "a villain gets kicked in the face and struck with a bat",
+    "why": "Both blows happen on screen, even though the treatment is cartoon slapstick."
+   },
+   "drinking": {
+    "kind": "depicted",
+    "quote": "Adults are shown smoking",
+    "why": "The review describes smoking by adult characters in the film rather than references to smoking."
+   }
+  }
+ },
+ "1340": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 1,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-28"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "grows weak, and collapses",
+    "why": "The trapped child visibly grows weaker and passes out after days without food or water."
+   }
+  }
+ },
+ "1341": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 2,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-28"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "The dads kick and grapple in a slapstick fight, and men threaten hikers with a crossbow.",
+    "why": "The fathers physically fight and threatening men use a crossbow to intimidate hikers on screen."
+   }
+  }
+ },
+ "1342": {
+  "csm": {
+   "age": 10,
+   "v": 1,
+   "s": 2,
+   "l": 1,
+   "d": 2,
+   "src": "page",
+   "on": "2026-11-28"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1343": {
+  "csm": {
+   "age": 9,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-28"
+  },
+  "rule": 1,
+  "adj": {
+   "romance": {
+    "kind": "depicted",
+    "quote": "Married couples share affectionate kisses.",
+    "why": "The review describes married couples kissing on screen despite the zero romance score."
+   }
+  }
+ },
+ "1344": {
+  "csm": {
+   "age": 10,
+   "v": 3,
+   "s": 0,
+   "l": 0,
+   "d": 2,
+   "src": "page",
+   "on": "2026-11-28"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1345": {
+  "csm": {
+   "age": 10,
+   "v": 1,
+   "s": 1,
+   "l": 3,
+   "d": 3,
+   "src": "page",
+   "on": "2026-11-28"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1346": {
+  "csm": {
+   "age": 8,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-28"
+  },
+  "rule": 1
  }
 }
