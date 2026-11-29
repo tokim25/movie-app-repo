@@ -882,3 +882,42 @@ Both branches passed build, version stamping, the catalog and guidance validator
 [Titles PR](https://github.com/tokim25/movie-app-repo/pull/262) and [flags PR](https://github.com/tokim25/movie-app-repo/pull/263).
 
 Co-authored with ChatGPT.
+
+2026-11-29 (Codex catalog batch) — Added 15 titles, nums 1362–1376.
+
+- 1362 Imagine Dragons Live in Vegas (2023), CSM 10+, 120 min, Hulu. Poster verified with TMDB fallback.
+- 1363 In the Shadow of the Moon (2007), CSM 9+, 100 min, THINKFilm. Poster verified with TMDB fallback.
+- 1364 Inventors (2024), CSM 6+, 76 min, Alarm Pictures. Poster unavailable.
+- 1365 Jake and the Never Land Pirates: Jake Saves Bucky (2012), CSM 3+, 49 min, Disney. Poster verified with TMDB fallback.
+- 1366 Jimmy Carter: Rock & Roll President (2020), CSM 10+, 95 min, Greenwich Entertainment. Poster verified with TMDB fallback.
+- 1367 JoJo Siwa D.R.E.A.M.: The Concert Experience (2020), CSM 6+, 78 min, Nickelodeon. Poster unavailable.
+- 1368 Jonah: A VeggieTales Movie (2002), CSM 5+, 83 min, Big Idea. Poster verified with TMDB fallback.
+- 1369 Journey to Bethlehem (2023), CSM 8+, 98 min, Sony Pictures. Poster verified with TMDB fallback.
+- 1370 Jump Shot: The Kenny Sailors Story (2019), CSM 8+, 79 min, Aspiration Entertainment. Poster verified with TMDB fallback.
+- 1371 Kangaroo Valley (2022), CSM 6+, 76 min, Netflix. Poster verified with TMDB fallback.
+- 1372 Koala Brothers: Outback Christmas (2005), CSM 3+, 48 min, Lionsgate. Poster verified with TMDB fallback.
+- 1373 Life, Animated (2016), CSM 12+, 91 min, The Orchard. Poster verified with TMDB fallback.
+- 1374 LIFT (2022), CSM 10+, 87 min, Paramount Pictures. Poster verified with TMDB fallback.
+- 1375 Light of the World (2025), CSM 8+, 91 min, Salvation Poem Project. Poster verified with TMDB fallback.
+- 1376 Loving (2016), CSM 12+, 123 min, Focus Features. Poster verified with TMDB fallback.
+
+- **Jodhaa Akbar.** CSM 11+, violence 4, explicit image of a severed limb during a battle, and an off-screen beheading. Hold for family-catalog review.
+- **L'immensità.** CSM 12+ with violence, language, and drinking scores of 4. The film includes domestic violence and sexual assault.
+- **Jumping from High Places.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/jumping-from-high-places
+- **King Richard.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/king-richard
+- **Living.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/living
+- **Loving Vincent.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/loving-vincent
+- **Lucas.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/lucas
+- **Mean Girls.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/mean-girls
+- **Memoir of a Snail.** R or NC-17 rating. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/memoir-of-a-snail
+- **Minari.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/minari
+
+The backlog has 1,319 unchecked candidates.
+
+Used 20 guarded CSM review requests and reused 9 saved reviews. Verified 13 TMDB posters. Inventors and the extended JoJo Siwa concert use placeholders pending verified artwork.
+
+Both branches passed build, version stamping, the catalog and guidance validators, and all 21 unit tests. Playwright reported 318 first-pass, 0 passed on retry, and 0 skipped for titles and 317 first-pass, 1 passed on retry, and 0 skipped for flags.
+
+[Titles PR](https://github.com/tokim25/movie-app-repo/pull/264) and [flags PR](https://github.com/tokim25/movie-app-repo/pull/265).
+
+Co-authored with ChatGPT.
