@@ -225,4 +225,5 @@ const MOVIE_PREREQUISITES = Object.freeze({
   1241: 645, // Ice Age: The Meltdown (2006) <- Ice Age (2002)
   1307: 1306, // Barbie in a Mermaid Tale 2 (2012) <- Barbie in a Mermaid Tale (2010)
   1337: 655, // Ernest and Celestine: A Trip to Gibberitia (2022) <- Ernest & Celestine (2012)
+  1360: 1241, // Ice Age: Dawn of the Dinosaurs (2009) <- Ice Age: The Meltdown (2006)
 });
