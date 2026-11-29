@@ -8502,7 +8502,22 @@
   "i-am-greta",
   "i-am-t-rex",
   "ice-age-dawn-of-the-dinosaurs",
-  "ice-princess"
+  "ice-princess",
+  "imagine-dragons-live-in-vegas",
+  "in-the-shadow-of-the-moon",
+  "inventors",
+  "jake-and-the-never-land-pirates-jake-saves-bucky",
+  "jimmy-carter-rock-roll-president",
+  "jojo-siwa-dream-the-concert-experience",
+  "jonah-a-veggietales-movie",
+  "journey-to-bethlehem",
+  "jump-shot-the-kenny-sailors-story",
+  "kangaroo-valley",
+  "koala-brothers-outback-christmas",
+  "life-animated",
+  "lift",
+  "light-of-the-world",
+  "loving"
  ],
  "skipped": [
   {
@@ -8840,6 +8855,38 @@
   {
    "slug": "im-still-here-0",
    "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/im-still-here-0"
+  },
+  {
+   "slug": "jumping-from-high-places",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/jumping-from-high-places"
+  },
+  {
+   "slug": "king-richard",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/king-richard"
+  },
+  {
+   "slug": "living",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/living"
+  },
+  {
+   "slug": "loving-vincent",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/loving-vincent"
+  },
+  {
+   "slug": "lucas",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/lucas"
+  },
+  {
+   "slug": "mean-girls",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/mean-girls"
+  },
+  {
+   "slug": "memoir-of-a-snail",
+   "reason": "R or NC-17 rating. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/memoir-of-a-snail"
+  },
+  {
+   "slug": "minari",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/minari"
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",
