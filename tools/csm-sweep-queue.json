@@ -8487,7 +8487,22 @@
   "father-of-the-bride-1950",
   "fiddler-on-the-roof",
   "field-of-dreams",
-  "fight-for-space"
+  "fight-for-space",
+  "fireheart",
+  "girls-state",
+  "growing-up-wild",
+  "gus",
+  "hamilton",
+  "hichki",
+  "home-court",
+  "hoosiers",
+  "horsegirls",
+  "hubble-3d",
+  "i-am-bolt",
+  "i-am-greta",
+  "i-am-t-rex",
+  "ice-age-dawn-of-the-dinosaurs",
+  "ice-princess"
  ],
  "skipped": [
   {
@@ -8817,6 +8832,14 @@
   {
    "slug": "greyhound",
    "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/greyhound"
+  },
+  {
+   "slug": "hitch",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/hitch"
+  },
+  {
+   "slug": "im-still-here-0",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/im-still-here-0"
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",
