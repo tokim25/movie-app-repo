@@ -8532,7 +8532,22 @@
   "piece-by-piece",
   "police-patrol",
   "puff-wonders-of-the-reef",
-  "rescued-by-ruby"
+  "rescued-by-ruby",
+  "resort-to-love",
+  "river-city-drumbeat",
+  "roman-holiday",
+  "roxy-hunter-and-the-secret-of-the-shaman",
+  "rubys-studio-the-feelings-show",
+  "rubys-studio-the-friendship-show",
+  "rubys-studio-the-safety-show",
+  "running-the-bases",
+  "sally",
+  "scared-shrekless",
+  "searching-for-bobby-fischer",
+  "secret-lives-of-orangutans",
+  "sesame-street-abby-in-wonderland",
+  "sleepless-in-seattle",
+  "spellbound"
  ],
  "skipped": [
   {
@@ -8946,6 +8961,22 @@
   {
    "slug": "rebel-without-a-cause",
    "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/rebel-without-a-cause"
+  },
+  {
+   "slug": "schoolhouse-rock-the-election-collection",
+   "reason": "A 2008 Disney DVD collecting previously aired television shorts, as described by CSM and the educational disc catalog."
+  },
+  {
+   "slug": "sentimental-value",
+   "reason": "R or NC-17 rating. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/sentimental-value"
+  },
+  {
+   "slug": "small-things-like-these",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/small-things-like-these"
+  },
+  {
+   "slug": "spectre",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/spectre"
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",
