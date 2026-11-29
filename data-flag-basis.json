@@ -3495,5 +3495,210 @@
   },
   "rule": 1,
   "held": true
+ },
+ "1377": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 0,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1378": {
+  "csm": {
+   "age": 8,
+   "v": 3,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1379": {
+  "csm": {
+   "age": 4,
+   "v": 2,
+   "s": 0,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "birds chase the insects, and a character is rescued from drowning",
+    "why": "CSM describes depicted predator chases, cave entrapment and a rescue from drowning."
+   }
+  }
+ },
+ "1380": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 0,
+   "l": 3,
+   "d": 3,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1381": {
+  "csm": {
+   "age": 6,
+   "v": 3,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1382": {
+  "csm": {
+   "age": 10,
+   "v": 1,
+   "s": 2,
+   "l": 3,
+   "d": 3,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1383": {
+  "csm": {
+   "age": 6,
+   "v": 3,
+   "s": 0,
+   "l": 0,
+   "d": 2,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1384": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1385": {
+  "csm": {
+   "age": 5,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1386": {
+  "csm": {
+   "age": 4,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1387": {
+  "csm": {
+   "age": 10,
+   "v": 3,
+   "s": 1,
+   "l": 2,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1388": {
+  "csm": {
+   "age": 9,
+   "v": 1,
+   "s": 2,
+   "l": 3,
+   "d": 3,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "adj": {
+   "drinking": {
+    "kind": "depicted",
+    "quote": "A hazy scene implies marijuana use and the animated musicians appear high",
+    "why": "The smoky studio scene depicts apparent intoxication in addition to showing adults drinking."
+   }
+  }
+ },
+ "1389": {
+  "csm": {
+   "age": 5,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1390": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 2,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "Larger fish eat smaller ones, and some reef creatures use venom or camouflage to catch prey.",
+    "why": "The review describes on-screen predation and venomous attacks in close-up wildlife footage."
+   }
+  }
+ },
+ "1391": {
+  "csm": {
+   "age": 8,
+   "v": 3,
+   "s": 2,
+   "l": 1,
+   "d": 2,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
  }
 }
