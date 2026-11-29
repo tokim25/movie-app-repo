@@ -842,3 +842,43 @@ Both branches passed build, version stamping, the catalog and guidance validator
 [Titles PR](https://github.com/tokim25/movie-app-repo/pull/260) and [flags PR](https://github.com/tokim25/movie-app-repo/pull/261).
 
 Co-authored with ChatGPT.
+
+2026-11-28 (Codex catalog batch) — Added 15 titles, nums 1347–1361.
+
+- 1347 Fireheart (2022), CSM 7+, 92 min, Hulu. Poster verified with TMDB fallback.
+- 1348 Girls State (2024), CSM 10+, 95 min, Apple Original Films. Poster verified with TMDB fallback.
+- 1349 Growing Up Wild (2016), CSM 6+, 77 min, Disneynature. Poster verified with TMDB fallback.
+- 1350 Gus (1976), CSM 6+, 96 min, Disney. Poster verified with TMDB fallback.
+- 1351 Hamilton (2020), CSM 11+, 160 min, Disney. Poster verified with TMDB fallback.
+- 1352 Hichki (2018), CSM 11+, 116 min, Yash Raj Films. Poster verified with TMDB fallback.
+- 1353 Home Court (2024), CSM 10+, 95 min, PBS. Poster verified with TMDB fallback.
+- 1354 Hoosiers (1986), CSM 10+, 114 min, MGM. Poster verified with TMDB fallback.
+- 1355 Horsegirls (2025), CSM 10+, 101 min, Sumerian Pictures. Poster unavailable.
+- 1356 Hubble 3D (2010), CSM 9+, 43 min, Warner Bros.. Poster verified with TMDB fallback.
+- 1357 I Am Bolt (2016), CSM 10+, 107 min, Universal Pictures. Poster verified with TMDB fallback.
+- 1358 I Am Greta (2020), CSM 10+, 97 min, Hulu. Poster verified with TMDB fallback.
+- 1359 I Am T-Rex (2022), CSM 6+, 81 min, Well Go USA. Poster verified with TMDB fallback.
+- 1360 Ice Age: Dawn of the Dinosaurs (2009), CSM 6+, 94 min, Blue Sky Studios. Poster verified with TMDB fallback.
+- 1361 Ice Princess (2005), CSM 7+, 98 min, Disney. Poster verified with TMDB fallback.
+
+- **First Man.** Carried forward from Batch 11. CSM 12+, a child’s funeral and a dramatized fatal cabin fire with cries for help.
+- **Florence Foster Jenkins.** CSM 12+ with sex, language and drinking all at 3. The film depicts extramarital intimacy and severe drunkenness and discusses Florence’s chronic illness.
+- **Free Solo.** CSM 11+ with language at 4. The climb creates sustained life-or-death tension, and the film depicts falls, injury, and discusses multiple climbers’ deaths.
+- **Golda.** CSM 12+ and both violence and substance use at 4. The film includes reports of torture, dead bodies, cancer treatment with bloody vomiting, and nearly constant smoking.
+- **Guillermo del Toro's Pinocchio.** CSM 11+ with violence at 4. Bombs kill a child and adults, a parent orders his son to shoot his friend, and bereavement runs through the story. Verify the precise release runtime if revisiting.
+- **Hell of a Cruise.** Editorial hold. The documentary shows workers recovering a dead body and recounts deaths by suicide and serious illness. Peacock rates the film TV-14.
+- **He's a Bully, Charlie Brown.** The Television Academy credits ABC for the 2006 special. The catalog guide assigns Peanuts specials the CBS studio label. Hold for an explicit studio choice.
+- **If You Give a Mouse a Christmas Cookie.** The cached CSM review gives a 30-minute runtime while Prime Video currently lists the Christmas Special at 44 minutes. Amazon’s original press release confirms this special was made for a release before the regular series premiere.
+- **Jodhaa Akbar.** CSM 11+, violence 4, explicit image of a severed limb during a battle, and an off-screen beheading. Hold for family-catalog review.
+- **Hitch.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/hitch
+- **I'm Still Here.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/im-still-here-0
+
+The backlog has 1,342 unchecked candidates.
+
+Used 25 guarded CSM review requests and 3 guarded Wikipedia article requests, and reused 9 saved reviews. Verified 14 TMDB posters. Horsegirls uses the catalog’s poster placeholder pending artwork from a supported host.
+
+Both branches passed build, version stamping, the catalog and guidance validators, and all 21 unit tests. Playwright reported 318 first-pass, 0 passed on retry, and 0 skipped for titles and 318 first-pass, 0 passed on retry, and 0 skipped for flags.
+
+[Titles PR](https://github.com/tokim25/movie-app-repo/pull/262) and [flags PR](https://github.com/tokim25/movie-app-repo/pull/263).
+
+Co-authored with ChatGPT.
