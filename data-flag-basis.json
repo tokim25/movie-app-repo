@@ -3700,5 +3700,222 @@
    "on": "2026-11-29"
   },
   "rule": 1
+ },
+ "1392": {
+  "csm": {
+   "age": 11,
+   "v": 1,
+   "s": 2,
+   "l": 1,
+   "d": 4,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1393": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 0,
+   "l": 2,
+   "d": 2,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1394": {
+  "csm": {
+   "age": 9,
+   "v": 1,
+   "s": 1,
+   "l": 0,
+   "d": 3,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "adj": {
+   "drinking": {
+    "kind": "depicted",
+    "quote": "Adults smoke and drink champagne or wine, and there's a little suggestive dialogue.",
+    "why": "The review confirms that main characters drink wine and champagne and that characters smoke on screen."
+   }
+  }
+ },
+ "1395": {
+  "csm": {
+   "age": 8,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "adj": {
+   "romance": {
+    "kind": "depicted",
+    "quote": "There is a little flirting, and two adults briefly kiss.",
+    "why": "The review explicitly describes a brief kiss shown between two adults."
+   }
+  }
+ },
+ "1396": {
+  "csm": {
+   "age": 4,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1397": {
+  "csm": {
+   "age": 4,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1398": {
+  "csm": {
+   "age": 4,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1399": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 1,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "Teammates punch each other in a scuffle",
+    "why": "The review specifies an on-screen scuffle with punches between teammates."
+   }
+  }
+ },
+ "1400": {
+  "csm": {
+   "age": 10,
+   "v": 3,
+   "s": 3,
+   "l": 3,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1401": {
+  "csm": {
+   "age": 6,
+   "v": 2,
+   "s": 1,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "a monster waffle gobbles up Donkey in a story",
+    "why": "The review explicitly describes Donkey being eaten on screen, within a character's tale."
+   },
+   "language": {
+    "kind": "depicted",
+    "quote": "Someone says \"stupid,\" and Fiona makes a sly joke about intimacy.",
+    "why": "The review explicitly reports one audible use of the word stupid."
+   }
+  }
+ },
+ "1402": {
+  "csm": {
+   "age": 8,
+   "v": 0,
+   "s": 0,
+   "l": 1,
+   "d": 2,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1403": {
+  "csm": {
+   "age": 8,
+   "v": 3,
+   "s": 1,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1404": {
+  "csm": {
+   "age": 3,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1405": {
+  "csm": {
+   "age": 11,
+   "v": 0,
+   "s": 2,
+   "l": 2,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1406": {
+  "csm": {
+   "age": 8,
+   "v": 1,
+   "s": 0,
+   "l": 1,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
  }
 }
