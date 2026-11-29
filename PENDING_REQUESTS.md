@@ -921,3 +921,50 @@ Both branches passed build, version stamping, the catalog and guidance validator
 [Titles PR](https://github.com/tokim25/movie-app-repo/pull/264) and [flags PR](https://github.com/tokim25/movie-app-repo/pull/265).
 
 Co-authored with ChatGPT.
+
+2026-11-29 (Codex catalog batch) — Added 15 titles, nums 1377–1391.
+
+- 1377 Makayla's Voice: A Letter to the World (2024), CSM 8+, 24 min, Netflix. Poster verified with TMDB fallback.
+- 1378 Mary and the Witch's Flower (2017), CSM 8+, 103 min, GKIDS. Poster verified with TMDB fallback.
+- 1379 Maya the Bee 3: The Golden Orb (2021), CSM 4+, 88 min, Shout! Studios. Poster verified with TMDB fallback.
+- 1380 Mission Control: The Unsung Heroes of Apollo (2017), CSM 10+, 101 min, Gravitas Ventures. Poster verified with TMDB fallback.
+- 1381 Moomins and the Winter Wonderland (2017), CSM 6+, 82 min, Filmkompaniet. Poster verified with TMDB fallback.
+- 1382 Mrs. Harris Goes to Paris (2022), CSM 10+, 115 min, Focus Features. Poster verified with TMDB fallback.
+- 1383 Muppet Treasure Island (1996), CSM 6+, 100 min, Disney. Poster verified with TMDB fallback.
+- 1384 Ocean with David Attenborough (2025), CSM 10+, 84 min, Silverback Films. Poster verified with TMDB fallback.
+- 1385 Odd Squad: The Movie (2016), CSM 5+, 67 min, PBS. Poster verified with TMDB fallback.
+- 1386 Once Upon a Sesame Street Christmas (2016), CSM 4+, 60 min, HBO. Poster verified with TMDB fallback.
+- 1387 Out of My Mind (2024), CSM 10+, 102 min, Disney. Poster verified with TMDB fallback.
+- 1388 Piece by Piece (2024), CSM 9+, 93 min, Focus Features. Poster verified with TMDB fallback.
+- 1389 Police Patrol (2009), CSM 5+, 74 min, Qvisten Animation. Poster verified with TMDB fallback.
+- 1390 Puff: Wonders of the Reef (2021), CSM 8+, 62 min, Netflix. Poster verified with TMDB fallback.
+- 1391 Rescued by Ruby (2022), CSM 8+, 90 min, Netflix. Poster verified with TMDB fallback.
+
+- **Miracle: The Boys of '80.** CSM 11+ hockey documentary includes archival war footage, hard hockey collisions and injuries, grief over parents who died, and extensive strong profanity. Hold for editorial judgment.
+- **Mr. Blake at Your Service!.** The 2023 film is a grown-up romance and grief comedy. Rifle threats, an unconscious character hospitalized after a fall, references to miscarriage and bereavement, and occasional strong language make its family audience unclear.
+- **My Life as a Zucchini.** CSM 11+ stop-motion feature deals directly with parental death, alcoholism, bullying and rough treatment by an adult. A child describes her father killing her mother and himself. Hold for editorial judgment despite the compassionate story.
+- **One Life.** CSM 11+ Holocaust rescue drama includes forced family separation, children forcibly removed from a train by Nazis, accounts of beatings and likely deaths, and a reference to suicide. Hold for editorial judgment.
+- **Operation Mincemeat.** CSM 12+ with scores of 4 in all four categories. Includes visible corpses and an autopsy, gunfire and deaths, on-screen sexual touching, strong language, and heavy smoking and drinking.
+- **Perfect Days.** CSM 12+ with scores of 4 for nudity and drinking, plus adult-centered themes. The film shows partial nudity in public baths and a drunk person stumbling.
+- **Rear Window.** Borderline for the family catalog despite CSM 10+. The review describes an attempted sexual assault, a strangled dog shown on screen, and speculation about a murdered woman being dismembered.
+- **Mission: Impossible: Dead Reckoning, Part One.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/mission-impossible-dead-reckoning-part-one
+- **Never Been Kissed.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/never-been-kissed
+- **No Time to Die.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/no-time-to-die
+- **Nosferatu: A Symphony of Horror.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/nosferatu-a-symphony-of-horror
+- **Once.** R or NC-17 rating. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/once
+- **Peggy Sue Got Married.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/peggy-sue-got-married
+- **Peppa Pig: Festival of Fun.** Theatrical package of ten released television episodes.
+- **Peppa's Cinema Party.** Hasbro identifies this theatrical package as ten Season 10 episodes.
+- **Pixar Short Films Collection: Volume 2.** Disney identifies this home-video release as an anthology of separately released short films.
+- **Radical.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/radical
+- **Rebel Without a Cause.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/rebel-without-a-cause
+
+The backlog has 1,293 unchecked candidates.
+
+This batch checked queue positions 39–71. It used 29 live Common Sense Media review requests and reused 4 saved reviews or existing duplicate decisions. The three batches shared one paced source reader.
+
+The catalog bundle build, data version stamp, catalog validator, guidance validator, undefined unit tests and 318 Playwright tests all passed locally. The flags dry run and apply completed. The catalog bundle build, data version stamp, catalog validator, guidance validator, undefined unit tests and 318 Playwright tests all passed locally.
+
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/266) and [flags](https://github.com/tokim25/movie-app-repo/pull/267).
+
+Co-authored with ChatGPT.
