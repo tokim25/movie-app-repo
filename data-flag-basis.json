@@ -3296,5 +3296,204 @@
     "why": "The review confirms that kisses appear on screen despite its zero romance score."
    }
   }
+ },
+ "1362": {
+  "csm": {
+   "age": 10,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1363": {
+  "csm": {
+   "age": 9,
+   "v": 3,
+   "s": 0,
+   "l": 3,
+   "d": 3,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1364": {
+  "csm": {
+   "age": 6,
+   "v": 2,
+   "s": 0,
+   "l": 3,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1365": {
+  "csm": {
+   "age": 3,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1366": {
+  "csm": {
+   "age": 10,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 3,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1367": {
+  "csm": {
+   "age": 6,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1368": {
+  "csm": {
+   "age": 5,
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "The van nearly hits a family of porcupines and hangs over a cliff",
+    "why": "The runaway van nearly hits animals and is shown hanging above a drop."
+   }
+  }
+ },
+ "1369": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 2,
+   "l": 1,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "King Herod threatens people with blades",
+    "why": "The review describes Herod actively threatening people with knives or swords on screen."
+   }
+  }
+ },
+ "1370": {
+  "csm": {
+   "age": 8,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1371": {
+  "csm": {
+   "age": 6,
+   "v": 3,
+   "s": 1,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1372": {
+  "csm": {
+   "age": 3,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1373": {
+  "csm": {
+   "age": 12,
+   "v": 1,
+   "s": 2,
+   "l": 2,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1374": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 1,
+   "l": 3,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1375": {
+  "csm": {
+   "age": 8,
+   "v": 3,
+   "s": 1,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1376": {
+  "csm": {
+   "age": 12,
+   "v": 2,
+   "s": 1,
+   "l": 3,
+   "d": 2,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "held": true
  }
 }
