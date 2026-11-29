@@ -1004,3 +1004,48 @@ The catalog bundle build, data version stamp, catalog validator, guidance valida
 PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/268) and [flags](https://github.com/tokim25/movie-app-repo/pull/269).
 
 Co-authored with ChatGPT.
+
+2026-11-29 (Codex catalog batch) — Added 15 titles, nums 1407–1421.
+
+- 1407 Spookiz: The Movie (2020), CSM 8+, 82 min, Keyring Studios. Poster verified with TMDB fallback.
+- 1408 Stick Man (2015), CSM 4+, 27 min, Magic Light Pictures. Poster verified with TMDB fallback.
+- 1409 Super Monsters: The New Class (2020), CSM 3+, 24 min, Netflix. Poster verified with TMDB fallback.
+- 1410 Superworm (2021), CSM 3+, 25 min, Magic Light Pictures. Poster verified with TMDB fallback.
+- 1411 Swim Team (2016), CSM 11+, 100 min, Argot Pictures. Poster verified with TMDB fallback.
+- 1412 Ta Ra Rum Pum (2007), CSM 10+, 153 min, Yash Raj Films. Poster verified with TMDB fallback.
+- 1413 The Barkers: Mind the Cats! (2020), CSM 5+, 77 min, Melnitsa Animation Studio. Poster verified with TMDB fallback.
+- 1414 The Casagrandes Movie (2024), CSM 7+, 81 min, Nickelodeon. Poster verified with TMDB fallback.
+- 1415 The Day the Earth Stood Still (1951), CSM 9+, 92 min, 20th Century Fox. Poster verified with TMDB fallback.
+- 1416 The First Easter Rabbit (1976), CSM 3+, 24 min, Rankin/Bass. Poster verified with TMDB fallback.
+- 1417 The Inseparables (2023), CSM 5+, 90 min, nWave Studios. Poster verified with TMDB fallback.
+- 1418 The Jackie Robinson Story (1950), CSM 7+, 77 min, Eagle-Lion Films. Poster verified with TMDB fallback.
+- 1419 The King of Kings (2025), CSM 8+, 104 min, Angel Studios. Poster verified with TMDB fallback.
+- 1420 The Land of Sometimes (2026), CSM 5+, 93 min, Kaleidoscope Film Distribution. Poster verified with TMDB fallback.
+- 1421 The Lavender Hill Mob (1951), CSM 8+, 81 min, Ealing Studios. Poster verified with TMDB fallback.
+
+- **Spookley and the Christmas Kittens.** The saved CSM review displays violence 1, language 0, and drinking 0. The romance category and score are absent from both the visible rating grid and machine-readable review data. The batch flags cannot be filled in without an explicit score.
+- **Star Trek Beyond.** CSM 12+ with violence at 4. The PG-13 film includes torture, a character impaled by metal, a wound cauterized with heated metal, and sustained combat with deaths.
+- **Star Trek II: The Wrath of Khan.** The PG film shows two men tortured with parasites forced into their ears, corpses after a massacre, and the death of a central character. The 116-minute CSM listing also should be matched to a release cut, because Paramount distributes a distinct director's cut.
+- **Star Trek III: The Search for Spock.** The saved CSM review gives 116 minutes. Verify the exact home-release cut against the shorter Paramount theatrical master, and review the scene where a son is killed with a knife and a crew grieves the death of a friend.
+- **Steel Magnolias.** CSM 10+, with violence, romance and language at 3. The film shows a mother watching her daughter die after life support is removed, a severe diabetic episode, male rear nudity, and men waving a firearm while drinking and driving.
+- **Story & Pictures By.** CSM reviews an 84-minute 2025 digital release. U.S. distributor Roco Films and the retail listing both identify the 2023 festival feature at 86 minutes. Other exhibition versions are 85 or 87 minutes. Confirm which runtime belongs to the exact title and release before adding it.
+- **The Bridge on the River Kwai.** CSM 11+. Wartime violence includes close-range stabbings, repeated fatal shootings and many casualties. An officer kills his own men to keep them from being captured, and the review notes an anti-Japanese slur.
+- **The Dad Quest.** CSM 11+, language 4. A boy's mother is killed in a traffic accident, the child grieves while his father questions his paternity, and the film includes strong profanity, a lizard injured in a fall, and an adult grabbed by the genitals.
+- **The First Slam Dunk.** CSM 10+, PG-13. A group beats a teenager until he is bloodied. There is an off-screen motorcycle crash with suggested intentional self-injury, a teenager is missing and presumed dead, and strong language is frequent.
+- **The Life and Times of Hank Greenberg.** CSM gives 90 minutes for the reviewed 2000 theatrical and 2001 DVD listing. AFI gives 95 minutes for the 2000 theatrical release. The exact cut covered by the review remains unverified.
+- **The Long Game.** CSM gives 106 minutes for its 2024 U.S. release review. BBFC classifies a 112-minute cut, and the Colombian film commission gives the 2024 U.S. release as 112 minutes. The 2023 SXSW premiere was public and year 2023 is verified independently. Use the independently verified Wikipedia infobox value if selecting the theatrical version.
+- **The Lord of the Rings: The Return of the King.** CSM 11+ with violence at 4. The PG-13 film shows severed heads, an on-screen strangling, a finger bitten off and repeated fatal battle injuries.
+- **The Martian.** CSM 12+ and language 4. The PG-13 film shows an astronaut pulling a fragment from his chest and stapling the bloody wound, marked weight loss and long periods of life-threatening peril.
+- **The Mighty Macs.** The theatrical/home-release runtime varies among saved CSM (97), AFI original theatrical listing (98), and Angel's current stream (99). Heartland's 2009 public screening precedes the 2011 theatrical run, so year 2009 applies when a specific edition is selected.
+- **Summer of Soul (...Or, When the Revolution Could Not Be Televised).** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/summer-of-soul-or-when-the-revolution-could-not-be-televised
+- **The Life Ahead.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/the-life-ahead
+
+The backlog has 1,257 unchecked candidates.
+
+This batch checked queue positions 94–125. It used 32 live Common Sense Media review requests and reused 0 saved reviews or existing duplicate decisions. The three batches shared one paced source reader.
+
+The catalog bundle build, data version stamp, catalog validator, guidance validator, undefined unit tests and 318 Playwright tests all passed locally. The flags dry run and apply completed. The catalog bundle build, data version stamp, catalog validator, guidance validator, undefined unit tests and 318 Playwright tests all passed locally.
+
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/270) and [flags](https://github.com/tokim25/movie-app-repo/pull/271).
+
+Co-authored with ChatGPT.
