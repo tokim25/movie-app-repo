@@ -25,6 +25,22 @@ test('request forms disclose Google Forms and constrain title input (#106)', asy
   await expect(page.locator('#requestMovieInputFamily')).toHaveAttribute('maxlength', '120');
 });
 
+test('loading more Shelf movies keeps the request button in place', async ({ page }) => {
+  await page.goto('/');
+  await setupSampleFamily(page);
+  await page.locator('#tabBrowse').click();
+
+  const rows = page.locator('#list > li.row');
+  await expect(rows).toHaveCount(50);
+  const send = page.locator('#requestMovieForm').getByRole('button', { name: 'Send' });
+  const documentTop = () => send.evaluate(button => button.getBoundingClientRect().top + window.scrollY);
+  const originalTop = await documentTop();
+
+  await page.locator('#listPagination').scrollIntoViewIfNeeded();
+  await expect(rows).toHaveCount(100);
+  expect(await documentTop()).toBeCloseTo(originalTop, 0);
+});
+
 test('request form clears the title only after confirmed success (#107)', async ({ page }) => {
   await page.route('/api/movie-request', async route => {
     await route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ ok: true }) });
