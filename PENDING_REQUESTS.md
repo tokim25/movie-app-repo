@@ -1092,3 +1092,54 @@ Verification count correction for batches 14–16. Each titles and flags branch 
 PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/272) and [flags](https://github.com/tokim25/movie-app-repo/pull/273).
 
 Co-authored with ChatGPT.
+
+2026-11-29 (Codex catalog batch) — Added 15 titles, nums 1437–1451.
+
+- 1437 VeggieTales: The Penniless Princess (2012), CSM 4+, 48 min, Big Idea. Poster verified with TMDB fallback.
+- 1438 What We Leave Behind (2022), CSM 10+, 71 min, ARRAY Releasing. Poster verified with TMDB fallback.
+- 1439 What's on Your Plate? (2009), CSM 8+, 73 min, Aubin Pictures. Poster verified with TMDB fallback.
+- 1440 Young Mr. Lincoln (1939), CSM 10+, 100 min, 20th Century Fox. Poster verified with TMDB fallback.
+- 1441 You're a Good Man, Charlie Brown (1985), CSM 3+, 48 min, CBS. Poster verified with TMDB fallback.
+- 1442 16 Wishes (2010), CSM 8+, 90 min, MarVista Entertainment. Poster verified with TMDB fallback.
+- 1443 1776 (1972), CSM 10+, 166 min, Sony Pictures. Poster verified with TMDB fallback.
+- 1444 180 Degrees South (2010), CSM 8+, 85 min, Woodshed Films. Poster verified with TMDB fallback.
+- 1445 2001: A Space Odyssey (1968), CSM 12+, 141 min, MGM. Poster verified with TMDB fallback.
+- 1446 2040 (2019), CSM 8+, 92 min, GoodThing Productions. Poster verified with TMDB fallback.
+- 1447 5 Centimeters Per Second (2007), CSM 10+, 63 min, CoMix Wave Films. Poster verified with TMDB fallback.
+- 1448 587: The Great Train Robbery (2000), CSM 6+, 80 min, Lucky Chester & Mavis Inc.. Poster verified with TMDB fallback.
+- 1449 8-Bit Christmas (2021), CSM 8+, 97 min, New Line Cinema. Poster verified with TMDB fallback.
+- 1450 A Beautiful Day in the Neighborhood (2019), CSM 10+, 109 min, Sony Pictures. Poster verified with TMDB fallback.
+- 1451 A Boy Called Christmas (2021), CSM 8+, 106 min, StudioCanal. Poster verified with TMDB fallback.
+
+- **VeggieTales: Lyle, the Kindly Viking.** The original home-video special is sold separately, but CSM lists 30 minutes and the current rights-holder Apple listing runs 36 minutes. Needs an exact permitted runtime for the CSM-reviewed program.
+- **Wake Up Sid.** CSM 10+, but the official US Netflix release is TV-14. The adult coming-of-age romance depicts drinking at multiple parties, a brief cigar scene, strong language and a woman in lingerie. Hold for a family audience decision.
+- **Wendell & Wild.** Borderline for the family catalog despite CSM 11+. The film repeatedly shows a crash and parental drowning, including a child's grief, and includes murder, dead bodies, bloody injury, and frightening demons. CSM scores violence 4.
+- **White Bird.** Borderline for the family catalog despite CSM 11+. Nazi forces round up Jewish children, a resistance leader is executed, a beloved character is killed, and a wolf attack kills another character. The film also discusses murder in concentration camps. CSM scores violence 4.
+- **You're a Good Sport, Charlie Brown.** The CSM review names the 24-minute 1975 motocross special but combines its parental guidance with a different bonus special, You're the Greatest, Charlie Brown. Its language section specifically describes a school decathlon character from the bonus, so the review's aggregate category scores cannot be assigned to the standalone film.
+- **13 Ghosts (1960).** Borderline CSM 12+. Even with dated effects, the children are threatened by ghosts including a hanging woman, a headless animal trainer, and the victims of a murder with a meat cleaver. The story centers on who will die and become the next ghost.
+- **3 Ninjas: Knuckle Up.** The original 3 Ninjas in the catalog uses Disney, while AFI and Sony establish that this installment was released by TriStar. The required franchise label conflicts with the actual release label. CSM scores violence 4, with kidnapping, weapons, and adults lighting gasoline in a drain to trap the boys.
+- **Walt Disney Animation Studios Short Films Collection.** Disney’s D23 identifies the 2015 release as a home-video collection of 12 separately made animated shorts. The individual films are distinct releases, and the package has no standalone film or TV-special identity.
+- **Zoboomafoo: Play Day at Animal Junction.** This VHS packages material from the Zoboomafoo series. Its featured plot with lion cubs, serval kittens, and ducklings matches the distributor's Playtime series episode, with no distinct standalone film or TV special established.
+- **100 Nights of Hero.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/100-nights-of-hero
+- **14 Peaks: Nothing Is Impossible.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/14-peaks-nothing-is-impossible
+- **20th Century Girl.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/20th-century-girl
+- **3 Idiots.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/3-idiots
+- **3:10 to Yuma.** R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/310-to-yuma
+- **45 Years.** R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/45-years
+- **47 Meters Down.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/47-meters-down
+- **50 First Dates.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/50-first-dates
+- **7 Prisoners.** R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/7-prisoners
+- **7 Women and a Murder.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/7-women-and-a-murder
+- **80 for Brady.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/80-for-brady
+- **9 to 5.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/9-to-5
+- **A Beautiful Mind.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-beautiful-mind
+
+The backlog has 1,209 unchecked candidates.
+
+This batch checked queue positions 86–122. It used 37 live Common Sense Media review requests and reused 0 saved reviews or existing duplicate decisions. The three batches shared one paced source reader.
+
+The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 318 Playwright tests all passed locally. The flags dry run and apply completed. The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 318 Playwright tests all passed locally.
+
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/274) and [flags](https://github.com/tokim25/movie-app-repo/pull/275).
+
+Co-authored with ChatGPT.
