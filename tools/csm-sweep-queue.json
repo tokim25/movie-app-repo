@@ -8562,7 +8562,22 @@
   "the-jackie-robinson-story",
   "the-king-of-kings",
   "the-land-of-sometimes",
-  "the-lavender-hill-mob"
+  "the-lavender-hill-mob",
+  "the-little-bear-movie",
+  "the-long-game",
+  "the-mighty-macs",
+  "the-miracle-worker",
+  "the-only-girl-in-the-orchestra",
+  "the-powerpuff-girls-movie",
+  "the-smeds-and-the-smoos",
+  "the-snowman",
+  "the-snowman-and-the-snowdog",
+  "the-swan-princess-a-royal-wedding",
+  "thomas-friends-blue-mountain-mystery-the-movie",
+  "to-the-arctic",
+  "true-spirit",
+  "un-disfraz-para-nicolas-a-costume-for-nicolas",
+  "underwater-dreams"
  ],
  "skipped": [
   {
@@ -9000,6 +9015,18 @@
   {
    "slug": "the-life-ahead",
    "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/the-life-ahead"
+  },
+  {
+   "slug": "tick-tickboom",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/tick-tickboom"
+  },
+  {
+   "slug": "till",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/till"
+  },
+  {
+   "slug": "twilight",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/twilight"
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",
