@@ -3917,5 +3917,234 @@
    "on": "2026-11-29"
   },
   "rule": 1
+ },
+ "1407": {
+  "csm": {
+   "age": 8,
+   "v": 3,
+   "s": 0,
+   "l": 3,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1408": {
+  "csm": {
+   "age": 4,
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "He is tossed by ocean waves and later ends up on a fireplace grate",
+    "why": "The short shows Stick Man being thrown by waves and stranded on the fireplace grate."
+   }
+  }
+ },
+ "1409": {
+  "csm": {
+   "age": 3,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1410": {
+  "csm": {
+   "age": 3,
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "Superworm saves a baby toad from traffic and pulls a beetle out of a well",
+    "why": "Both near accidents and the animal rescues are depicted on screen."
+   }
+  }
+ },
+ "1411": {
+  "csm": {
+   "age": 11,
+   "v": 1,
+   "s": 1,
+   "l": 4,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1412": {
+  "csm": {
+   "age": 10,
+   "v": 3,
+   "s": 0,
+   "l": 3,
+   "d": 3,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1413": {
+  "csm": {
+   "age": 5,
+   "v": 2,
+   "s": 1,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "Grandpa carries a shotgun while looking for intruders, and some characters are tied to a tree",
+    "why": "The review describes Grandpa visibly carrying a shotgun and characters being bound on screen."
+   }
+  }
+ },
+ "1414": {
+  "csm": {
+   "age": 7,
+   "v": 3,
+   "s": 1,
+   "l": 2,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1415": {
+  "csm": {
+   "age": 9,
+   "v": 3,
+   "s": 0,
+   "l": 0,
+   "d": 2,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1416": {
+  "csm": {
+   "age": 3,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1417": {
+  "csm": {
+   "age": 5,
+   "v": 2,
+   "s": 0,
+   "l": 2,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "The battery-powered toy dog falls into water",
+    "why": "The review describes the powered toy's fall into water, which puts him in immediate peril on screen."
+   }
+  }
+ },
+ "1418": {
+  "csm": {
+   "age": 7,
+   "v": 1,
+   "s": 1,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1419": {
+  "csm": {
+   "age": 8,
+   "v": 3,
+   "s": 1,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1420": {
+  "csm": {
+   "age": 5,
+   "v": 2,
+   "s": 0,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "the adventure includes falls, imprisonment, creepy creatures and a child's skeleton",
+    "why": "The review identifies visually depicted falls, confinement and a child's skeleton."
+   }
+  }
+ },
+ "1421": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 3,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "Characters handle guns, threaten people and get into minor scuffles",
+    "why": "The violence excerpt describes gun handling and physical scuffles visible in the film."
+   },
+   "drinking": {
+    "kind": "depicted",
+    "quote": "in one scene characters drink to excess",
+    "why": "The review distinguishes a scene that depicts excessive drinking from the film's other scenes of social drinking."
+   }
+  }
  }
 }
