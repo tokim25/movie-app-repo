@@ -3686,11 +3686,6 @@ function reportError(err){
       <span class="chev" aria-hidden="true">›</span>
     </button>
   </div>
-  <ul id="list" class="rows"></ul>
-  <div class="listPagination" id="listPagination" style="display:none;">
-    <span id="listPageStatus" aria-live="polite"></span>
-    <button type="button" class="storyPill" id="listShowMoreBtn">Show 50 more</button>
-  </div>
   <div class="empty" id="emptyMsg" style="display:none;">No movies match your search.</div>
   <section class="requestPanel" id="requestMoviePanel" aria-labelledby="requestMovieTitle">
     <h2 id="requestMovieTitle">Can’t find a movie?</h2>
@@ -3703,6 +3698,11 @@ function reportError(err){
     </form>
     <p class="requestStatus" id="requestMovieStatus" aria-live="polite"></p>
   </section>
+  <ul id="list" class="rows"></ul>
+  <div class="listPagination" id="listPagination" style="display:none;">
+    <span id="listPageStatus" aria-live="polite"></span>
+    <button type="button" class="storyPill" id="listShowMoreBtn">Show 50 more</button>
+  </div>
 </main>
 
 <main id="listsScreen" class="screenWrap listsScreen" style="display:none;" hidden aria-labelledby="listsScreenHeading">
