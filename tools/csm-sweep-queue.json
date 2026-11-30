@@ -8592,7 +8592,22 @@
   "587-the-great-train-robbery",
   "8-bit-christmas",
   "a-beautiful-day-in-the-neighborhood",
-  "a-boy-called-christmas"
+  "a-boy-called-christmas",
+  "a-cat-in-paris",
+  "a-childs-garden-of-poetry",
+  "a-christmas-carol-1938",
+  "a-christmas-carol-1951",
+  "a-christmas-in-royal-fashion",
+  "a-christmas-karen",
+  "a-christmas-prince",
+  "a-christmas-prince-the-royal-baby",
+  "a-cowboy-christmas-romance",
+  "a-fish-tale-help-im-a-fish",
+  "a-garden-cartoon-movie-the-greatest-thing-ever",
+  "a-letter-to-momo",
+  "a-make-or-break-holiday",
+  "a-merry-little-ex-mas",
+  "a-night-at-the-opera"
  ],
  "skipped": [
   {
@@ -9102,6 +9117,74 @@
   {
    "slug": "a-beautiful-mind",
    "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-beautiful-mind"
+  },
+  {
+   "slug": "a-brilliant-young-mind",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-brilliant-young-mind"
+  },
+  {
+   "slug": "a-california-christmas",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-california-christmas"
+  },
+  {
+   "slug": "a-california-christmas-city-lights",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-california-christmas-city-lights"
+  },
+  {
+   "slug": "a-complete-unknown",
+   "reason": "R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/a-complete-unknown"
+  },
+  {
+   "slug": "a-fistful-of-dollars",
+   "reason": "R or NC-17 rating. CSM 11+. Source: https://www.commonsensemedia.org/movie-reviews/a-fistful-of-dollars"
+  },
+  {
+   "slug": "a-journal-for-jordan",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-journal-for-jordan"
+  },
+  {
+   "slug": "a-journey",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-journey"
+  },
+  {
+   "slug": "a-man-called-otto",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-man-called-otto"
+  },
+  {
+   "slug": "a-man-called-ove",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-man-called-ove"
+  },
+  {
+   "slug": "a-most-beautiful-thing",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-most-beautiful-thing"
+  },
+  {
+   "slug": "a-queens-runway",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-queens-runway"
+  },
+  {
+   "slug": "a-quiet-place-day-one",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/a-quiet-place-day-one"
+  },
+  {
+   "slug": "a-quiet-place-part-ii",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/a-quiet-place-part-ii"
+  },
+  {
+   "slug": "a-separation",
+   "reason": "CSM age above 12. CSM 16+. Source: https://www.commonsensemedia.org/movie-reviews/a-separation"
+  },
+  {
+   "slug": "a-soweto-love-story",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-soweto-love-story"
+  },
+  {
+   "slug": "a-tale-of-love-and-darkness",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/a-tale-of-love-and-darkness"
+  },
+  {
+   "slug": "a-view-to-a-kill",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/a-view-to-a-kill"
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",
