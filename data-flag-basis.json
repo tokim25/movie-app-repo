@@ -4146,5 +4146,224 @@
     "why": "The review distinguishes a scene that depicts excessive drinking from the film's other scenes of social drinking."
    }
   }
+ },
+ "1422": {
+  "csm": {
+   "age": 4,
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "A mountain lion named Trouble threatens them along the way",
+    "why": "The mountain lion threatens the cubs on screen, and the storm visibly separates Cub from his parents."
+   }
+  }
+ },
+ "1423": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 1,
+   "l": 3,
+   "d": 2,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1424": {
+  "csm": {
+   "age": 7,
+   "v": 0,
+   "s": 1,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-29"
+  },
+  "rule": 1
+ },
+ "1425": {
+  "csm": {
+   "age": 10,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1426": {
+  "csm": {
+   "age": 8,
+   "v": 1,
+   "s": 1,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1
+ },
+ "1427": {
+  "csm": {
+   "age": 6,
+   "v": 3,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1
+ },
+ "1428": {
+  "csm": {
+   "age": 3,
+   "v": 2,
+   "s": 1,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "someone sinking in sticky goo is pulled to safety",
+    "why": "CSM describes a depicted quicksand-like sinking and rescue, along with a chase and thrown rocks."
+   }
+  }
+ },
+ "1429": {
+  "csm": {
+   "age": 3,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1
+ },
+ "1430": {
+  "csm": {
+   "age": 3,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1
+ },
+ "1431": {
+  "csm": {
+   "age": 5,
+   "v": 2,
+   "s": 1,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "The villain traps people inside a painting, transforms into a fire-breathing snake",
+    "why": "The sorceress visibly traps people and attacks as a fire-breathing snake."
+   }
+  }
+ },
+ "1432": {
+  "csm": {
+   "age": 3,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1
+ },
+ "1433": {
+  "csm": {
+   "age": 6,
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "the bears are shown with blood on their fur after a seal is caught",
+    "why": "The documented predator pursuit and bloody feeding aftermath are shown on screen."
+   }
+  }
+ },
+ "1434": {
+  "csm": {
+   "age": 10,
+   "v": 3,
+   "s": 1,
+   "l": 2,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1435": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 0,
+   "l": 1,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "pirates, cannon fire and a gun that leaves characters with clown faces",
+    "why": "The cartoon cannon fire and shooting are depicted, and the bullying also includes shoving."
+   }
+  }
+ },
+ "1436": {
+  "csm": {
+   "age": 10,
+   "v": 0,
+   "s": 0,
+   "l": 3,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "held": true
  }
 }
