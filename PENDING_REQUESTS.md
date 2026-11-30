@@ -1143,3 +1143,55 @@ The catalog bundle build, data version stamp, catalog validator, guidance valida
 PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/274) and [flags](https://github.com/tokim25/movie-app-repo/pull/275).
 
 Co-authored with ChatGPT.
+
+2026-11-29 (Codex catalog batch) — Added 15 titles, nums 1452–1466.
+
+- 1452 A Cat in Paris (2010), CSM 9+, 65 min, Folimage. Poster verified with TMDB fallback.
+- 1453 A Child's Garden of Poetry (2011), CSM 4+, 27 min, HBO Family. Poster verified with TMDB fallback.
+- 1454 A Christmas Carol (1938) (1938), CSM 8+, 69 min, MGM. Poster verified with TMDB fallback.
+- 1455 A Christmas Carol (1951) (1951), CSM 8+, 86 min, Renown Film Productions. Poster verified with TMDB fallback.
+- 1456 A Christmas in Royal Fashion (2018), CSM 8+, 90 min, Hybrid Films. Poster verified with TMDB fallback.
+- 1457 A Christmas Karen (2022), CSM 10+, 98 min, FilmRise. Poster verified with TMDB fallback.
+- 1458 A Christmas Prince (2017), CSM 10+, 91 min, Netflix. Poster verified with TMDB fallback.
+- 1459 A Christmas Prince: The Royal Baby (2019), CSM 10+, 84 min, Netflix. Poster verified with TMDB fallback.
+- 1460 A Cowboy Christmas Romance (2023), CSM 10+, 85 min, Lifetime. Poster verified with TMDB fallback.
+- 1461 A Fish Tale (Help! I'm a Fish) (2000), CSM 6+, 77 min, A. Film. Poster verified with TMDB fallback.
+- 1462 A Garden Cartoon Movie: The Greatest Thing Ever! (2025), CSM 5+, 82 min, Garden Productions. Poster verified with TMDB fallback.
+- 1463 A Letter to Momo (2011), CSM 9+, 120 min, Production I.G. Poster verified with TMDB fallback.
+- 1464 A Make or Break Holiday (2025), CSM 10+, 84 min, Hallmark Channel. Poster verified with TMDB fallback.
+- 1465 A Merry Little Ex-Mas (2025), CSM 10+, 91 min, Netflix. Poster verified with TMDB fallback.
+- 1466 A Night at the Opera (1935), CSM 7+, 96 min, MGM. Poster verified with TMDB fallback.
+
+- **A Girl Like Her.** CSM 12+. The film dramatizes a teenager’s suicide attempt, shows her in a coma while her parents grieve, and includes sustained bullying, threats, slurs and strong profanity.
+- **A Monster Calls.** CSM 12+, PG-13. The story centers on a child facing his mother’s death from illness. A terrifying monster tells tales with a bloody killing and children who die, and the boy retaliates violently after sustained bullying.
+- **A Quiet Passion.** CSM 12+. The adult Emily Dickinson biopic features intense family arguments, photographs of Civil War casualties and multiple deaths followed by grief. Hold for family audience judgment.
+- **A Room with a View.** CSM 11+ with sex and nudity at 4. The adult romance includes a nude swimming scene, passionate kissing and a brief fatal stabbing with some blood.
+- **A Space in Time.** CSM 11+. The family documentary discusses a fatal childhood disease, expected causes of death and a parent feeling suicidal. It also includes upsetting conversations with the children about their prognosis and some nonsexual nudity. Hold for family audience judgment.
+- **Aaja Nachle.** Borderline for the family catalog despite CSM 11+. A child is caned until blood is visible, a chained person has stones thrown at them, and people fight and set property on fire. Characters also cope with a mentor's death. CSM scores violence 4.
+- **A Brilliant Young Mind.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-brilliant-young-mind
+- **A California Christmas.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-california-christmas
+- **A California Christmas: City Lights.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-california-christmas-city-lights
+- **A Complete Unknown.** R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/a-complete-unknown
+- **A Fistful of Dollars.** R or NC-17 rating. CSM 11+. Source: https://www.commonsensemedia.org/movie-reviews/a-fistful-of-dollars
+- **A Journal for Jordan.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-journal-for-jordan
+- **A Journey.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-journey
+- **A Man Called Otto.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-man-called-otto
+- **A Man Called Ove.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-man-called-ove
+- **A Most Beautiful Thing.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-most-beautiful-thing
+- **A Queen's Runway.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-queens-runway
+- **A Quiet Place: Day One.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/a-quiet-place-day-one
+- **A Quiet Place Part II.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/a-quiet-place-part-ii
+- **A Separation.** CSM age above 12. CSM 16+. Source: https://www.commonsensemedia.org/movie-reviews/a-separation
+- **A Soweto Love Story.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-soweto-love-story
+- **A Tale of Love and Darkness.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/a-tale-of-love-and-darkness
+- **A View to a Kill.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/a-view-to-a-kill
+
+The backlog has 1,177 unchecked candidates.
+
+This batch checked queue positions 123–172. It used 50 live Common Sense Media review requests and reused 0 saved reviews or existing duplicate decisions. The three batches shared one paced source reader.
+
+The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 318 Playwright tests all passed locally. The flags dry run and apply completed. The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 318 Playwright tests all passed locally.
+
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/276) and [flags](https://github.com/tokim25/movie-app-repo/pull/277).
+
+Co-authored with ChatGPT.
