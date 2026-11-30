@@ -8577,7 +8577,22 @@
   "to-the-arctic",
   "true-spirit",
   "un-disfraz-para-nicolas-a-costume-for-nicolas",
-  "underwater-dreams"
+  "underwater-dreams",
+  "veggietales-the-penniless-princess",
+  "what-we-leave-behind",
+  "whats-on-your-plate",
+  "young-mr-lincoln",
+  "youre-a-good-man-charlie-brown",
+  "16-wishes",
+  "1776",
+  "180-degrees-south",
+  "2001-a-space-odyssey",
+  "2040",
+  "5-centimeters-per-second",
+  "587-the-great-train-robbery",
+  "8-bit-christmas",
+  "a-beautiful-day-in-the-neighborhood",
+  "a-boy-called-christmas"
  ],
  "skipped": [
   {
@@ -9027,6 +9042,66 @@
   {
    "slug": "twilight",
    "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/twilight"
+  },
+  {
+   "slug": "walt-disney-animation-studios-short-films-collection",
+   "reason": "Disney’s D23 identifies the 2015 release as a home-video collection of 12 separately made animated shorts. The individual films are distinct releases, and the package has no standalone film or TV-special identity."
+  },
+  {
+   "slug": "zoboomafoo-play-day-at-animal-junction",
+   "reason": "This VHS packages material from the Zoboomafoo series. Its featured plot with lion cubs, serval kittens, and ducklings matches the distributor's Playtime series episode, with no distinct standalone film or TV special established."
+  },
+  {
+   "slug": "100-nights-of-hero",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/100-nights-of-hero"
+  },
+  {
+   "slug": "14-peaks-nothing-is-impossible",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/14-peaks-nothing-is-impossible"
+  },
+  {
+   "slug": "20th-century-girl",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/20th-century-girl"
+  },
+  {
+   "slug": "3-idiots",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/3-idiots"
+  },
+  {
+   "slug": "310-to-yuma",
+   "reason": "R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/310-to-yuma"
+  },
+  {
+   "slug": "45-years",
+   "reason": "R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/45-years"
+  },
+  {
+   "slug": "47-meters-down",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/47-meters-down"
+  },
+  {
+   "slug": "50-first-dates",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/50-first-dates"
+  },
+  {
+   "slug": "7-prisoners",
+   "reason": "R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/7-prisoners"
+  },
+  {
+   "slug": "7-women-and-a-murder",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/7-women-and-a-murder"
+  },
+  {
+   "slug": "80-for-brady",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/80-for-brady"
+  },
+  {
+   "slug": "9-to-5",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/9-to-5"
+  },
+  {
+   "slug": "a-beautiful-mind",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/a-beautiful-mind"
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",
