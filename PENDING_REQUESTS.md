@@ -1049,3 +1049,46 @@ The catalog bundle build, data version stamp, catalog validator, guidance valida
 PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/270) and [flags](https://github.com/tokim25/movie-app-repo/pull/271).
 
 Co-authored with ChatGPT.
+
+2026-11-29 (Codex catalog batch) — Added 15 titles, nums 1422–1436.
+
+- 1422 The Little Bear Movie (2001), CSM 4+, 75 min, Nelvana. Poster verified with TMDB fallback.
+- 1423 The Long Game (2023), CSM 10+, 112 min, Mucho Mas Media. Poster verified with TMDB fallback.
+- 1424 The Mighty Macs (2009), CSM 7+, 99 min, Quaker Media. Poster verified with TMDB fallback.
+- 1425 The Miracle Worker (1962), CSM 10+, 107 min, MGM. Poster verified with TMDB fallback.
+- 1426 The Only Girl in the Orchestra (2023), CSM 8+, 34 min, Netflix. Poster verified with TMDB fallback.
+- 1427 The Powerpuff Girls Movie (2002), CSM 6+, 74 min, Warner Bros.. Poster verified with TMDB fallback.
+- 1428 The Smeds and the Smoos (2022), CSM 3+, 26 min, Magic Light Pictures. Poster verified with TMDB fallback.
+- 1429 The Snowman (1982), CSM 3+, 26 min, Channel 4. Poster verified with TMDB fallback.
+- 1430 The Snowman and the Snowdog (2012), CSM 3+, 24 min, Channel 4. Poster verified with TMDB fallback.
+- 1431 The Swan Princess: A Royal Wedding (2020), CSM 5+, 82 min, Sony Pictures. Poster verified with TMDB fallback.
+- 1432 Thomas & Friends: Blue Mountain Mystery: The Movie (2012), CSM 3+, 61 min, HIT Entertainment. Poster verified with TMDB fallback.
+- 1433 To the Arctic (2012), CSM 6+, 40 min, MacGillivray Freeman Films. Poster verified with TMDB fallback.
+- 1434 True Spirit (2023), CSM 10+, 109 min, Netflix. Poster verified with TMDB fallback.
+- 1435 Un Disfraz para Nicolas (A Costume for Nicolas) (2020), CSM 8+, 80 min, Fotosíntesis Media. Poster verified with TMDB fallback.
+- 1436 Underwater Dreams (2014), CSM 10+, 85 min, 50 Eggs Films. Poster verified with TMDB fallback.
+
+- **The Lord of the Rings: The Return of the King.** CSM 11+ with violence at 4. The PG-13 film shows severed heads, an on-screen strangling, a finger bitten off and repeated fatal battle injuries.
+- **The Martian.** CSM 12+ and language 4. The PG-13 film shows an astronaut pulling out a metal fragment and stapling the bloody wound, marked weight loss and long periods of life-threatening peril.
+- **The Mummy (1932).** CSM 9+ vintage adult horror with a resurrected mummy, killings, people impaled on spears and a person buried alive. Hold for a family catalog decision.
+- **The Sisterhood of the Traveling Pants.** CSM 12+. A mother’s death by suicide, a seriously ill child hospitalized with leukemia, and implied sex between a teen and an older soccer coach make this youth drama borderline for a family catalog.
+- **The Young Lions.** CSM 12+ with violence and drinking/smoking at 4. This adult WWII drama depicts battle deaths, fields of corpses, an assault and antisemitic violence, and discusses killings in a concentration camp.
+- **Thirteen Lives.** CSM 11+ with violence at 4. The rescue drama depicts children in intense sustained peril, a drowning on camera, bloody injuries and children being anesthetized for the rescue.
+- **Three Minutes: A Lengthening.** CSM 11+ with violence at 4. The historical documentary recounts the murder of Jewish residents in the Holocaust and includes detailed descriptions of beatings, shootings, death camps and implied sexual assault.
+- **Three of Us.** CSM 10+. This adult relationship drama follows a middle-aged woman’s early-onset dementia and painful recollections, including a narrated account of parental alcoholism and domestic violence. Hold for family audience judgment.
+- **Thunderpants.** The intended audience includes children, but the CSM 8+ comedy combines bodily-function jokes with abusive bullying and adults striking children, an on-screen accidental death, and a blindfolded character put in front of a firing squad.
+- **tick, tick...BOOM!.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/tick-tickboom
+- **Till.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/till
+- **Twilight.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/twilight
+
+The backlog has 1,239 unchecked candidates.
+
+This batch checked queue positions 59–85. It used 22 live Common Sense Media review requests and reused 5 saved reviews or existing duplicate decisions. The three batches shared one paced source reader.
+
+The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 318 Playwright tests all passed locally. The flags dry run and apply completed. The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 318 Playwright tests all passed locally.
+
+Verification count correction for batches 14–16. Each titles and flags branch passed all 21 unit tests. The earlier summaries omitted the count.
+
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/272) and [flags](https://github.com/tokim25/movie-app-repo/pull/273).
+
+Co-authored with ChatGPT.
