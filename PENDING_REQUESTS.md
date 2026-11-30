@@ -968,3 +968,39 @@ The catalog bundle build, data version stamp, catalog validator, guidance valida
 PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/266) and [flags](https://github.com/tokim25/movie-app-repo/pull/267).
 
 Co-authored with ChatGPT.
+
+2026-11-29 (Codex catalog batch) — Added 15 titles, nums 1392–1406.
+
+- 1392 Resort to Love (2021), CSM 11+, 101 min, Netflix. Poster verified with TMDB fallback.
+- 1393 River City Drumbeat (2019), CSM 10+, 95 min, Owsley Brown Presents. Poster verified with TMDB fallback.
+- 1394 Roman Holiday (1953), CSM 9+, 118 min, Paramount Pictures. Poster verified with TMDB fallback.
+- 1395 Roxy Hunter and the Secret of the Shaman (2008), CSM 8+, 90 min, Nickelodeon. Poster verified with TMDB fallback.
+- 1396 Ruby's Studio: The Feelings Show (2010), CSM 4+, 45 min, The Mother Company. Poster verified with TMDB fallback.
+- 1397 Ruby's Studio: The Friendship Show (2012), CSM 4+, 40 min, The Mother Company. Poster verified with TMDB fallback.
+- 1398 Ruby's Studio: The Safety Show (2013), CSM 4+, 45 min, The Mother Company. Poster verified with TMDB fallback.
+- 1399 Running the Bases (2022), CSM 8+, 127 min, UP2U Films. Poster verified with TMDB fallback.
+- 1400 Sally (2025), CSM 10+, 104 min, National Geographic. Poster verified with TMDB fallback.
+- 1401 Scared Shrekless (2010), CSM 6+, 21 min, DreamWorks. Poster verified with TMDB fallback.
+- 1402 Searching for Bobby Fischer (1993), CSM 8+, 111 min, Paramount Pictures. Poster verified with TMDB fallback.
+- 1403 Secret Lives of Orangutans (2024), CSM 8+, 80 min, Silverback Films. Poster verified with TMDB fallback.
+- 1404 Sesame Street: Abby in Wonderland (2008), CSM 3+, 45 min, Sesame Workshop. Poster verified with TMDB fallback.
+- 1405 Sleepless in Seattle (1993), CSM 11+, 100 min, Sony Pictures. Poster verified with TMDB fallback.
+- 1406 Spellbound (2002), CSM 8+, 96 min, THINKFilm. Poster verified with TMDB fallback.
+
+- **Runner.** Borderline for the family catalog despite CSM 11+. This documentary shows real dead bodies in wartime footage and includes firsthand accounts of child abuse, captivity, and years of separation from parents. CSM scores violence 4.
+- **Samson and Delilah.** Borderline for the family catalog despite CSM 11+. This 1949 biblical epic shows bloody fighting, prisoners being whipped and attacked, and an extended scene with a real lion in which Samson kills it. CSM scores violence 4.
+- **School Ties.** Borderline CSM 12+. The film includes frequent antisemitic slurs, a bloody bigoted brawl, references to suicide, nudity in a group shower, and underage drinking.
+- **Schoolhouse Rock! The Election Collection.** A 2008 Disney DVD collecting previously aired television shorts, as described by CSM and the educational disc catalog.
+- **Sentimental Value.** R or NC-17 rating. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/sentimental-value
+- **Small Things Like These.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/small-things-like-these
+- **Spectre.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/spectre
+
+The backlog has 1,274 unchecked candidates.
+
+This batch checked queue positions 72–93. It used 22 live Common Sense Media review requests and reused 0 saved reviews or existing duplicate decisions. The three batches shared one paced source reader.
+
+The catalog bundle build, data version stamp, catalog validator, guidance validator, undefined unit tests and 318 Playwright tests all passed locally. The flags dry run and apply completed. The catalog bundle build, data version stamp, catalog validator, guidance validator, undefined unit tests and 318 Playwright tests all passed locally.
+
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/268) and [flags](https://github.com/tokim25/movie-app-repo/pull/269).
+
+Co-authored with ChatGPT.
