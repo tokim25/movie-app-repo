@@ -4551,5 +4551,219 @@
    "on": "2026-11-30"
   },
   "rule": 1
+ },
+ "1452": {
+  "csm": {
+   "age": 9,
+   "v": 3,
+   "s": 1,
+   "l": 1,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1
+ },
+ "1453": {
+  "csm": {
+   "age": 4,
+   "v": 1,
+   "s": 1,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1
+ },
+ "1454": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 0,
+   "l": 1,
+   "d": 2,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1
+ },
+ "1455": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1
+ },
+ "1456": {
+  "csm": {
+   "age": 8,
+   "v": 1,
+   "s": 1,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1
+ },
+ "1457": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 2,
+   "l": 3,
+   "d": 3,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1458": {
+  "csm": {
+   "age": 10,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1459": {
+  "csm": {
+   "age": 10,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1460": {
+  "csm": {
+   "age": 10,
+   "v": 1,
+   "s": 2,
+   "l": 3,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1461": {
+  "csm": {
+   "age": 6,
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "A storm sweeps them overboard, and a hostile fish, a shark and armies of crabs threaten them",
+    "why": "The review describes the depicted storm and repeated physical attacks involving crabs and fish."
+   }
+  }
+ },
+ "1462": {
+  "csm": {
+   "age": 5,
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "Two fires put children in danger, and one starts when a clumsy dinosaur causes trouble",
+    "why": "The review describes on-screen fire scenes that put children in immediate danger."
+   }
+  }
+ },
+ "1463": {
+  "csm": {
+   "age": 9,
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "Eerie goblins follow her, one pushes her into water, and a wild boar chases them",
+    "why": "The push into water and the boar pursuit are both depicted on screen."
+   }
+  }
+ },
+ "1464": {
+  "csm": {
+   "age": 10,
+   "v": 1,
+   "s": 1,
+   "l": 0,
+   "d": 2,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1465": {
+  "csm": {
+   "age": 10,
+   "v": 1,
+   "s": 2,
+   "l": 3,
+   "d": 2,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1466": {
+  "csm": {
+   "age": 7,
+   "v": 1,
+   "s": 1,
+   "l": 0,
+   "d": 3,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "adj": {
+   "drinking": {
+    "kind": "depicted",
+    "quote": "Groucho often has a cigar, and other characters drink and smoke, including from a hookah",
+    "why": "Cigar smoking recurs on screen, and the review also describes visible alcohol use and hookah smoking."
+   }
+  }
  }
 }
