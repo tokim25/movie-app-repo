@@ -49,7 +49,7 @@ test('opening a list plays the passport flight, then leaves only the real page',
   await expect(page.locator('#openListName')).toBeFocused();
   await settleAnimations(page);
   await expect(page.locator('#openListName')).toHaveText('Christmas movies');
-  await expect(page.locator('#listOpen .passport')).toHaveCSS('opacity', '1');
+  await expect(page.locator('#listOpen .ppSpread')).toHaveCSS('opacity', '1');
 });
 
 test('Back flies the cover home to its card and focuses it', async ({ page }) => {
