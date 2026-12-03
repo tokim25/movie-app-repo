@@ -73,6 +73,25 @@ test('the case cover hides its front once it swings past edge-on', async ({ page
   await expect(back).toHaveCSS('opacity', '1');
 });
 
+// The disc's numbers drew through the closed cover on its way home, because
+// the cover and the tray copy under it shared a plane. The tray now goes once
+// the cover has shut, and the cover sits just above it.
+test('Back hides the disc tray once the case has shut', async ({ page }) => {
+  await startOn(page, '2026-12-18T19:00:00');
+  await openLists(page);
+  await page.locator('#listsBody .passport.hero').click();
+  await settleAnimations(page);
+  await page.locator('#listsBackBtn').click();
+  const under = page.locator('.ppFlight .ppUnder');
+  const seek = ms => page.evaluate(t => document.getAnimations().forEach(a => { a.pause(); a.currentTime = t; }), ms);
+  // The case shuts by about 430ms, then flies home.
+  await seek(200);
+  await expect(under).toHaveCSS('opacity', '1');
+  await seek(600);
+  await expect(under).toHaveCSS('opacity', '0');
+  expect(await page.locator('.ppFlight .ppLeaf').evaluate(el => getComputedStyle(el).transform)).toContain('matrix3d');
+});
+
 test('Back flies the cover home to its card and focuses it', async ({ page }) => {
   await startOn(page, '2026-12-18T19:00:00');
   await openLists(page);

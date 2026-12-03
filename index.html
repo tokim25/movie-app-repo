@@ -6209,8 +6209,9 @@ function ppBuildFlight({ cover, pageRect, leftPage, rightPage }){
   ppPlace(book, pageRect);
   const shadow = ppDiv('ppFlightShadow');
   book.appendChild(shadow);
+  let under = null;
   if(rightPage){
-    const under = ppDiv('ppUnder');
+    under = ppDiv('ppUnder');
     under.appendChild(rightPage);
     book.appendChild(under);
   }
@@ -6226,12 +6227,16 @@ function ppBuildFlight({ cover, pageRect, leftPage, rightPage }){
   book.appendChild(leaf);
   flight.appendChild(book);
   document.body.appendChild(flight);
-  return { flight, book, shadow, leaf, cover, back, frontShade, backShade };
+  return { flight, book, shadow, under, leaf, cover, back, frontShade, backShade };
 }
 // The cover's front shows until the leaf is edge-on, then its back takes over.
 // The same easing as the turn keeps the swap at exactly 90 degrees. Safari
 // does not always hide a face's own layers (the posters, the badge) with
 // backface-visibility alone, which drew them mirrored on the insert.
+// The cover sits 1px toward the viewer, so it never shares a plane with the
+// tray under it. In the same plane, browsers can draw the tray (the disc's
+// numbers) on top of the closed cover.
+const PP_LIFT = 'translateZ(1px) ';
 function ppFaces(parts, opening, timing){
   const show = [{ opacity: 1 }, { opacity: 1, offset: 0.5 }, { opacity: 0, offset: 0.5 }, { opacity: 0 }];
   const hide = [{ opacity: 0 }, { opacity: 0, offset: 0.5 }, { opacity: 1, offset: 0.5 }, { opacity: 1 }];
@@ -6304,7 +6309,7 @@ function openListWithFlight(card, id){
     ], { duration: fly1, easing: 'ease-in-out', fill: 'forwards' }),
     ...ppSpreadPosters(parts.cover, D),
     // ...then swings open on the spine and lands as the left page.
-    parts.leaf.animate([{ transform: 'rotateY(0deg)' }, { transform: 'rotateY(-180deg)' }],
+    parts.leaf.animate([{ transform: PP_LIFT + 'rotateY(0deg)' }, { transform: PP_LIFT + 'rotateY(-180deg)' }],
       { duration: D - fly1, delay: fly1, easing: 'cubic-bezier(0.45, 0, 0.25, 1)', fill: 'both' }),
     ...ppFaces(parts, true, { duration: D - fly1, delay: fly1, easing: 'cubic-bezier(0.45, 0, 0.25, 1)', fill: 'both' }),
     parts.frontShade.animate([{ opacity: 0 }, { opacity: 1 }], { duration: (D - fly1) / 2, delay: fly1, easing: 'ease-in', fill: 'both' }),
@@ -6364,8 +6369,11 @@ function closeListWithFlight(){
   const turn = D * 0.42;
   const anims = [
     // The cover closes over the right page...
-    parts.leaf.animate([{ transform: 'rotateY(-180deg)' }, { transform: 'rotateY(0deg)' }], { duration: turn, easing: 'cubic-bezier(0.45, 0, 0.25, 1)', fill: 'both' }),
+    parts.leaf.animate([{ transform: PP_LIFT + 'rotateY(-180deg)' }, { transform: PP_LIFT + 'rotateY(0deg)' }], { duration: turn, easing: 'cubic-bezier(0.45, 0, 0.25, 1)', fill: 'both' }),
     ...ppFaces(parts, false, { duration: turn, easing: 'cubic-bezier(0.45, 0, 0.25, 1)', fill: 'both' }),
+    // Once the cover is shut, the tray under it goes, so nothing on the disc
+    // can show through the closed case on its way home.
+    parts.under.animate([{ opacity: 1 }, { opacity: 1, offset: 0.99 }, { opacity: 0 }], { duration: turn, fill: 'both' }),
     parts.backShade.animate([{ opacity: 0 }, { opacity: 1 }], { duration: turn / 2, easing: 'ease-in', fill: 'both' }),
     parts.frontShade.animate([{ opacity: 1 }, { opacity: 0 }], { duration: turn / 2, delay: turn / 2, easing: 'ease-out', fill: 'both' }),
     // ...then the closed passport flies home to its place in the grid.
