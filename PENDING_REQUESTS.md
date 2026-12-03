@@ -1195,3 +1195,5 @@ The catalog bundle build, data version stamp, catalog validator, guidance valida
 PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/276) and [flags](https://github.com/tokim25/movie-app-repo/pull/277).
 
 Co-authored with ChatGPT.
+
+12/3/2026 — Weekly run. Request sheet: nothing new since 9/25. CSM's new kids' list: nothing new to add. Monster High: New Ghoul at School, A Merry Christmas Wish and Sense and Sensibility were skipped again for last week's reasons, and Hershey (10+) is still waiting on tokim25. Four catalog entries first written from snippets now have full CSM reviews, so I upgraded them from the real pages: Tom and Jerry: Forbidden Compass (#1060, 6+), Monster Mia (#1096, 6+), Double Trouble (#1097, 8+) and Chickenhare and the Secret of the Groundhog (#1101, 8+). New `ca`, `full`, `srcUrl` and guidance. Studio and runtime are unchanged. Flags for the four go in a separate PR.
