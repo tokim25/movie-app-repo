@@ -248,6 +248,8 @@ function reportError(err){
     --pp-bg:#FFFFFF;
     --pp-line:rgba(17,17,17,0.12);
     --pp-shadow:rgba(17,17,17,0.10);
+    --pp-case:#1E1E23;
+    --pp-case-edge:#3A3A42;
     --pp-disc:#FFF0F3;
     --pp-icon:#B30E3F;
     --on-accent:#FFFFFF;
@@ -3165,6 +3167,7 @@ function reportError(err){
      Each new collection gets a small, reusable palette. Colors repeat across
      audiences so hue adds delight without becoming an identity label. */
   .listCover, .tuckedRow, .medal-xs{
+    --icon-deep:#B30E3F;
     --icon-tint:#F8CEDA;
     --icon-1:var(--icon-tint);
     --icon-2:var(--accent);
@@ -3174,24 +3177,49 @@ function reportError(err){
     --icon-tint:var(--icon-1, #F8CEDA);
     color:var(--icon-line, #64243C);
   }
-  [data-list-icon="ramadan-eid"]{ --icon-1:var(--icon-violet); --icon-2:#E4A42C; --icon-3:var(--icon-aqua); }
-  [data-list-icon="muslim-kids-at-the-center"]{ --icon-1:var(--icon-aqua); --icon-2:#D49A25; --icon-3:var(--icon-violet); }
-  [data-list-icon="sibling-teams"]{ --icon-1:var(--icon-blue); --icon-2:var(--icon-orange); --icon-3:var(--icon-lime); }
-  [data-list-icon="girls-lead-the-way"]{ --icon-1:var(--icon-violet); --icon-2:var(--icon-orange); --icon-3:var(--icon-rose); }
-  [data-list-icon="food-family-and-the-table"]{ --icon-1:var(--icon-orange); --icon-2:var(--icon-sage); --icon-3:var(--icon-gold); }
-  [data-list-icon="inventors-and-problem-solvers"]{ --icon-1:var(--icon-gold); --icon-2:var(--icon-blue); --icon-3:var(--icon-violet); }
-  [data-list-icon="around-the-world"]{ --icon-1:var(--icon-blue); --icon-2:var(--icon-lime); --icon-3:var(--icon-orange); }
-  [data-list-icon="nothing-but-net"]{ --icon-1:var(--icon-orange); --icon-2:var(--icon-blue); --icon-3:var(--icon-gold); }
-  [data-list-icon="the-beautiful-game"]{ --icon-1:var(--icon-lime); --icon-2:var(--icon-blue); --icon-3:var(--icon-orange); }
-  [data-list-icon="friday-night-football"]{ --icon-1:var(--icon-gold); --icon-2:var(--icon-violet); --icon-3:var(--icon-blue); }
-  [data-list-icon="ice-snow-and-underdogs"]{ --icon-1:var(--icon-sky); --icon-2:var(--icon-violet); --icon-3:var(--icon-aqua); }
-  [data-list-icon="wheels-and-waves"]{ --icon-1:var(--icon-aqua); --icon-2:var(--icon-orange); --icon-3:var(--icon-violet); }
-  [data-list-icon="girls-in-the-game"]{ --icon-1:var(--icon-rose); --icon-2:var(--icon-gold); --icon-3:var(--icon-blue); }
-  [data-list-icon="black-joy-family-big-dreams"]{ --icon-1:var(--icon-gold); --icon-2:var(--icon-violet); --icon-3:var(--icon-aqua); }
-  [data-list-icon="latino-families-many-stories"]{ --icon-1:var(--icon-orange); --icon-2:var(--icon-aqua); --icon-3:var(--icon-rose); }
-  [data-list-icon="asian-families-many-stories"]{ --icon-1:var(--icon-blue); --icon-2:var(--icon-orange); --icon-3:var(--icon-lime); }
-  [data-list-icon="more-than-one-culture-at-home"]{ --icon-1:var(--icon-violet); --icon-2:var(--icon-aqua); --icon-3:var(--icon-orange); }
-  [data-list-icon="families-with-pride"]{ --icon-1:#F3A29A; --icon-2:#F0CA62; --icon-3:#79C9C3; }
+  [data-list-icon="ramadan-eid"]{ --icon-1:var(--icon-violet); --icon-2:#E4A42C; --icon-3:var(--icon-aqua); --icon-deep:#6338AE; }
+  [data-list-icon="muslim-kids-at-the-center"]{ --icon-1:var(--icon-aqua); --icon-2:#D49A25; --icon-3:var(--icon-violet); --icon-deep:#2E7A74; }
+  [data-list-icon="sibling-teams"]{ --icon-1:var(--icon-blue); --icon-2:var(--icon-orange); --icon-3:var(--icon-lime); --icon-deep:#2773AF; }
+  [data-list-icon="girls-lead-the-way"]{ --icon-1:var(--icon-violet); --icon-2:var(--icon-orange); --icon-3:var(--icon-rose); --icon-deep:#6338AE; }
+  [data-list-icon="food-family-and-the-table"]{ --icon-1:var(--icon-orange); --icon-2:var(--icon-sage); --icon-3:var(--icon-gold); --icon-deep:#A9581E; }
+  [data-list-icon="inventors-and-problem-solvers"]{ --icon-1:var(--icon-gold); --icon-2:var(--icon-blue); --icon-3:var(--icon-violet); --icon-deep:#8B6718; }
+  [data-list-icon="around-the-world"]{ --icon-1:var(--icon-blue); --icon-2:var(--icon-lime); --icon-3:var(--icon-orange); --icon-deep:#2773AF; }
+  [data-list-icon="nothing-but-net"]{ --icon-1:var(--icon-orange); --icon-2:var(--icon-blue); --icon-3:var(--icon-gold); --icon-deep:#A9581E; }
+  [data-list-icon="the-beautiful-game"]{ --icon-1:var(--icon-lime); --icon-2:var(--icon-blue); --icon-3:var(--icon-orange); --icon-deep:#637623; }
+  [data-list-icon="friday-night-football"]{ --icon-1:var(--icon-gold); --icon-2:var(--icon-violet); --icon-3:var(--icon-blue); --icon-deep:#8B6718; }
+  [data-list-icon="ice-snow-and-underdogs"]{ --icon-1:var(--icon-sky); --icon-2:var(--icon-violet); --icon-3:var(--icon-aqua); --icon-deep:#2F7498; }
+  [data-list-icon="wheels-and-waves"]{ --icon-1:var(--icon-aqua); --icon-2:var(--icon-orange); --icon-3:var(--icon-violet); --icon-deep:#2E7A74; }
+  [data-list-icon="girls-in-the-game"]{ --icon-1:var(--icon-rose); --icon-2:var(--icon-gold); --icon-3:var(--icon-blue); --icon-deep:#C2244F; }
+  [data-list-icon="black-joy-family-big-dreams"]{ --icon-1:var(--icon-gold); --icon-2:var(--icon-violet); --icon-3:var(--icon-aqua); --icon-deep:#8B6718; }
+  [data-list-icon="latino-families-many-stories"]{ --icon-1:var(--icon-orange); --icon-2:var(--icon-aqua); --icon-3:var(--icon-rose); --icon-deep:#A9581E; }
+  [data-list-icon="asian-families-many-stories"]{ --icon-1:var(--icon-blue); --icon-2:var(--icon-orange); --icon-3:var(--icon-lime); --icon-deep:#2773AF; }
+  [data-list-icon="more-than-one-culture-at-home"]{ --icon-1:var(--icon-violet); --icon-2:var(--icon-aqua); --icon-3:var(--icon-orange); --icon-deep:#6338AE; }
+  [data-list-icon="families-with-pride"]{ --icon-1:#F3A29A; --icon-2:#F0CA62; --icon-3:#79C9C3; --icon-deep:#C33122; }
+  [data-list-icon="hanukkah"]{ --icon-1:#8EBFE6; --icon-2:#F3D28A; --icon-3:#BFDCEB; --icon-deep:#1F5A9E; }
+  [data-list-icon="passover"]{ --icon-1:#C9B7E8; --icon-2:#E4A42C; --icon-3:#BCD8C5; --icon-deep:#6338AE; }
+  [data-list-icon="easter"]{ --icon-1:#F8CEDA; --icon-2:#CADD8C; --icon-3:#C9B7E8; --icon-deep:#C32250; }
+  [data-list-icon="thanksgiving"]{ --icon-1:#F2A36B; --icon-2:#B5652B; --icon-3:#F3D28A; --icon-deep:#A9581E; }
+  [data-list-icon="christmas"]{ --icon-1:#E9837A; --icon-2:#2F7D4F; --icon-3:#A9D4B0; --icon-deep:#B82B1E; }
+  [data-list-icon="snow-day"]{ --icon-1:#BFDCEB; --icon-2:#8EBFE6; --icon-3:#E6F0F7; --icon-deep:#2773AF; }
+  [data-list-icon="spooky-not-too-scary"]{ --icon-1:#F2A36B; --icon-2:#7B5BB5; --icon-3:#C9B7E8; --icon-deep:#5B3A99; }
+  [data-list-icon="dia-de-los-muertos"]{ --icon-1:#F29BC0; --icon-2:#F2A36B; --icon-3:#91D5D0; --icon-deep:#C32267; }
+  [data-list-icon="baseball"]{ --icon-1:#8EBFE6; --icon-2:#C9184A; --icon-3:#F3EBD8; --icon-deep:#1F4E8C; }
+  [data-list-icon="good-teammates"]{ --icon-1:#CADD8C; --icon-2:#8EBFE6; --icon-3:#F3D28A; --icon-deep:#637623; }
+  [data-list-icon="underdogs"]{ --icon-1:#F3D28A; --icon-2:#C9184A; --icon-3:#F2A36B; --icon-deep:#8B6718; }
+  [data-list-icon="eighties"]{ --icon-1:#F29BC0; --icon-2:#91D5D0; --icon-3:#C9B7E8; --icon-deep:#B0186A; }
+  [data-list-icon="nineties"]{ --icon-1:#91D5D0; --icon-2:#C9B7E8; --icon-3:#F3D28A; --icon-deep:#2E7A74; }
+  [data-list-icon="summer-break"]{ --icon-1:#F3D28A; --icon-2:#91D5D0; --icon-3:#F2A36B; --icon-deep:#8B6718; }
+  [data-list-icon="back-to-school"]{ --icon-1:#F3D28A; --icon-2:#C9184A; --icon-3:#BCD8C5; --icon-deep:#8B6718; }
+  [data-list-icon="studio-ghibli"]{ --icon-1:#BCD8C5; --icon-2:#8EBFE6; --icon-3:#CADD8C; --icon-deep:#2E6B45; }
+  [data-list-icon="dogs"]{ --icon-1:#F2C69B; --icon-2:#B5652B; --icon-3:#BFDCEB; --icon-deep:#A05E1C; }
+  [data-list-icon="read-the-book-first"]{ --icon-1:#E8D9B8; --icon-2:#8A5A44; --icon-3:#BCD8C5; --icon-deep:#876A2C; }
+  [data-list-icon="award-winners"]{ --icon-1:#F3D28A; --icon-2:#B8862B; --icon-3:#EFE3C2; --icon-deep:#7A5A0C; }
+  [data-list-icon="funny-for-grown-ups-too"]{ --icon-1:#F3D28A; --icon-2:#F2A36B; --icon-3:#EFA9BC; --icon-deep:#8B6718; }
+  [data-list-icon="made-by-hand"]{ --icon-1:#E8D9B8; --icon-2:#F2A36B; --icon-3:#BCD8C5; --icon-deep:#876A2C; }
+  [data-list-icon="real-life-adventures"]{ --icon-1:#BCD8C5; --icon-2:#8EBFE6; --icon-3:#F3D28A; --icon-deep:#2E7A47; }
+  [data-list-icon="sing-along-musicals"]{ --icon-1:#EFA9BC; --icon-2:#C9B7E8; --icon-3:#F3D28A; --icon-deep:#C2244F; }
+  /* A case and an open case carry their list's colors without taking the icon's line color. */
+  .passport[data-list-icon], .ppSpread[data-list-icon]{ color:var(--ink); }
   .storyHead{ padding:6px 0 10px; }
   .storyHead h1{ margin:0; }
   .storySub{ color:var(--ink-soft); margin:6px 0 0; font-size:15px; }
@@ -3214,27 +3242,73 @@ function reportError(err){
   .medal-xs{ width:30px; height:30px; background:var(--cv-bg); }
   .medal-xs svg{ width:20px; height:20px; }
 
-  /* Passport covers: each list on the Lists tab is a closed passport, spine on
-     the left. Opening a list grows this same cover onto the right page of the
-     open passport at the top of the list and swings it open, so the closed
-     book and the card are one design. */
-  .ppStack{ display:grid; grid-template-columns:repeat(auto-fill, minmax(152px, 1fr)); gap:14px; }
+  /* DVD cases: each list on the Lists tab is a closed keep-case, the paper
+     cover under a clear sleeve, the spine on the left. Opening a list grows
+     this same case onto the disc tray at the top of the list and swings it
+     open, so the closed case and the card are one design. (The class names
+     still say passport, from the design this replaced.) */
+  .ppStack{ display:grid; grid-template-columns:repeat(auto-fill, minmax(132px, 1fr)); gap:14px; }
   .passport{
     position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px;
-    width:100%; aspect-ratio:3 / 4; min-height:0; padding:18px 12px 16px 24px; margin:0; border:0;
-    border-radius:6px 22px 22px 6px;
-    background:var(--pp-bg); color:var(--ink); font:inherit; text-align:center;
-    box-shadow:0 0 0 1px var(--pp-line), 0 8px 24px var(--pp-shadow), 0 2px 4px var(--pp-shadow);
+    width:100%; aspect-ratio:5 / 7; padding:10px 8px; gap:6px; margin:0;
+    border:3px solid var(--pp-case); border-left-width:9px; border-radius:6px;
+    background:var(--pp-bg); background-clip:padding-box; color:var(--ink); font:inherit; text-align:center;
+    box-shadow:0 0 0 1px var(--pp-case-edge), 0 8px 24px var(--pp-shadow), 0 2px 4px var(--pp-shadow);
   }
-  .passport::before{ content:""; position:absolute; left:11px; top:14px; bottom:14px; width:2px; border-radius:1px; background:var(--pp-line); }
-  .passport .ppId{ gap:6px; width:100%; }
-  .passport .ppName{ font-size:16px; line-height:1.2; }
-  .passport .ppSub{ font-size:12.5px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
-  .passport .ppWhen{ margin-top:0; font-size:12px; }
-  .passport .ppStats{ flex-direction:row; justify-content:center; gap:14px; padding-left:0; }
-  .passport .ppStat{ padding:0; border-bottom:0; }
-  .passport .ppNum{ font-size:17px; }
-  .passport .ppLbl{ font-size:10.5px; }
+  /* Spine ridges on the left edge, and the sheen of the clear sleeve. */
+  .passport::before{
+    content:""; position:absolute; left:-7px; top:10%; bottom:10%; width:5px; border-radius:1px; pointer-events:none;
+    background:repeating-linear-gradient(to bottom, rgba(255,255,255,0.16) 0 2px, transparent 2px 7px);
+  }
+  .passport::after{
+    content:""; position:absolute; inset:0; pointer-events:none;
+    background:linear-gradient(118deg, rgba(255,255,255,0.55) 0 14%, rgba(255,255,255,0) 30%);
+    mix-blend-mode:soft-light;
+  }
+  /* The cover is a movie cover: one hero poster (the first of the list's
+     posters to load) fills the top, and the name sits on a solid band in the
+     list's deep color below it, so text never sits on a picture. With no
+     poster, the list's icon on its own color takes the poster's place. One
+     number runs along the bottom. --icon-deep is checked for 5:1 on white. */
+  .passport{ padding:0; gap:0; justify-content:flex-start; }
+  /* Every case in a row matches the tallest; the 5:7 shape is the minimum. */
+  .ppStack > .passport{ align-self:stretch; }
+  .passport .ppId{ flex:1 1 auto; width:100%; gap:0; align-items:stretch; }
+  .passport .ppArt{ flex:1 1 0; position:relative; display:block; min-height:84px; margin:0; padding:0; overflow:hidden;
+    background:var(--icon-1, var(--accent-soft)); }
+  .passport .ppFan{ position:absolute; inset:0; width:auto; height:auto; display:block; }
+  .passport .ppFan .ppFanPoster.hasLoadedPoster{ position:absolute; inset:0; width:100%; height:100%; aspect-ratio:auto;
+    border:0; border-radius:0; box-shadow:none; transform:none !important; margin:0 !important; z-index:auto; }
+  /* The card's chosen lead poster shows once it loads; until then, or if it
+     fails, the first poster that loaded does. */
+  .passport .ppFan:has(.ppHero.hasLoadedPoster) .ppFanPoster:not(.ppHero),
+  .passport .ppFan:not(:has(.ppHero.hasLoadedPoster)) .ppFanPoster.hasLoadedPoster ~ .ppFanPoster{ display:none; }
+  .passport .ppFanPoster img{ object-position:center top; }
+  .passport .ppCollectionArt .medal{ width:auto; height:auto; border-radius:0; background:none; box-shadow:none; }
+  .passport .ppCollectionArt svg{ width:64px; height:64px; }
+  /* "Now showing" is a round sticker on the corner, like a store sticker. */
+  .passport .ppBadge{ left:auto; right:6px; top:6px; bottom:auto; width:44px; height:44px; padding:0; border-radius:50%;
+    display:grid; place-items:center; white-space:normal; text-align:center; font-size:7.5px; line-height:1.05;
+    transform:rotate(12deg); box-shadow:0 2px 4px rgba(0,0,0,0.3); }
+  .passport .ppName, .passport .ppSub, .passport .ppWhen{
+    background:var(--icon-deep); color:#FFFFFF; text-align:left; padding:0 8px; margin:0; }
+  .passport .ppName{ padding-top:7px; padding-bottom:2px; font-size:15px; line-height:1.1; }
+  .passport .ppSub{ padding-bottom:6px; font-size:10.5px; line-height:1.25; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .passport .ppSub + .ppWhen{ margin-top:-3px; }
+  .passport .ppWhen{ padding-bottom:6px; font-size:10px; font-weight:700; }
+  .passport > .ppStats{ flex-direction:row; justify-content:center; gap:0; padding:5px 6px; background:var(--pp-bg); }
+  .passport .ppStat{ display:flex; align-items:baseline; gap:4px; padding:0; border-bottom:0; }
+  .passport .ppStat:not(:first-child){ display:none; }
+  .passport .ppNum{ font-size:12px; line-height:1.2; }
+  .passport .ppLbl{ margin-top:0; font-size:11px; color:var(--ink); }
+  /* The open case's insert keeps a color band with a sunburst at its top. */
+  .ppPageL > .ppArt{
+    align-self:stretch; display:flex; justify-content:center; padding:12px 0 14px;
+    background:
+      repeating-conic-gradient(from 0deg at 50% 55%, rgba(255,255,255,0.32) 0deg 9deg, transparent 9deg 18deg),
+      radial-gradient(circle at 50% 55%, color-mix(in oklab, var(--icon-1, var(--accent-soft)) 70%, white) 0 30%, transparent 70%),
+      linear-gradient(165deg, var(--icon-1, var(--accent-soft)), var(--icon-3, var(--accent-soft)));
+  }
   button.passport{ cursor:pointer; }
   .ppId{ display:flex; flex-direction:column; align-items:center; gap:8px; text-align:center; min-width:0; }
   .ppFan{
@@ -3465,14 +3539,13 @@ function reportError(err){
     .qbBtn span{ white-space:nowrap; }
   }
   @media (max-width:360px){
-    .passport{ padding:16px 10px 14px 22px; }
-    .ppFan{ width:96px; height:76px; }
-    .ppFanPoster{ width:42px; }
-    .ppFanPoster.hasLoadedPoster ~ .hasLoadedPoster{ margin-left:-18px; }
+    .ppFan{ width:84px; height:60px; }
+    .ppFanPoster{ width:36px; }
+    .ppFanPoster.hasLoadedPoster ~ .hasLoadedPoster{ margin-left:-15px; }
     .ppName{ font-size:17px; }
-    .passport .ppName{ font-size:15px; }
+    .passport .ppName{ font-size:14px; }
     .ppNum{ font-size:18px; white-space:nowrap; }
-    .passport .ppNum{ font-size:16px; }
+    .passport .ppNum{ font-size:12px; }
     .calendarRow{ gap:8px; }
     .returnCalendar{ grid-template-columns:48px minmax(0, 1fr) 26px; gap:9px; min-height:72px; padding:8px 10px 8px 8px; }
     .calendarDay{ font-size:20px; }
@@ -3484,33 +3557,60 @@ function reportError(err){
     .densityControl button{ padding:0 9px; }
     .qbBtn span{ font-size:10.5px; letter-spacing:-0.02em; }
   }
-  /* The opened list's header is an open passport: the left page is the inside
-     of the cover (medal, name, when, description), the right page the card's
-     art and numbers. The two pages are the same size so the cover can swing
-     from the right page onto the left one and land exactly. */
-  .ppSpread{ position:relative; display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); margin:0; }
+  /* The opened list's header is an open DVD case. The left side is the paper
+     insert (art, name, when, description); the right side is the disc tray,
+     its disc printed with the numbers. The two sides are the same size so the
+     cover can swing from the tray onto the insert and land exactly. */
+  .ppSpread{ position:relative; display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); aspect-ratio:10 / 7; max-width:440px; margin:0 auto; }
   .ppPage{
-    min-width:0; display:flex; flex-direction:column; gap:6px; padding:16px 14px;
+    min-width:0; display:flex; flex-direction:column; gap:5px; padding:10px;
     background:var(--pp-bg); color:var(--ink);
+    border:3px solid var(--pp-case); background-clip:padding-box;
   }
   .ppPageL{
-    align-items:flex-start; text-align:left; border-radius:22px 6px 6px 22px;
-    box-shadow:0 0 0 1px var(--pp-line), 0 8px 24px var(--pp-shadow), inset -16px 0 18px -18px rgba(var(--shadow-rgb),0.35);
+    align-items:flex-start; text-align:left; border-right-width:5px; border-radius:6px 0 0 6px;
+    box-shadow:0 0 0 1px var(--pp-case-edge), 0 8px 24px var(--pp-shadow);
   }
+  .ppPageL > .ppArt{ margin:-10px -10px 6px; }
+  .ppPageL .ppFan{ width:92px; height:66px; }
+  .ppPageL .ppFanPoster{ width:40px; }
+  .ppPageL .ppFanPoster.hasLoadedPoster ~ .hasLoadedPoster{ margin-left:-17px; }
+  .ppPageL .ppCollectionArt .medal{ width:60px; height:54px; border-radius:16px; }
+  .ppPageL .ppCollectionArt svg{ width:34px; height:34px; }
+  .ppPageL .ppName{ font-size:17px; }
+  .ppPageL .ppSub{ font-size:12px; }
   .ppPageR{
-    align-items:center; justify-content:center; gap:12px; border-radius:6px 22px 22px 6px;
-    box-shadow:0 0 0 1px var(--pp-line), 0 8px 24px var(--pp-shadow), inset 16px 0 18px -18px rgba(var(--shadow-rgb),0.35);
+    align-items:center; justify-content:center; padding:6px; border-left-width:5px; border-radius:0 6px 6px 0;
+    background:var(--pp-case); color:#1B1B1F;
+    box-shadow:0 0 0 1px var(--pp-case-edge), 0 8px 24px var(--pp-shadow), inset 0 0 0 1px rgba(255,255,255,0.06);
   }
-  .ppPageMedal .medal{ width:44px; height:40px; }
-  .ppPageL .coverCopy{ margin:4px 0 0; font-size:14px; line-height:1.4; }
-  .ppPageR .ppStats{ display:grid; grid-template-columns:repeat(3, auto); justify-content:center; gap:8px 14px; padding-left:0; text-align:center; }
-  .ppPageR .ppStat{ padding:0; border-bottom:0; }
+  .ppPageL .coverCopy{ margin:2px 0 0; font-size:13px; line-height:1.35; }
+  /* The disc: silver rim, a label in the list's color, a clear hub and the hole. */
+  .ppDisc{
+    --disc:100%;
+    position:relative; display:grid; place-items:center; width:var(--disc); aspect-ratio:1; border-radius:50%;
+    container-type:inline-size;
+    background:
+      radial-gradient(circle, var(--pp-case) 0 7%, rgba(235,237,241,0.9) 7.5% 15%, rgba(0,0,0,0.18) 15.5% 16%, transparent 16.5%),
+      radial-gradient(circle, transparent 0 46%, color-mix(in oklab, var(--icon-2, var(--accent)) 55%, white) 46.5% 49%, transparent 49.5%),
+      radial-gradient(circle, color-mix(in oklab, var(--icon-1, var(--accent-soft)) 55%, white) 0 30%, color-mix(in oklab, var(--icon-3, var(--accent-soft)) 75%, white) 64%, #C9CCD3 65% 96%, #9EA2AB 97% 100%);
+    box-shadow:0 2px 6px rgba(0,0,0,0.45);
+  }
+  .ppDisc::after{
+    content:""; position:absolute; inset:0; border-radius:50%; pointer-events:none;
+    background:conic-gradient(from 20deg, rgba(255,255,255,0) 0deg, rgba(255,255,255,0.35) 40deg, rgba(255,255,255,0) 90deg, rgba(255,255,255,0) 180deg, rgba(255,255,255,0.3) 220deg, rgba(255,255,255,0) 270deg);
+    -webkit-mask:radial-gradient(circle, transparent 0 64%, #000 65%); mask:radial-gradient(circle, transparent 0 64%, #000 65%);
+  }
+  /* Numbers sit above and below the hole: the last one under it, the rest over it. */
+  .ppDisc .ppStats{
+    position:relative; z-index:1; display:grid; grid-template-columns:repeat(2, auto); justify-content:center; align-content:center;
+    column-gap:clamp(4px, 5cqw, 10px); row-gap:34cqw; padding:0 16cqw; text-align:center;
+  }
+  .ppDisc .ppStat{ padding:0; border-bottom:0; }
+  .ppDisc .ppStat:last-child, .ppDisc .ppStat:first-child:nth-last-child(2){ grid-column:1 / -1; }
+  .ppDisc .ppNum{ font-size:clamp(15px, 11cqw, 22px); }
+  .ppDisc .ppLbl{ font-size:clamp(9.5px, 6cqw, 11px); color:#3D3D45; }
   .ppSpread + .coverMeta{ margin-top:12px; }
-  @media (max-width:560px){
-    .ppPageR .ppStats{ grid-template-columns:repeat(2, auto); }
-    .ppPageR .ppStat:nth-child(3){ grid-column:1 / -1; }
-    .ppPageR .ppNum{ font-size:19px; }
-  }
 
   /* Passport flight (after Airbnb's Host Passport): the tapped cover itself
      flies onto the right page and swings open on its spine, landing as the left
@@ -3518,9 +3618,11 @@ function reportError(err){
      left edge, so the two never share a pivot. */
   .ppFlight{ position:fixed; inset:0; z-index:70; pointer-events:none; }
   .ppBook{ position:absolute; margin:0; transform-origin:0 0; perspective:1100px; }
-  .ppFlightShadow{ position:absolute; inset:0; border-radius:6px 22px 22px 6px; box-shadow:0 8px 24px var(--pp-shadow); }
+  .ppFlightShadow{ position:absolute; inset:0; border-radius:6px; box-shadow:0 8px 24px var(--pp-shadow); }
   .ppUnder, .ppUnder > .ppPage{ position:absolute; inset:0; }
   .ppLeaf{ position:absolute; inset:0; transform-origin:left center; transform-style:preserve-3d; }
+  /* The faces also swap by opacity at the halfway point (see ppFaces), because
+     Safari can draw a face's own layered children through backface-visibility. */
   .ppLeaf > .passport, .ppLeafBack{ position:absolute; inset:0; backface-visibility:hidden; -webkit-backface-visibility:hidden; }
   .ppLeaf > .passport{ width:100%; height:100%; aspect-ratio:auto; margin:0; transform:none; transition:none; }
   .ppLeafBack{ transform:rotateY(180deg); }
@@ -5633,16 +5735,25 @@ function listFanMovies(list){
 // How many of the next fans to build load their posters right away at high
 // priority (the cards at the top of the screen). The rest load as they scroll in.
 let listFanEagerBudget = 0;
-function createListPosterFan(list){
+// Movies already leading a card on the Lists tab, so no two cards on the page
+// lead with the same poster (Frozen sits near the top of several lists).
+let listHeroUsed = new Set();
+function createListPosterFan(list, opts = {}){
   const fan = document.createElement('span');
   fan.className = 'ppFan';
   fan.setAttribute('aria-hidden', 'true');
   const eager = listFanEagerBudget > 0;
   if(eager) listFanEagerBudget -= 1;
-  listFanMovies(list).forEach(movie => {
+  const movies = listFanMovies(list);
+  let hero = -1;
+  if(opts.hero && movies.length){
+    hero = Math.max(0, movies.findIndex(movie => !listHeroUsed.has(movie.num)));
+    listHeroUsed.add(movies[hero].num);
+  }
+  movies.forEach((movie, i) => {
     const art = moviePoster(movie);
     const frame = document.createElement('span');
-    frame.className = 'ppFanPoster';
+    frame.className = 'ppFanPoster' + (i === hero ? ' ppHero' : '');
     const img = document.createElement('img');
     img.alt = '';
     img.loading = eager ? 'eager' : 'lazy';
@@ -5674,6 +5785,7 @@ function createPassport(list, opts = {}){
   const card = document.createElement(opts.tag || 'button');
   card.className = 'passport listCover' + (opts.badge ? ' hero' : '');
   card.dataset.list = list.id;
+  card.dataset.listIcon = list.id;
   if(card.tagName === 'BUTTON'){
     card.type = 'button';
     card.onclick = () => openListWithFlight(card, list.id);
@@ -5681,7 +5793,7 @@ function createPassport(list, opts = {}){
   const id = document.createElement(card.tagName === 'BUTTON' ? 'span' : 'div');
   id.className = 'ppId';
   const art = spanText('ppArt', '');
-  art.appendChild(createListPosterFan(list));
+  art.appendChild(createListPosterFan(list, { hero: true }));
   const collectionArt = spanText('ppCollectionArt', '');
   collectionArt.setAttribute('aria-hidden', 'true');
   collectionArt.appendChild(createListMedal(list.id));
@@ -5711,20 +5823,25 @@ function passportStats(list, opts = {}){
   if(span) stat(span, 'years');
   return stats;
 }
-// The opened list's header: an open passport. The left page is the inside of
-// the cover (medal, name, when, description); the right page is the card's art
-// and numbers.
+// The opened list's header: an open DVD case. The left side is the paper insert
+// (art, name, when, description); the right side is the disc tray, the disc
+// printed with the numbers.
 function createPassportSpread(list, opts){
   const spread = document.createElement('section');
   spread.className = 'ppSpread listCover';
   spread.dataset.list = list.id;
+  spread.dataset.listIcon = list.id;
   spread.setAttribute('aria-labelledby', 'openListName');
   const left = document.createElement('div');
   left.className = 'ppPage ppPageL';
-  const medal = spanText('ppPageMedal', '');
-  medal.setAttribute('aria-hidden', 'true');
-  medal.appendChild(createListMedal(list.id));
-  left.appendChild(medal);
+  const art = spanText('ppArt', '');
+  art.appendChild(createListPosterFan(list));
+  const collectionArt = spanText('ppCollectionArt', '');
+  collectionArt.setAttribute('aria-hidden', 'true');
+  collectionArt.appendChild(createListMedal(list.id));
+  art.appendChild(collectionArt);
+  if(opts.badge) art.appendChild(spanText('ppBadge', opts.badge));
+  left.appendChild(art);
   left.appendChild(opts.nameEl);
   if(opts.sub) left.appendChild(spanText('ppSub', opts.sub));
   const blurb = document.createElement('p');
@@ -5733,15 +5850,9 @@ function createPassportSpread(list, opts){
   left.appendChild(blurb);
   const right = document.createElement('div');
   right.className = 'ppPage ppPageR';
-  const art = spanText('ppArt', '');
-  art.appendChild(createListPosterFan(list));
-  const collectionArt = spanText('ppCollectionArt', '');
-  collectionArt.setAttribute('aria-hidden', 'true');
-  collectionArt.appendChild(createListMedal(list.id));
-  art.appendChild(collectionArt);
-  if(opts.badge) art.appendChild(spanText('ppBadge', opts.badge));
-  right.appendChild(art);
-  right.appendChild(passportStats(list));
+  const disc = spanText('ppDisc', '');
+  disc.appendChild(passportStats(list));
+  right.appendChild(disc);
   spread.appendChild(left);
   spread.appendChild(right);
   return spread;
@@ -5812,6 +5923,7 @@ function renderListsIndex(){
   const body = document.getElementById('listsBody');
   body.replaceChildren();
   listFanEagerBudget = 2;
+  listHeroUsed = new Set();
   const all = curatedLists();
   const fitsFloor = list => listFitCount(list) >= (list.minFit || LIST_MIN_FITTING);
   const visible = all.filter(list => !hiddenListIds.has(list.id) && fitsFloor(list));
@@ -6114,7 +6226,19 @@ function ppBuildFlight({ cover, pageRect, leftPage, rightPage }){
   book.appendChild(leaf);
   flight.appendChild(book);
   document.body.appendChild(flight);
-  return { flight, book, shadow, leaf, cover, frontShade, backShade };
+  return { flight, book, shadow, leaf, cover, back, frontShade, backShade };
+}
+// The cover's front shows until the leaf is edge-on, then its back takes over.
+// The same easing as the turn keeps the swap at exactly 90 degrees. Safari
+// does not always hide a face's own layers (the posters, the badge) with
+// backface-visibility alone, which drew them mirrored on the insert.
+function ppFaces(parts, opening, timing){
+  const show = [{ opacity: 1 }, { opacity: 1, offset: 0.5 }, { opacity: 0, offset: 0.5 }, { opacity: 0 }];
+  const hide = [{ opacity: 0 }, { opacity: 0, offset: 0.5 }, { opacity: 1, offset: 0.5 }, { opacity: 1 }];
+  return [
+    parts.cover.animate(opening ? show : hide, timing),
+    parts.back.animate(opening ? hide : show, timing)
+  ];
 }
 function ppSpreadPosters(cover, D, delay = 0){
   return [...cover.querySelectorAll('.ppFanPoster.hasLoadedPoster')].map((poster, i, all) => {
@@ -6182,6 +6306,7 @@ function openListWithFlight(card, id){
     // ...then swings open on the spine and lands as the left page.
     parts.leaf.animate([{ transform: 'rotateY(0deg)' }, { transform: 'rotateY(-180deg)' }],
       { duration: D - fly1, delay: fly1, easing: 'cubic-bezier(0.45, 0, 0.25, 1)', fill: 'both' }),
+    ...ppFaces(parts, true, { duration: D - fly1, delay: fly1, easing: 'cubic-bezier(0.45, 0, 0.25, 1)', fill: 'both' }),
     parts.frontShade.animate([{ opacity: 0 }, { opacity: 1 }], { duration: (D - fly1) / 2, delay: fly1, easing: 'ease-in', fill: 'both' }),
     parts.backShade.animate([{ opacity: 1 }, { opacity: 0 }], { duration: (D - fly1) / 2, delay: fly1 + (D - fly1) / 2, easing: 'ease-out', fill: 'both' })
   ];
@@ -6208,7 +6333,8 @@ function closeList(){
   const cover = document.querySelector(`#listsBody .listCover[data-list="${id}"]`);
   if(cover){
     const r = cover.getBoundingClientRect();
-    if(r.top < 0 || r.bottom > window.innerHeight) cover.scrollIntoView({ block: 'center', behavior: 'instant' });
+    // A 1px allowance: a card cut off by a fraction of a pixel is on screen.
+    if(r.top < -1 || r.bottom > window.innerHeight + 1) cover.scrollIntoView({ block: 'center', behavior: 'instant' });
   }
   (cover || document.getElementById('listsScreenHeading')).focus({ preventScroll: true });
   return cover;
@@ -6239,6 +6365,7 @@ function closeListWithFlight(){
   const anims = [
     // The cover closes over the right page...
     parts.leaf.animate([{ transform: 'rotateY(-180deg)' }, { transform: 'rotateY(0deg)' }], { duration: turn, easing: 'cubic-bezier(0.45, 0, 0.25, 1)', fill: 'both' }),
+    ...ppFaces(parts, false, { duration: turn, easing: 'cubic-bezier(0.45, 0, 0.25, 1)', fill: 'both' }),
     parts.backShade.animate([{ opacity: 0 }, { opacity: 1 }], { duration: turn / 2, easing: 'ease-in', fill: 'both' }),
     parts.frontShade.animate([{ opacity: 1 }, { opacity: 0 }], { duration: turn / 2, delay: turn / 2, easing: 'ease-out', fill: 'both' }),
     // ...then the closed passport flies home to its place in the grid.
