@@ -6030,9 +6030,11 @@ function openList(id){
 // - The cover's back is a copy of the left page, sized like the right page, so
 //   when it lands the swap to the real page is invisible.
 // Back during an opening reverses it. Reduced motion gets a short fade instead.
-const PP_FLIGHT_MS = 860;
+const PP_FLIGHT_MS = 1200;
 let ppFlight = null;
 let ppCardCopies = {};
+// Where the Lists tab was scrolled when a list opened, so Back returns there.
+let ppReturnScroll = null;
 
 function ppReducedMotion(){
   return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
@@ -6046,7 +6048,7 @@ const PP_SPRING = (() => {
   if(!(window.CSS && CSS.supports && CSS.supports('animation-timing-function', 'linear(0, 1)'))){
     return 'cubic-bezier(0.22, 1, 0.36, 1)';
   }
-  const zeta = 0.62, omega = 11, wd = omega * Math.sqrt(1 - zeta * zeta);
+  const zeta = 0.8, omega = 10, wd = omega * Math.sqrt(1 - zeta * zeta);
   const pts = [];
   for(let i = 0; i <= 40; i++){
     const t = i / 40;
@@ -6160,6 +6162,7 @@ function openListWithFlight(card, id){
   const cardRect = fly ? card.getBoundingClientRect() : null;
   const cardCopy = fly ? ppCopy(card) : null;
   if(cardCopy) ppCardCopies = { [id]: ppCopy(card) };
+  ppReturnScroll = window.scrollY;
   openList(id);
   const open = document.getElementById('listOpen');
   if(!fly){
@@ -6202,13 +6205,22 @@ function openListWithFlight(card, id){
   ppStart(anims, parts, { opening: true, restore });
 }
 
+// Back to the Lists tab: return to where it was scrolled and make sure the
+// list's card is on screen before anything measures it. Focus never scrolls
+// by itself, because browsers differ on whether focusing a button scrolls it
+// into view (Safari often doesn't), which sent the Back flight off-screen.
 function closeList(){
   const id = openListId;
   openListId = null;
   renderCurrentView();
-  window.scrollTo(0, 0);
+  window.scrollTo({ top: ppReturnScroll == null ? 0 : ppReturnScroll, behavior: 'instant' });
+  ppReturnScroll = null;
   const cover = document.querySelector(`#listsBody .listCover[data-list="${id}"]`);
-  (cover || document.getElementById('listsScreenHeading')).focus();
+  if(cover){
+    const r = cover.getBoundingClientRect();
+    if(r.top < 0 || r.bottom > window.innerHeight) cover.scrollIntoView({ block: 'center', behavior: 'instant' });
+  }
+  (cover || document.getElementById('listsScreenHeading')).focus({ preventScroll: true });
   return cover;
 }
 function closeListWithFlight(){

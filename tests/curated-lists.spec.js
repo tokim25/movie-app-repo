@@ -65,6 +65,35 @@ test('Back flies the cover home to its card and focuses it', async ({ page }) =>
   await expect(page.locator('#listsBody .passport.hero')).toHaveCSS('opacity', '1');
 });
 
+test('Back returns to where the Lists tab was scrolled and lands the flight on screen', async ({ page }) => {
+  // Behave like Safari, where focusing a button often does not scroll it into view.
+  await page.addInitScript(() => {
+    const focus = HTMLElement.prototype.focus;
+    HTMLElement.prototype.focus = function () { focus.call(this, { preventScroll: true }); };
+  });
+  await startOn(page, '2026-12-18T19:00:00');
+  await openLists(page);
+  const card = page.locator('#listsBody .passport').nth(6);
+  await card.scrollIntoViewIfNeeded();
+  const listName = await card.locator('.ppName').textContent();
+  const scrolled = await page.evaluate(() => window.scrollY);
+  expect(scrolled).toBeGreaterThan(0);
+  await card.click();
+  await settleAnimations(page);
+  await page.locator('#listsBackBtn').click();
+  // Where the flight lands must be on screen while it runs, not below the fold.
+  const book = await page.locator('.ppBook').boundingBox();
+  const target = page.locator('#listsBody .passport', { hasText: listName });
+  const box = await target.boundingBox();
+  const vh = page.viewportSize().height;
+  expect(box.y).toBeGreaterThanOrEqual(0);
+  expect(box.y + box.height).toBeLessThanOrEqual(vh);
+  expect(book).not.toBeNull();
+  expect(await page.evaluate(() => window.scrollY)).toBe(scrolled);
+  await settleAnimations(page);
+  await expect(target).toBeFocused();
+});
+
 test('Back while a list is still opening reverses the flight', async ({ page }) => {
   await startOn(page, '2026-12-18T19:00:00');
   await openLists(page);
