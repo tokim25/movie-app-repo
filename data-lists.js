@@ -361,6 +361,41 @@ const MOVIE_LISTS = Object.freeze([
     copy: 'Songs you will hum all week.',
     blurb: 'Big, hummable songs the whole family ends up singing, from Disney favorites to the classic stage musicals.',
     pins: [270, 101, 103, 300, 286, 19, 29, 30, 282, 279, 303, 11, 67, 612, 28, 615, 299, 285, 353, 1001, 1037, 385, 1201, 1206, 1215, 1216, 1229, 1242, 1246, 1268, 1271, 1278, 1303, 1344, 1351, 1368, 1369, 1383, 1404, 1420, 1441, 1443, 1462, 1475]
+  },
+  {
+    id: 'under-90-minutes',
+    name: 'Under 90 minutes',
+    copy: 'A whole movie before bedtime.',
+    blurb: 'Full stories that fit a short movie night. Every film runs under 90 minutes.',
+    pins: [116, 290, 1131, 4, 7, 113, 632, 301, 389, 272, 264]
+  },
+  {
+    id: 'overlooked-favorites',
+    name: 'Overlooked favorites',
+    copy: 'Smaller films with devoted audiences.',
+    blurb: 'A sea legend, a friendship between a bear and a mouse, and other films with strong audience ratings that are easy to miss.',
+    pins: [657, 655, 105, 54, 637, 1014, 836, 125, 1230, 1084, 636]
+  },
+  {
+    id: 'big-screen-night',
+    name: 'Big-screen night',
+    copy: 'Turn down the lights.',
+    blurb: 'Comic-book cityscapes, dragon flights and ocean worlds that reward a bigger picture and good sound.',
+    pins: [133, 14, 36, 282, 9, 109, 19, 254, 18, 833, 1384]
+  },
+  {
+    id: 'big-feelings',
+    name: 'Big feelings',
+    copy: 'Something to talk about after.',
+    blurb: 'Stories about grief, friendship and belonging. Open a film’s watch notes for a question to ask after the credits.',
+    pins: [672, 10, 542, 292, 1, 111, 12, 22, 49, 98, 425]
+  },
+  {
+    id: 'mystery-night',
+    name: 'Mystery night',
+    copy: 'Follow the clues together.',
+    blurb: 'Missing animals, stolen jewels and buried secrets. Pick a suspect or make a guess before the reveal.',
+    pins: [13, 127, 277, 508, 838, 865, 835, 346, 274, 1265, 876]
   }
 ]);
 
@@ -370,6 +405,7 @@ const MOVIE_LISTS = Object.freeze([
 // so they don't belong on a shelf. Every year-round list must be on exactly
 // one shelf (validate-data.mjs checks).
 const MOVIE_LIST_SHELVES = Object.freeze([
+  { id: 'movie-night-picks', name: 'Movie night picks', aside: 'Pick the kind of night you want', lists: ['under-90-minutes', 'overlooked-favorites', 'big-screen-night', 'big-feelings', 'mystery-night'] },
   { id: 'story-time', name: 'Story time', aside: 'Books, puppets and songs', lists: ['read-the-book-first', 'studio-ghibli', 'made-by-hand', 'sing-along-musicals'] },
   { id: 'families-and-neighbors', name: 'Families and neighbors', aside: 'Home, identity and the wider world', lists: ['muslim-kids-at-the-center', 'black-joy-family-big-dreams', 'latino-families-many-stories', 'asian-families-many-stories', 'more-than-one-culture-at-home', 'families-with-pride', 'sibling-teams', 'food-family-and-the-table', 'around-the-world'] },
   { id: 'game-day', name: 'Game day', aside: 'Courts, fields, ice and open water', lists: ['nothing-but-net', 'the-beautiful-game', 'friday-night-football', 'ice-snow-and-underdogs', 'wheels-and-waves', 'girls-in-the-game'] },
@@ -380,6 +416,11 @@ const MOVIE_LIST_SHELVES = Object.freeze([
 // One small two-tone icon per list (32x32, currentColor plus var(--icon-tint)),
 // drawn for this app. Shown on the Shelf tile and the Tonight season card.
 const LIST_ICONS = Object.freeze({
+  'under-90-minutes': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="10.5" fill="var(--icon-1)" stroke="currentColor"/><path d="M16 9v7l5 3M12 3h8" fill="none" stroke="currentColor"/></g></svg>',
+  'overlooked-favorites': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5-6h12l5 6-11 14z" fill="var(--icon-1)" stroke="currentColor"/><path d="M5 12h22m-15 0 4 14 4-14" fill="none" stroke="currentColor"/></g></svg>',
+  'big-screen-night': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="6" width="25" height="16" rx="2" fill="var(--icon-1)" stroke="currentColor"/><path d="m13 10 7 4-7 4z" fill="var(--icon-2)" stroke="currentColor"/><path d="M10 26h12" fill="none" stroke="currentColor"/></g></svg>',
+  'big-feelings': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6h22v15H15l-6 5v-5H5z" fill="var(--icon-1)" stroke="currentColor"/><path d="M16 17c-2-1.5-4-3-4-5 0-2.5 3-3 4-1 1-2 4-1.5 4 1 0 2-2 3.5-4 5z" fill="var(--icon-2)" stroke="currentColor"/></g></svg>',
+  'mystery-night': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="13" r="7.5" fill="var(--icon-1)" stroke="currentColor"/><path d="m19 19 7 7m-15-13h4m-2-2v4" fill="none" stroke="currentColor"/></g></svg>',
   "passover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" aria-hidden=\"true\" focusable=\"false\"><rect fill=\"var(--icon-tint, #ECC6B3)\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" x=\"3.5\" y=\"13.5\" width=\"15\" height=\"14.5\" rx=\"1.5\"/><path fill=\"currentColor\" d=\"M7 17.2h1.6v1.6H7zM11.2 17.2h1.6v1.6h-1.6zM15.4 17.2H17v1.6h-1.6zM7 22h1.6v1.6H7zM11.2 22h1.6v1.6h-1.6zM15.4 22H17v1.6h-1.6z\"/><path fill=\"var(--icon-tint, #ECC6B3)\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" d=\"M19.5 4.5h8.5l-.8 6.2a3.5 3.5 0 0 1-6.9 0z\"/><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" d=\"M23.75 14.2v12.8M20.3 27.5h6.9\"/></svg>",
   "easter": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" aria-hidden=\"true\" focusable=\"false\"><path fill=\"var(--icon-tint, #ECC6B3)\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" d=\"M16 3.5c5.4 0 9.5 8.2 9.5 14.2a9.5 9.5 0 0 1-19 0C6.5 11.7 10.6 3.5 16 3.5z\"/><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linejoin=\"round\" stroke-linecap=\"round\" d=\"M7 15.8l3-2.6 3 2.6 3-2.6 3 2.6 3-2.6 3 2.6\"/><circle fill=\"currentColor\" cx=\"12\" cy=\"21.8\" r=\"1.4\"/><circle fill=\"currentColor\" cx=\"16\" cy=\"23.2\" r=\"1.4\"/><circle fill=\"currentColor\" cx=\"20\" cy=\"21.8\" r=\"1.4\"/><circle fill=\"currentColor\" cx=\"16\" cy=\"9.2\" r=\"1.3\"/></svg>",
   "thanksgiving": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" aria-hidden=\"true\" focusable=\"false\"><path fill=\"var(--icon-tint, #ECC6B3)\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" d=\"M3.5 17.5C5 11.8 10 8.5 16 8.5s11 3.3 12.5 9z\"/><path fill=\"currentColor\" d=\"M3 17h26a1 1 0 0 1 1 1.2l-1.7 7.2a2 2 0 0 1-2 1.6H5.7a2 2 0 0 1-2-1.6L2 18.2A1 1 0 0 1 3 17z\"/><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linejoin=\"round\" stroke-linecap=\"round\" d=\"M10 15.5l2.6-4.4M15 15.5l2.6-5.4M20 15.5l2.6-3.8\"/><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linejoin=\"round\" stroke-linecap=\"round\" d=\"M13 3.2q-1.4 1.5 0 3M18 2.6q-1.4 1.5 0 3\"/></svg>",
