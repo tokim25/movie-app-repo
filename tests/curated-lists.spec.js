@@ -474,7 +474,9 @@ test('Passover uses TMDB for unmapped and failed Wikimedia artwork in the fan, r
   await expect(page.locator('#posterViewerImg')).toHaveAttribute('src', src);
 });
 
-test('the Now showing badge sits outside the poster fan, so the fan keeps all three posters in place', async ({ page }) => {
+// The card is a movie cover: the first poster to load fills the art area as
+// the hero, the others stay hidden, and the "Now showing" sticker sits on top.
+test('a list card shows one hero poster with the Now showing sticker above it', async ({ page }) => {
   await stubPosters(page);
   await startOn(page, '2026-12-18T19:00:00');
   await openLists(page);
@@ -483,9 +485,12 @@ test('the Now showing badge sits outside the poster fan, so the fan keeps all th
   await expect(hero.locator('.ppFan .ppBadge')).toHaveCount(0);
   const posters = hero.locator('.ppFan .ppFanPoster.hasLoadedPoster');
   await expect(posters).toHaveCount(3);
-  const lefts = await posters.evaluateAll(els => els.map(el => el.getBoundingClientRect().left));
-  expect(lefts[1]).toBeGreaterThan(lefts[0]);
-  expect(lefts[2]).toBeGreaterThan(lefts[1]);
+  await expect(posters.nth(0)).toBeVisible();
+  await expect(posters.nth(1)).toBeHidden();
+  await expect(posters.nth(2)).toBeHidden();
+  const [art, poster] = await Promise.all([hero.locator('.ppArt').boundingBox(), posters.nth(0).boundingBox()]);
+  expect(Math.abs(poster.width - art.width)).toBeLessThan(1);
+  expect(Math.abs(poster.height - art.height)).toBeLessThan(1);
   const badgeZ = await hero.locator('.ppBadge').evaluate(el => Number(getComputedStyle(el).zIndex));
   expect(badgeZ).toBeGreaterThan(2);
 });
