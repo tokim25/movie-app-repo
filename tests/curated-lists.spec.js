@@ -108,7 +108,8 @@ test('Back returns to where the Lists tab was scrolled and lands the flight on s
   const box = await target.boundingBox();
   const vh = page.viewportSize().height;
   expect(box.y).toBeGreaterThanOrEqual(0);
-  expect(box.y + box.height).toBeLessThanOrEqual(vh);
+  // Within a pixel: scrollIntoView can leave a card a fraction of a pixel past the edge.
+  expect(box.y + box.height).toBeLessThanOrEqual(vh + 1);
   expect(book).not.toBeNull();
   expect(await page.evaluate(() => window.scrollY)).toBe(scrolled);
   await settleAnimations(page);

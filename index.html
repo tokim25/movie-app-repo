@@ -3194,6 +3194,31 @@ function reportError(err){
   [data-list-icon="asian-families-many-stories"]{ --icon-1:var(--icon-blue); --icon-2:var(--icon-orange); --icon-3:var(--icon-lime); }
   [data-list-icon="more-than-one-culture-at-home"]{ --icon-1:var(--icon-violet); --icon-2:var(--icon-aqua); --icon-3:var(--icon-orange); }
   [data-list-icon="families-with-pride"]{ --icon-1:#F3A29A; --icon-2:#F0CA62; --icon-3:#79C9C3; }
+  [data-list-icon="hanukkah"]{ --icon-1:#8EBFE6; --icon-2:#F3D28A; --icon-3:#BFDCEB; }
+  [data-list-icon="passover"]{ --icon-1:#C9B7E8; --icon-2:#E4A42C; --icon-3:#BCD8C5; }
+  [data-list-icon="easter"]{ --icon-1:#F8CEDA; --icon-2:#CADD8C; --icon-3:#C9B7E8; }
+  [data-list-icon="thanksgiving"]{ --icon-1:#F2A36B; --icon-2:#B5652B; --icon-3:#F3D28A; }
+  [data-list-icon="christmas"]{ --icon-1:#E9837A; --icon-2:#2F7D4F; --icon-3:#A9D4B0; }
+  [data-list-icon="snow-day"]{ --icon-1:#BFDCEB; --icon-2:#8EBFE6; --icon-3:#E6F0F7; }
+  [data-list-icon="spooky-not-too-scary"]{ --icon-1:#F2A36B; --icon-2:#7B5BB5; --icon-3:#C9B7E8; }
+  [data-list-icon="dia-de-los-muertos"]{ --icon-1:#F29BC0; --icon-2:#F2A36B; --icon-3:#91D5D0; }
+  [data-list-icon="baseball"]{ --icon-1:#8EBFE6; --icon-2:#C9184A; --icon-3:#F3EBD8; }
+  [data-list-icon="good-teammates"]{ --icon-1:#CADD8C; --icon-2:#8EBFE6; --icon-3:#F3D28A; }
+  [data-list-icon="underdogs"]{ --icon-1:#F3D28A; --icon-2:#C9184A; --icon-3:#F2A36B; }
+  [data-list-icon="eighties"]{ --icon-1:#F29BC0; --icon-2:#91D5D0; --icon-3:#C9B7E8; }
+  [data-list-icon="nineties"]{ --icon-1:#91D5D0; --icon-2:#C9B7E8; --icon-3:#F3D28A; }
+  [data-list-icon="summer-break"]{ --icon-1:#F3D28A; --icon-2:#91D5D0; --icon-3:#F2A36B; }
+  [data-list-icon="back-to-school"]{ --icon-1:#F3D28A; --icon-2:#C9184A; --icon-3:#BCD8C5; }
+  [data-list-icon="studio-ghibli"]{ --icon-1:#BCD8C5; --icon-2:#8EBFE6; --icon-3:#CADD8C; }
+  [data-list-icon="dogs"]{ --icon-1:#F2C69B; --icon-2:#B5652B; --icon-3:#BFDCEB; }
+  [data-list-icon="read-the-book-first"]{ --icon-1:#E8D9B8; --icon-2:#8A5A44; --icon-3:#BCD8C5; }
+  [data-list-icon="award-winners"]{ --icon-1:#F3D28A; --icon-2:#B8862B; --icon-3:#EFE3C2; }
+  [data-list-icon="funny-for-grown-ups-too"]{ --icon-1:#F3D28A; --icon-2:#F2A36B; --icon-3:#EFA9BC; }
+  [data-list-icon="made-by-hand"]{ --icon-1:#E8D9B8; --icon-2:#F2A36B; --icon-3:#BCD8C5; }
+  [data-list-icon="real-life-adventures"]{ --icon-1:#BCD8C5; --icon-2:#8EBFE6; --icon-3:#F3D28A; }
+  [data-list-icon="sing-along-musicals"]{ --icon-1:#EFA9BC; --icon-2:#C9B7E8; --icon-3:#F3D28A; }
+  /* A case and an open case carry their list's colors without taking the icon's line color. */
+  .passport[data-list-icon], .ppSpread[data-list-icon]{ color:var(--ink); }
   .storyHead{ padding:6px 0 10px; }
   .storyHead h1{ margin:0; }
   .storySub{ color:var(--ink-soft); margin:6px 0 0; font-size:15px; }
@@ -3221,17 +3246,17 @@ function reportError(err){
      this same case onto the disc tray at the top of the list and swings it
      open, so the closed case and the card are one design. (The class names
      still say passport, from the design this replaced.) */
-  .ppStack{ display:grid; grid-template-columns:repeat(auto-fill, minmax(152px, 1fr)); gap:14px; }
+  .ppStack{ display:grid; grid-template-columns:repeat(auto-fill, minmax(132px, 1fr)); gap:14px; }
   .passport{
     position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px;
-    width:100%; aspect-ratio:5 / 7; padding:14px 10px 12px; margin:0;
-    border:6px solid var(--pp-case); border-left-width:16px; border-radius:8px;
+    width:100%; aspect-ratio:5 / 7; padding:10px 8px; gap:6px; margin:0;
+    border:3px solid var(--pp-case); border-left-width:9px; border-radius:6px;
     background:var(--pp-bg); background-clip:padding-box; color:var(--ink); font:inherit; text-align:center;
     box-shadow:0 0 0 1px var(--pp-case-edge), 0 8px 24px var(--pp-shadow), 0 2px 4px var(--pp-shadow);
   }
   /* Spine ridges on the left edge, and the sheen of the clear sleeve. */
   .passport::before{
-    content:""; position:absolute; left:-12px; top:10%; bottom:10%; width:8px; border-radius:2px; pointer-events:none;
+    content:""; position:absolute; left:-7px; top:10%; bottom:10%; width:5px; border-radius:1px; pointer-events:none;
     background:repeating-linear-gradient(to bottom, rgba(255,255,255,0.16) 0 2px, transparent 2px 7px);
   }
   .passport::after{
@@ -3240,13 +3265,32 @@ function reportError(err){
     mix-blend-mode:soft-light;
   }
   .passport .ppId{ gap:6px; width:100%; }
-  .passport .ppName{ font-size:16px; line-height:1.2; }
-  .passport .ppSub{ font-size:12.5px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
-  .passport .ppWhen{ margin-top:0; font-size:12px; }
+  /* The cover art: a band in the list's colors with a sunburst behind the
+     posters, like the top of a DVD cover. Text sits on the paper below it. */
+  .passport .ppArt, .ppPageL > .ppArt{
+    align-self:stretch; display:flex; justify-content:center; padding:12px 0 14px;
+    background:
+      repeating-conic-gradient(from 0deg at 50% 55%, rgba(255,255,255,0.32) 0deg 9deg, transparent 9deg 18deg),
+      radial-gradient(circle at 50% 55%, color-mix(in oklab, var(--icon-1, var(--accent-soft)) 70%, white) 0 30%, transparent 70%),
+      linear-gradient(165deg, var(--icon-1, var(--accent-soft)), var(--icon-3, var(--accent-soft)));
+  }
+  .passport .ppArt{ margin:-10px -8px 4px; }
+  .passport{ justify-content:flex-start; }
+  /* Every case in a row matches the tallest; the 5:7 shape is the minimum. */
+  .ppStack > .passport{ align-self:stretch; }
+  .passport > .ppStats{ margin-top:auto; }
+  .passport .ppName{ font-size:15px; line-height:1.2; }
+  .passport .ppFan{ width:92px; height:66px; }
+  .passport .ppFanPoster{ width:40px; }
+  .passport .ppFanPoster.hasLoadedPoster ~ .hasLoadedPoster{ margin-left:-17px; }
+  .passport .ppCollectionArt .medal{ width:60px; height:54px; border-radius:16px; }
+  .passport .ppCollectionArt svg{ width:34px; height:34px; }
+  .passport .ppSub{ font-size:12px; line-height:1.25; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .passport .ppWhen{ margin-top:0; font-size:11.5px; }
   .passport .ppStats{ flex-direction:row; justify-content:center; gap:14px; padding-left:0; }
   .passport .ppStat{ padding:0; border-bottom:0; }
-  .passport .ppNum{ font-size:17px; }
-  .passport .ppLbl{ font-size:10.5px; }
+  .passport .ppNum{ font-size:15px; }
+  .passport .ppLbl{ font-size:10px; }
   button.passport{ cursor:pointer; }
   .ppId{ display:flex; flex-direction:column; align-items:center; gap:8px; text-align:center; min-width:0; }
   .ppFan{
@@ -3477,14 +3521,14 @@ function reportError(err){
     .qbBtn span{ white-space:nowrap; }
   }
   @media (max-width:360px){
-    .passport{ padding:12px 8px 10px; }
-    .ppFan{ width:96px; height:76px; }
-    .ppFanPoster{ width:42px; }
-    .ppFanPoster.hasLoadedPoster ~ .hasLoadedPoster{ margin-left:-18px; }
+    .passport{ padding:8px 6px; }
+    .ppFan, .passport .ppFan{ width:84px; height:60px; }
+    .ppFanPoster, .passport .ppFanPoster{ width:36px; }
+    .ppFanPoster.hasLoadedPoster ~ .hasLoadedPoster, .passport .ppFanPoster.hasLoadedPoster ~ .hasLoadedPoster{ margin-left:-15px; }
     .ppName{ font-size:17px; }
-    .passport .ppName{ font-size:15px; }
+    .passport .ppName{ font-size:14px; }
     .ppNum{ font-size:18px; white-space:nowrap; }
-    .passport .ppNum{ font-size:16px; }
+    .passport .ppNum{ font-size:14px; }
     .calendarRow{ gap:8px; }
     .returnCalendar{ grid-template-columns:48px minmax(0, 1fr) 26px; gap:9px; min-height:72px; padding:8px 10px 8px 8px; }
     .calendarDay{ font-size:20px; }
@@ -3500,31 +3544,39 @@ function reportError(err){
      insert (art, name, when, description); the right side is the disc tray,
      its disc printed with the numbers. The two sides are the same size so the
      cover can swing from the tray onto the insert and land exactly. */
-  .ppSpread{ position:relative; display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); margin:0; }
+  .ppSpread{ position:relative; display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); aspect-ratio:10 / 7; max-width:440px; margin:0 auto; }
   .ppPage{
-    min-width:0; display:flex; flex-direction:column; gap:6px; padding:14px 12px;
+    min-width:0; display:flex; flex-direction:column; gap:5px; padding:10px;
     background:var(--pp-bg); color:var(--ink);
-    border:6px solid var(--pp-case); background-clip:padding-box;
+    border:3px solid var(--pp-case); background-clip:padding-box;
   }
   .ppPageL{
-    align-items:flex-start; text-align:left; border-right-width:8px; border-radius:8px 0 0 8px;
+    align-items:flex-start; text-align:left; border-right-width:5px; border-radius:6px 0 0 6px;
     box-shadow:0 0 0 1px var(--pp-case-edge), 0 8px 24px var(--pp-shadow);
   }
-  .ppPageL > .ppArt{ align-self:center; margin-bottom:6px; }
+  .ppPageL > .ppArt{ margin:-10px -10px 6px; }
+  .ppPageL .ppFan{ width:92px; height:66px; }
+  .ppPageL .ppFanPoster{ width:40px; }
+  .ppPageL .ppFanPoster.hasLoadedPoster ~ .hasLoadedPoster{ margin-left:-17px; }
+  .ppPageL .ppCollectionArt .medal{ width:60px; height:54px; border-radius:16px; }
+  .ppPageL .ppCollectionArt svg{ width:34px; height:34px; }
+  .ppPageL .ppName{ font-size:17px; }
+  .ppPageL .ppSub{ font-size:12px; }
   .ppPageR{
-    align-items:center; justify-content:center; border-left-width:8px; border-radius:0 8px 8px 0;
+    align-items:center; justify-content:center; padding:6px; border-left-width:5px; border-radius:0 6px 6px 0;
     background:var(--pp-case); color:#1B1B1F;
     box-shadow:0 0 0 1px var(--pp-case-edge), 0 8px 24px var(--pp-shadow), inset 0 0 0 1px rgba(255,255,255,0.06);
   }
-  .ppPageL .coverCopy{ margin:4px 0 0; font-size:14px; line-height:1.4; }
+  .ppPageL .coverCopy{ margin:2px 0 0; font-size:13px; line-height:1.35; }
   /* The disc: silver rim, a label in the list's color, a clear hub and the hole. */
   .ppDisc{
-    --disc:min(100%, 200px);
+    --disc:100%;
     position:relative; display:grid; place-items:center; width:var(--disc); aspect-ratio:1; border-radius:50%;
     container-type:inline-size;
     background:
       radial-gradient(circle, var(--pp-case) 0 7%, rgba(235,237,241,0.9) 7.5% 15%, rgba(0,0,0,0.18) 15.5% 16%, transparent 16.5%),
-      radial-gradient(circle, color-mix(in oklab, var(--icon-3, var(--accent-soft)) 50%, white) 0 64%, #C9CCD3 65% 96%, #9EA2AB 97% 100%);
+      radial-gradient(circle, transparent 0 46%, color-mix(in oklab, var(--icon-2, var(--accent)) 55%, white) 46.5% 49%, transparent 49.5%),
+      radial-gradient(circle, color-mix(in oklab, var(--icon-1, var(--accent-soft)) 55%, white) 0 30%, color-mix(in oklab, var(--icon-3, var(--accent-soft)) 75%, white) 64%, #C9CCD3 65% 96%, #9EA2AB 97% 100%);
     box-shadow:0 2px 6px rgba(0,0,0,0.45);
   }
   .ppDisc::after{
@@ -3535,7 +3587,7 @@ function reportError(err){
   /* Numbers sit above and below the hole: the last one under it, the rest over it. */
   .ppDisc .ppStats{
     position:relative; z-index:1; display:grid; grid-template-columns:repeat(2, auto); justify-content:center; align-content:center;
-    column-gap:10px; row-gap:34cqw; padding:0 14cqw; text-align:center;
+    column-gap:clamp(4px, 5cqw, 10px); row-gap:34cqw; padding:0 16cqw; text-align:center;
   }
   .ppDisc .ppStat{ padding:0; border-bottom:0; }
   .ppDisc .ppStat:last-child, .ppDisc .ppStat:first-child:nth-last-child(2){ grid-column:1 / -1; }
@@ -3549,7 +3601,7 @@ function reportError(err){
      left edge, so the two never share a pivot. */
   .ppFlight{ position:fixed; inset:0; z-index:70; pointer-events:none; }
   .ppBook{ position:absolute; margin:0; transform-origin:0 0; perspective:1100px; }
-  .ppFlightShadow{ position:absolute; inset:0; border-radius:8px; box-shadow:0 8px 24px var(--pp-shadow); }
+  .ppFlightShadow{ position:absolute; inset:0; border-radius:6px; box-shadow:0 8px 24px var(--pp-shadow); }
   .ppUnder, .ppUnder > .ppPage{ position:absolute; inset:0; }
   .ppLeaf{ position:absolute; inset:0; transform-origin:left center; transform-style:preserve-3d; }
   /* The faces also swap by opacity at the halfway point (see ppFaces), because
@@ -5707,6 +5759,7 @@ function createPassport(list, opts = {}){
   const card = document.createElement(opts.tag || 'button');
   card.className = 'passport listCover' + (opts.badge ? ' hero' : '');
   card.dataset.list = list.id;
+  card.dataset.listIcon = list.id;
   if(card.tagName === 'BUTTON'){
     card.type = 'button';
     card.onclick = () => openListWithFlight(card, list.id);
@@ -5751,6 +5804,7 @@ function createPassportSpread(list, opts){
   const spread = document.createElement('section');
   spread.className = 'ppSpread listCover';
   spread.dataset.list = list.id;
+  spread.dataset.listIcon = list.id;
   spread.setAttribute('aria-labelledby', 'openListName');
   const left = document.createElement('div');
   left.className = 'ppPage ppPageL';
@@ -6252,7 +6306,8 @@ function closeList(){
   const cover = document.querySelector(`#listsBody .listCover[data-list="${id}"]`);
   if(cover){
     const r = cover.getBoundingClientRect();
-    if(r.top < 0 || r.bottom > window.innerHeight) cover.scrollIntoView({ block: 'center', behavior: 'instant' });
+    // A 1px allowance: a card cut off by a fraction of a pixel is on screen.
+    if(r.top < -1 || r.bottom > window.innerHeight + 1) cover.scrollIntoView({ block: 'center', behavior: 'instant' });
   }
   (cover || document.getElementById('listsScreenHeading')).focus({ preventScroll: true });
   return cover;
