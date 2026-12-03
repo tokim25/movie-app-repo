@@ -303,16 +303,12 @@ function reportError(err){
     border:0 !important;
   }
   html{
-    --page-touch-action:pan-x pan-y;
     -webkit-text-size-adjust:100%;
     text-size-adjust:100%;
   }
-  /* iOS WebKit uses manipulation to suppress double-tap zoom. The gesture
-     listeners below handle its separate pinch zoom events. */
-  @supports (-webkit-touch-callout:none){
-    html{ --page-touch-action:manipulation; }
-  }
-  html,button,a,.sheet,.worryTableWrap{ touch-action:var(--page-touch-action); }
+  /* manipulation stops double-tap zoom but keeps pinch zoom, so people can
+     still enlarge small text (WCAG 1.4.4). */
+  html,button,a,.sheet,.worryTableWrap{ touch-action:manipulation; }
   html,body{margin:0;padding:0;}
   input,
   select,
@@ -10301,13 +10297,6 @@ document.addEventListener('click', event=>{
   if(sheet.contains(event.target) || event.target.closest('#filterSheetBtn')) return;
   closeFilterSheet({ restoreFocus:false });
 });
-
-// Safari dispatches these events for pinch gestures on touch devices.
-if(navigator.maxTouchPoints > 0 || 'ontouchstart' in window){
-  const preventPagePinch = event => event.preventDefault();
-  document.addEventListener('gesturestart', preventPagePinch, { passive:false });
-  document.addEventListener('gesturechange', preventPagePinch, { passive:false });
-}
 
 // The mobile keyboard resizing the viewport makes a raw `position:fixed` bar
 // jump/glitch unpredictably. Hide it on purpose with a real transition instead,
