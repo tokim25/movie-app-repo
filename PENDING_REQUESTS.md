@@ -1197,3 +1197,57 @@ PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/276) and [flags](ht
 Co-authored with ChatGPT.
 
 12/3/2026 — Weekly run. Request sheet: nothing new since 9/25. CSM's new kids' list: nothing new to add. Monster High: New Ghoul at School, A Merry Christmas Wish and Sense and Sensibility were skipped again for last week's reasons, and Hershey (10+) is still waiting on tokim25. Four catalog entries first written from snippets now have full CSM reviews, so I upgraded them from the real pages: Tom and Jerry: Forbidden Compass (#1060, 6+), Monster Mia (#1096, 6+), Double Trouble (#1097, 8+) and Chickenhare and the Secret of the Groundhog (#1101, 8+). New `ca`, `full`, `srcUrl` and guidance. Studio and runtime are unchanged. Flags for the four go in a separate PR.
+
+2026-12-03 (Codex catalog batch) — Added 15 titles, nums 1467–1481.
+
+- 1467 A Princess for Christmas (2011), CSM 8+, 90 min, Hallmark Channel. Poster verified with TMDB fallback.
+- 1468 A Reindeer's Journey (2018), CSM 6+, 86 min, Borsalino Productions. Poster verified with TMDB fallback.
+- 1469 A Royal Date for Christmas (2023), CSM 8+, 87 min, Great American Family. Poster verified with TMDB fallback.
+- 1470 A Spark Story (2021), CSM 8+, 90 min, Pixar. Poster verified with TMDB fallback.
+- 1471 A Turtle's Tale 2: Sammy's Escape from Paradise (2012), CSM 4+, 92 min, nWave Pictures. Poster verified with TMDB fallback.
+- 1472 A Turtle's Tale: Sammy's Adventures (2010), CSM 4+, 85 min, nWave Pictures. Poster verified with TMDB fallback.
+- 1473 A Unicorn Adventure (2017), CSM 8+, 92 min, Turtle in Motion Studios. Poster verified with TMDB fallback.
+- 1474 A Walk with Grace (2019), CSM 10+, 100 min, Flyover State Entertainment. Poster verified with TMDB fallback.
+- 1475 A Week Away (2021), CSM 10+, 97 min, Netflix. Poster verified with TMDB fallback.
+- 1476 Abacus: Small Enough to Jail (2016), CSM 12+, 90 min, Kartemquin Films. Poster verified with TMDB fallback.
+- 1477 Abbott and Costello Meet Frankenstein (1948), CSM 7+, 82 min, Universal Pictures. Poster verified with TMDB fallback.
+- 1478 Abe (2019), CSM 11+, 85 min, Gullane. Poster verified with TMDB fallback.
+- 1479 Adventure Planet (2012), CSM 8+, 81 min, Kantana Animation Studios. Poster verified with TMDB fallback.
+- 1480 Agent Cody Banks (2003), CSM 9+, 102 min, MGM. Poster verified with TMDB fallback.
+- 1481 Alakazam the Great! (1961), CSM 8+, 84 min, Toei Animation. Poster verified with TMDB fallback.
+
+- **A Quiet Passion.** CSM 12+. The adult Emily Dickinson biopic features intense family arguments, photographs of Civil War casualties and multiple deaths followed by grief. Hold for family audience judgment.
+- **A Room with a View.** CSM 11+ with sex and nudity at 4. The adult romance includes a nude swimming scene, passionate kissing and a brief fatal stabbing with some blood.
+- **A Space in Time.** CSM 11+. The family documentary discusses a fatal childhood disease, expected causes of death and a parent feeling suicidal. It also includes upsetting conversations with the children about their prognosis and some nonsexual nudity. Hold for family audience judgment.
+- **Aaja Nachle.** Borderline for the family catalog despite CSM 11+. A child is caned until blood is visible, a chained person has stones thrown at them, and people fight and set property on fire. Characters also cope with a mentor's death. CSM scores violence 4.
+- **Afghan Dreamers.** Borderline for the family catalog despite CSM 11+. The documentary shows the bloody aftermath of several real bombings and bodies being carried away. A teenage girl mourns her father, who died in an attack. CSM scores violence 4.
+- **After Earth.** Borderline CSM 12+. A father operates on his broken leg with blood visible, human victims are shown impaled on tree branches, and the story includes crushed baby eagles and a boy witnessing his sister's death. The review describes nearly constant peril.
+- **Aisha.** Borderline for the family catalog despite CSM 11+. Characters smoke marijuana and are shown high, someone drinks enough to vomit, and the story includes repeated make-outs, strong insults, pepper spray, and a punch. CSM scores drinking, drugs, and smoking 4.
+- **About a Boy.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/about-a-boy
+- **About Fate.** R or NC-17 rating. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/about-fate
+- **About Time.** R or NC-17 rating. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/about-time
+- **Above and Beyond.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/above-and-beyond
+- **A.C.O.D..** R or NC-17 rating. CSM 16+. Source: https://www.commonsensemedia.org/movie-reviews/acod
+- **Ad Astra.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/ad-astra
+- **Adam.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/adam
+- **Adam the First.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/adam-the-first
+- **Aftershock.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/aftershock-0
+- **Against the Ice.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/against-the-ice
+- **Aisha.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/aisha
+- **Alex Strangelove.** CSM age above 12. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/alex-strangelove
+- **Ali & Ava.** CSM age above 12. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/ali-ava
+- **Ali & Ratu Ratu Queens.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/ali-ratu-ratu-queens
+- **Alice.** R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/alice
+- **Alien: Romulus.** R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/alien-romulus
+- **All That Breathes.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/all-that-breathes
+- **All the Empty Rooms.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/all-the-empty-rooms
+
+The backlog has 1,144 unchecked candidates.
+
+This batch checked queue positions 77–118. It used 26 live Common Sense Media review requests and reused 16 saved reviews or existing duplicate decisions.
+
+The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 324 Playwright tests all passed locally. The flags dry run and apply completed. The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 324 Playwright tests all passed locally. 2 Playwright test(s) passed on retry.
+
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/283) and [flags](https://github.com/tokim25/movie-app-repo/pull/284).
+
+Co-authored with ChatGPT.
