@@ -16,6 +16,12 @@ async function startOn(page, isoDate) {
   await setupSampleFamily(page);
 }
 
+// Waits for the passport flight (and any other running animation) to finish.
+async function settleAnimations(page) {
+  await expect(page.locator('.ppFlight')).toHaveCount(0);
+  await page.evaluate(() => Promise.all(document.getAnimations().map(a => a.finished.catch(() => {}))));
+}
+
 async function openLists(page) {
   await page.locator('#tabLists').click();
   await page.locator('#listsScreen').waitFor({ state: 'visible' });
@@ -31,6 +37,85 @@ async function watchAsAdultsOnly(page) {
   await expect(page.locator('#tonightWhoPill')).toContainText('Adults only');
   await page.keyboard.press('Escape');
 }
+
+// Opening a list from the Lists tab flies a copy of the card to the opened
+// list's cover and swings its front open, after Airbnb's Host Passport.
+test('opening a list plays the passport flight, then leaves only the real page', async ({ page }) => {
+  await startOn(page, '2026-12-18T19:00:00');
+  await openLists(page);
+  await page.locator('#listsBody .passport.hero').click();
+  await expect(page.locator('.ppFlight')).toHaveCount(1);
+  await expect(page.locator('.ppFlight')).toHaveAttribute('aria-hidden', 'true');
+  await expect(page.locator('#openListName')).toBeFocused();
+  await settleAnimations(page);
+  await expect(page.locator('#openListName')).toHaveText('Christmas movies');
+  await expect(page.locator('#listOpen .ppSpread')).toHaveCSS('opacity', '1');
+});
+
+test('Back flies the cover home to its card and focuses it', async ({ page }) => {
+  await startOn(page, '2026-12-18T19:00:00');
+  await openLists(page);
+  await page.locator('#listsBody .passport.hero').click();
+  await settleAnimations(page);
+  await page.locator('#listsBackBtn').click();
+  await expect(page.locator('.ppFlight')).toHaveCount(1);
+  await expect(page.locator('#listsBody .passport.hero')).toBeFocused();
+  await settleAnimations(page);
+  await expect(page.locator('#listsIndex')).toBeVisible();
+  await expect(page.locator('#listsBody .passport.hero')).toHaveCSS('opacity', '1');
+});
+
+test('Back returns to where the Lists tab was scrolled and lands the flight on screen', async ({ page }) => {
+  // Behave like Safari, where focusing a button often does not scroll it into view.
+  await page.addInitScript(() => {
+    const focus = HTMLElement.prototype.focus;
+    HTMLElement.prototype.focus = function () { focus.call(this, { preventScroll: true }); };
+  });
+  await startOn(page, '2026-12-18T19:00:00');
+  await openLists(page);
+  const card = page.locator('#listsBody .passport').nth(6);
+  await card.scrollIntoViewIfNeeded();
+  const listName = await card.locator('.ppName').textContent();
+  const scrolled = await page.evaluate(() => window.scrollY);
+  expect(scrolled).toBeGreaterThan(0);
+  await card.click();
+  await settleAnimations(page);
+  await page.locator('#listsBackBtn').click();
+  // Where the flight lands must be on screen while it runs, not below the fold.
+  const book = await page.locator('.ppBook').boundingBox();
+  const target = page.locator('#listsBody .passport', { hasText: listName });
+  const box = await target.boundingBox();
+  const vh = page.viewportSize().height;
+  expect(box.y).toBeGreaterThanOrEqual(0);
+  expect(box.y + box.height).toBeLessThanOrEqual(vh);
+  expect(book).not.toBeNull();
+  expect(await page.evaluate(() => window.scrollY)).toBe(scrolled);
+  await settleAnimations(page);
+  await expect(target).toBeFocused();
+});
+
+test('Back while a list is still opening reverses the flight', async ({ page }) => {
+  await startOn(page, '2026-12-18T19:00:00');
+  await openLists(page);
+  await page.locator('#listsBody .passport.hero').click();
+  await page.locator('#listsBackBtn').click();
+  await settleAnimations(page);
+  await expect(page.locator('#listsIndex')).toBeVisible();
+  await expect(page.locator('#listOpen')).toBeHidden();
+  await expect(page.locator('#listsBody .passport.hero')).toBeFocused();
+});
+
+test.describe('with reduced motion', () => {
+  test.use({ reducedMotion: 'reduce' });
+
+  test('opening a list skips the flight', async ({ page }) => {
+    await startOn(page, '2026-12-18T19:00:00');
+    await openLists(page);
+    await page.locator('#listsBody .passport.hero').click();
+    await expect(page.locator('#openListName')).toHaveText('Christmas movies');
+    await expect(page.locator('.ppFlight')).toHaveCount(0);
+  });
+});
 
 test('Lists is its own tab, between Shelf and Tonight', async ({ page }) => {
   await startOn(page, '2026-12-18T19:00:00');
@@ -519,6 +604,8 @@ for (const scheme of ['light', 'dark']) {
       await openLists(page);
       await expectNoA11yViolations(page, '#listsScreen');
       await page.locator('#listsBody .passport').first().click();
+      // Check the opened list once the passport flight and its fade-in are done.
+      await settleAnimations(page);
       await expectNoA11yViolations(page, '#listsScreen');
       await page.locator('#tabBrowse').click();
       await expectNoA11yViolations(page, '#browseScreen');
