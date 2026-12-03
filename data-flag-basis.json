@@ -4813,5 +4813,204 @@
     "why": "Cigar smoking recurs on screen, and the review also describes visible alcohol use and hookah smoking."
    }
   }
+ },
+ "1467": {
+  "csm": {
+   "age": 8,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "adj": {
+   "romance": {
+    "kind": "depicted",
+    "quote": "There are two brief fairy-tale kisses",
+    "why": "CSM explicitly describes two kisses shown on screen even though the category score is zero."
+   }
+  }
+ },
+ "1468": {
+  "csm": {
+   "age": 6,
+   "v": 3,
+   "s": 1,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1
+ },
+ "1469": {
+  "csm": {
+   "age": 8,
+   "v": 0,
+   "s": 1,
+   "l": 2,
+   "d": 2,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1
+ },
+ "1470": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 0,
+   "l": 2,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1
+ },
+ "1471": {
+  "csm": {
+   "age": 4,
+   "v": 3,
+   "s": 1,
+   "l": 1,
+   "d": 2,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1
+ },
+ "1472": {
+  "csm": {
+   "age": 4,
+   "v": 2,
+   "s": 1,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1
+ },
+ "1473": {
+  "csm": {
+   "age": 8,
+   "v": 3,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1
+ },
+ "1474": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 2,
+   "l": 3,
+   "d": 2,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1475": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 1,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1476": {
+  "csm": {
+   "age": 12,
+   "v": 0,
+   "s": 0,
+   "l": 2,
+   "d": 1,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1477": {
+  "csm": {
+   "age": 7,
+   "v": 3,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1
+ },
+ "1478": {
+  "csm": {
+   "age": 11,
+   "v": 1,
+   "s": 0,
+   "l": 3,
+   "d": 3,
+   "src": "page",
+   "on": "2026-11-30"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1479": {
+  "csm": {
+   "age": 8,
+   "v": 3,
+   "s": 0,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-03"
+  },
+  "rule": 1
+ },
+ "1480": {
+  "csm": {
+   "age": 9,
+   "v": 4,
+   "s": 0,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-03"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1481": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-03"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "one character pulls a knife on another",
+    "why": "The review describes a knife being pulled on another character on screen."
+   }
+  }
  }
 }
