@@ -54,6 +54,25 @@ test('opening a list plays the passport flight, then leaves only the real page',
   await expect(page.locator('#listOpen .ppSpread')).toHaveCSS('opacity', '1');
 });
 
+// Safari drew the front cover's posters and badge mirrored on the insert,
+// because backface-visibility doesn't always hide a face's own layers. The
+// faces now swap by opacity once the cover is edge-on.
+test('the case cover hides its front once it swings past edge-on', async ({ page }) => {
+  await startOn(page, '2026-12-18T19:00:00');
+  await openLists(page);
+  await page.locator('#listsBody .passport.hero').click();
+  const front = page.locator('.ppFlight .ppLeaf > .passport');
+  const back = page.locator('.ppFlight .ppLeafBack');
+  const seek = ms => page.evaluate(t => document.getAnimations().forEach(a => { a.pause(); a.currentTime = t; }), ms);
+  // The case lands on the tray by 660ms and swings until 1200ms.
+  await seek(700);
+  await expect(front).toHaveCSS('opacity', '1');
+  await expect(back).toHaveCSS('opacity', '0');
+  await seek(1100);
+  await expect(front).toHaveCSS('opacity', '0');
+  await expect(back).toHaveCSS('opacity', '1');
+});
+
 test('Back flies the cover home to its card and focuses it', async ({ page }) => {
   await startOn(page, '2026-12-18T19:00:00');
   await openLists(page);
@@ -89,7 +108,8 @@ test('Back returns to where the Lists tab was scrolled and lands the flight on s
   const box = await target.boundingBox();
   const vh = page.viewportSize().height;
   expect(box.y).toBeGreaterThanOrEqual(0);
-  expect(box.y + box.height).toBeLessThanOrEqual(vh);
+  // Within a pixel: scrollIntoView can leave a card a fraction of a pixel past the edge.
+  expect(box.y + box.height).toBeLessThanOrEqual(vh + 1);
   expect(book).not.toBeNull();
   expect(await page.evaluate(() => window.scrollY)).toBe(scrolled);
   await settleAnimations(page);
@@ -454,7 +474,9 @@ test('Passover uses TMDB for unmapped and failed Wikimedia artwork in the fan, r
   await expect(page.locator('#posterViewerImg')).toHaveAttribute('src', src);
 });
 
-test('the Now showing badge sits outside the poster fan, so the fan keeps all three posters in place', async ({ page }) => {
+// The card is a movie cover: the first poster to load fills the art area as
+// the hero, the others stay hidden, and the "Now showing" sticker sits on top.
+test('a list card shows one hero poster with the Now showing sticker above it', async ({ page }) => {
   await stubPosters(page);
   await startOn(page, '2026-12-18T19:00:00');
   await openLists(page);
@@ -463,9 +485,12 @@ test('the Now showing badge sits outside the poster fan, so the fan keeps all th
   await expect(hero.locator('.ppFan .ppBadge')).toHaveCount(0);
   const posters = hero.locator('.ppFan .ppFanPoster.hasLoadedPoster');
   await expect(posters).toHaveCount(3);
-  const lefts = await posters.evaluateAll(els => els.map(el => el.getBoundingClientRect().left));
-  expect(lefts[1]).toBeGreaterThan(lefts[0]);
-  expect(lefts[2]).toBeGreaterThan(lefts[1]);
+  await expect(posters.nth(0)).toBeVisible();
+  await expect(posters.nth(1)).toBeHidden();
+  await expect(posters.nth(2)).toBeHidden();
+  const [art, poster] = await Promise.all([hero.locator('.ppArt').boundingBox(), posters.nth(0).boundingBox()]);
+  expect(Math.abs(poster.width - art.width)).toBeLessThan(1);
+  expect(Math.abs(poster.height - art.height)).toBeLessThan(1);
   const badgeZ = await hero.locator('.ppBadge').evaluate(el => Number(getComputedStyle(el).zIndex));
   expect(badgeZ).toBeGreaterThan(2);
 });
