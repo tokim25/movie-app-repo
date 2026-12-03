@@ -54,6 +54,25 @@ test('opening a list plays the passport flight, then leaves only the real page',
   await expect(page.locator('#listOpen .ppSpread')).toHaveCSS('opacity', '1');
 });
 
+// Safari drew the front cover's posters and badge mirrored on the insert,
+// because backface-visibility doesn't always hide a face's own layers. The
+// faces now swap by opacity once the cover is edge-on.
+test('the case cover hides its front once it swings past edge-on', async ({ page }) => {
+  await startOn(page, '2026-12-18T19:00:00');
+  await openLists(page);
+  await page.locator('#listsBody .passport.hero').click();
+  const front = page.locator('.ppFlight .ppLeaf > .passport');
+  const back = page.locator('.ppFlight .ppLeafBack');
+  const seek = ms => page.evaluate(t => document.getAnimations().forEach(a => { a.pause(); a.currentTime = t; }), ms);
+  // The case lands on the tray by 660ms and swings until 1200ms.
+  await seek(700);
+  await expect(front).toHaveCSS('opacity', '1');
+  await expect(back).toHaveCSS('opacity', '0');
+  await seek(1100);
+  await expect(front).toHaveCSS('opacity', '0');
+  await expect(back).toHaveCSS('opacity', '1');
+});
+
 test('Back flies the cover home to its card and focuses it', async ({ page }) => {
   await startOn(page, '2026-12-18T19:00:00');
   await openLists(page);
