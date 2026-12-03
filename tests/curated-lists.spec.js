@@ -46,6 +46,8 @@ test('opening a list plays the passport flight, then leaves only the real page',
   await page.locator('#listsBody .passport.hero').click();
   await expect(page.locator('.ppFlight')).toHaveCount(1);
   await expect(page.locator('.ppFlight')).toHaveAttribute('aria-hidden', 'true');
+  // The flying cover is a copy of the tapped card, so nothing changes shape mid-flight.
+  await expect(page.locator('.ppFlight .ppLeaf > .passport[data-list="christmas"]')).toHaveCount(1);
   await expect(page.locator('#openListName')).toBeFocused();
   await settleAnimations(page);
   await expect(page.locator('#openListName')).toHaveText('Christmas movies');
