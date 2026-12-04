@@ -95,6 +95,43 @@ test('Back hides the disc tray once the case has shut', async ({ page }) => {
   expect(await page.locator('.ppFlight .ppLeaf').evaluate(el => getComputedStyle(el).transform)).toContain('matrix3d');
 });
 
+test('the disc counts sit evenly around the hub at phone widths', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await startOn(page, '2026-12-18T19:00:00');
+  await openLists(page);
+  const card = page.locator('#listsBody .passport[data-list="overlooked-favorites"]');
+  await card.click();
+  const disc = page.locator('#listOpen .ppDisc');
+  const positions = () => disc.evaluate(el => {
+    const geometry = node => {
+      const box = node.getBoundingClientRect();
+      return { x: box.x + box.width / 2, y: box.y + box.height / 2 };
+    };
+    return { hub: geometry(el), counts: [...el.querySelectorAll('.ppNum')].map(geometry) };
+  });
+
+  for (const width of [320, 390]) {
+    await page.setViewportSize({ width, height: 844 });
+    const { hub, counts: [fit, films, years] } = await positions();
+    expect(fit.x).toBeLessThan(hub.x);
+    expect(films.x).toBeGreaterThan(hub.x);
+    expect(Math.abs((fit.x + films.x) / 2 - hub.x)).toBeLessThan(1);
+    expect(Math.abs(fit.y - films.y)).toBeLessThan(1);
+    expect(fit.y).toBeLessThan(hub.y);
+    expect(Math.abs(years.x - hub.x)).toBeLessThan(1);
+    expect(years.y).toBeGreaterThan(hub.y);
+  }
+
+  await page.locator('#listsBackBtn').click();
+  await watchAsAdultsOnly(page);
+  await openLists(page);
+  await card.click();
+  const { hub, counts } = await positions();
+  expect(counts).toHaveLength(2);
+  expect(Math.abs(counts[0].x - hub.x)).toBeLessThan(1);
+  expect(Math.abs(counts[1].x - hub.x)).toBeLessThan(1);
+});
+
 test('Back flies the cover home to its card and focuses it', async ({ page }) => {
   await startOn(page, '2026-12-18T19:00:00');
   await openLists(page);
