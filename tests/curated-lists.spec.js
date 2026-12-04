@@ -40,18 +40,21 @@ async function watchAsAdultsOnly(page) {
 
 // Opening a list from the Lists tab flies a copy of the card to the opened
 // list's cover and swings its front open, after Airbnb's Host Passport.
-test('opening a list plays the passport flight, then leaves only the real page', async ({ page }) => {
+test('opening a list animates the case alone and reveals the list', async ({ page }) => {
   await startOn(page, '2026-12-18T19:00:00');
   await openLists(page);
   await page.locator('#listsBody .passport.hero').click();
   await expect(page.locator('.ppFlight')).toHaveCount(1);
   await expect(page.locator('.ppFlight')).toHaveAttribute('aria-hidden', 'true');
-  // The flying cover is a copy of the tapped card, so nothing changes shape mid-flight.
-  await expect(page.locator('.ppFlight .ppLeaf > .passport[data-list="christmas"]')).toHaveCount(1);
+  const currentCover = page.locator('.ppFlight .ppLeaf > .ppCaseCover[data-list="christmas"]');
+  await expect(currentCover).toHaveCount(1);
+  await expect(currentCover.locator('.ppCaption')).toHaveCount(0);
   await expect(page.locator('#openListName')).toBeFocused();
   await settleAnimations(page);
   await expect(page.locator('#openListName')).toHaveText('Christmas movies');
   await expect(page.locator('#listOpen .ppSpread')).toHaveCSS('opacity', '1');
+  await expect(page.locator('#listOpen .coverCopy')).toBeVisible();
+  await expect(page.locator('#openListRows li.row').first()).toBeVisible();
 });
 
 // Safari drew the front cover's posters and badge mirrored on the insert,
@@ -61,14 +64,14 @@ test('the case cover hides its front once it swings past edge-on', async ({ page
   await startOn(page, '2026-12-18T19:00:00');
   await openLists(page);
   await page.locator('#listsBody .passport.hero').click();
-  const front = page.locator('.ppFlight .ppLeaf > .passport');
+  const front = page.locator('.ppFlight .ppLeaf > .ppCaseCover');
   const back = page.locator('.ppFlight .ppLeafBack');
   const seek = ms => page.evaluate(t => document.getAnimations().forEach(a => { a.pause(); a.currentTime = t; }), ms);
-  // The case lands on the tray by 660ms and swings until 1200ms.
-  await seek(700);
+  // The case lands on the tray by 405ms and swings until 880ms.
+  await seek(460);
   await expect(front).toHaveCSS('opacity', '1');
   await expect(back).toHaveCSS('opacity', '0');
-  await seek(1100);
+  await seek(820);
   await expect(front).toHaveCSS('opacity', '0');
   await expect(back).toHaveCSS('opacity', '1');
 });
@@ -84,10 +87,10 @@ test('Back hides the disc tray once the case has shut', async ({ page }) => {
   await page.locator('#listsBackBtn').click();
   const under = page.locator('.ppFlight .ppUnder');
   const seek = ms => page.evaluate(t => document.getAnimations().forEach(a => { a.pause(); a.currentTime = t; }), ms);
-  // The case shuts by about 430ms, then flies home.
+  // The case shuts by about 314ms, then flies home.
   await seek(200);
   await expect(under).toHaveCSS('opacity', '1');
-  await seek(600);
+  await seek(540);
   await expect(under).toHaveCSS('opacity', '0');
   expect(await page.locator('.ppFlight .ppLeaf').evaluate(el => getComputedStyle(el).transform)).toContain('matrix3d');
 });
@@ -493,25 +496,29 @@ test('Passover uses TMDB for unmapped and failed Wikimedia artwork in the fan, r
   await expect(page.locator('#posterViewerImg')).toHaveAttribute('src', src);
 });
 
-// The card is a movie cover: the first poster to load fills the art area as
-// the hero, the others stay hidden, and the "Now showing" sticker sits on top.
-test('a list card shows one hero poster with the Now showing sticker above it', async ({ page }) => {
+test('the rental wall separates the poster from the label at 320px', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 710 });
   await stubPosters(page);
   await startOn(page, '2026-12-18T19:00:00');
   await openLists(page);
   const hero = page.locator('#listsBody .passport.hero');
-  await expect(hero.locator('.ppArt > .ppBadge')).toHaveText('Now showing');
-  await expect(hero.locator('.ppFan .ppBadge')).toHaveCount(0);
-  const posters = hero.locator('.ppFan .ppFanPoster.hasLoadedPoster');
+  const cover = hero.locator('.ppCaseCover');
+  const caption = hero.locator('.ppCaption');
+  await expect(cover).toHaveAttribute('aria-hidden', 'true');
+  await expect(cover.locator('.ppName, .ppBadge')).toHaveCount(0);
+  await expect(caption.locator('.ppName')).toHaveText('Christmas movies');
+  await expect(caption.locator('.ppBadge')).toHaveText('Now showing');
+  await expect(caption).toContainText('fit Simon + Nora');
+  await expect(caption.locator('.ppSub')).toHaveCount(0);
+  const posters = cover.locator('.ppFan .ppFanPoster.hasLoadedPoster');
   await expect(posters).toHaveCount(3);
   await expect(posters.nth(0)).toBeVisible();
+  await expect(posters.nth(0).locator('img')).toHaveCSS('object-fit', 'contain');
   await expect(posters.nth(1)).toBeHidden();
   await expect(posters.nth(2)).toBeHidden();
-  const [art, poster] = await Promise.all([hero.locator('.ppArt').boundingBox(), posters.nth(0).boundingBox()]);
-  expect(Math.abs(poster.width - art.width)).toBeLessThan(1);
-  expect(Math.abs(poster.height - art.height)).toBeLessThan(1);
-  const badgeZ = await hero.locator('.ppBadge').evaluate(el => Number(getComputedStyle(el).zIndex));
-  expect(badgeZ).toBeGreaterThan(2);
+  const [art, label] = await Promise.all([cover.boundingBox(), caption.boundingBox()]);
+  expect(label.y).toBeGreaterThan(art.y + art.height);
+  await expect(hero).toHaveAccessibleName(/Christmas movies.*fit Simon/);
 });
 
 test('the top two list cards load their posters first, and the rest wait until scrolled to', async ({ page }) => {
