@@ -363,6 +363,34 @@ const MOVIE_LISTS = Object.freeze([
     pins: [270, 101, 103, 300, 286, 19, 29, 30, 282, 279, 303, 11, 67, 612, 28, 615, 299, 285, 353, 1001, 1037, 385, 1201, 1206, 1215, 1216, 1229, 1242, 1246, 1268, 1271, 1278, 1303, 1344, 1351, 1368, 1369, 1383, 1404, 1420, 1441, 1443, 1462, 1475]
   },
   {
+    id: 'my-first-movie',
+    name: 'My first movie',
+    copy: 'Gentle stories for little viewers.',
+    blurb: 'An easy way into a full movie, with clear stories, familiar faces and mild moments of suspense. The watch notes can help you pick a first one.',
+    pins: [967, 273, 1229, 927, 1131, 329, 570, 1053, 943, 1, 1288, 1322]
+  },
+  {
+    id: 'under-an-hour',
+    name: 'Under an hour',
+    copy: 'A whole story in less than 60 minutes.',
+    blurb: 'Short stories, specials and documentaries that fit in less than an hour. Pick a picture-book adventure or spend the evening learning something together.',
+    pins: [32, 1135, 1136, 1274, 1190, 59, 1277, 61, 1206, 1055, 1426, 1282]
+  },
+  {
+    id: 'almost-no-talking',
+    name: 'Almost no talking',
+    copy: 'Stories you can follow by watching.',
+    blurb: 'The action, faces and music do most of the storytelling. Some films have a few words, songs or title cards.',
+    pins: [7, 107, 673, 665, 1429, 1230, 380, 836, 607, 1265]
+  },
+  {
+    id: 'start-a-movie-series',
+    name: 'Start a movie series',
+    copy: 'Begin with the first adventure.',
+    blurb: 'Start here when a film series is new to your family. Each pick begins its own story and has a sequel in the catalog.',
+    pins: [5, 4, 103, 14, 389, 486, 13, 513, 19, 18, 122, 964, 39, 870]
+  },
+  {
     id: 'under-90-minutes',
     name: 'Under 90 minutes',
     copy: 'A whole movie before bedtime.',
@@ -514,6 +542,7 @@ const MOVIE_LISTS = Object.freeze([
 // one shelf (validate-data.mjs checks).
 const MOVIE_LIST_SHELVES = Object.freeze([
   { id: 'movie-night-picks', name: 'Movie night picks', aside: 'Pick the kind of night you want', lists: ['under-90-minutes', 'overlooked-favorites', 'big-screen-night', 'big-feelings', 'mystery-night'] },
+  { id: 'family-movie-shortcuts', name: 'Family movie shortcuts', aside: 'When you know what will work tonight', lists: ['my-first-movie', 'under-an-hour', 'almost-no-talking', 'start-a-movie-series'] },
   { id: 'story-time', name: 'Story time', aside: 'Books, puppets and songs', lists: ['read-the-book-first', 'studio-ghibli', 'made-by-hand', 'sing-along-musicals'] },
   { id: 'kids-keep-asking', name: 'They keep asking for', aside: 'Space, dinosaurs, the sea and more', lists: ['space-and-stars', 'dinosaurs', 'under-the-sea', 'robots', 'pirates-and-treasure', 'horses'] },
   { id: 'families-and-neighbors', name: 'Families and neighbors', aside: 'Home, identity and the wider world', lists: ['muslim-kids-at-the-center', 'black-joy-family-big-dreams', 'latino-families-many-stories', 'asian-families-many-stories', 'more-than-one-culture-at-home', 'families-with-pride', 'kids-with-disabilities', 'sibling-teams', 'food-family-and-the-table', 'around-the-world'] },
@@ -526,6 +555,10 @@ const MOVIE_LIST_SHELVES = Object.freeze([
 // One small two-tone icon per list (32x32, currentColor plus var(--icon-tint)),
 // drawn for this app. Shown on the Shelf tile and the Tonight season card.
 const LIST_ICONS = Object.freeze({
+  'my-first-movie': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="7" width="25" height="18" rx="3" fill="var(--icon-1)" stroke="currentColor"/><path d="m16 10 1.5 4.1 4.5.1-3.6 2.8 1.3 4.2-3.7-2.6-3.7 2.6 1.3-4.2L10 14.2l4.5-.1z" fill="var(--icon-2)" stroke="currentColor"/></g></svg>',
+  'under-an-hour': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5h16M8 27h16M10 5c0 6 1.5 8.8 6 11-4.5 2.2-6 5-6 11m12-22c0 6-1.5 8.8-6 11 4.5 2.2 6 5 6 11" fill="var(--icon-1)" stroke="currentColor"/><path d="m12 24 4-3 4 3z" fill="var(--icon-2)" stroke="currentColor"/></g></svg>',
+  'almost-no-talking': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 16S8.5 8 16 8s12.5 8 12.5 8-5 8-12.5 8S3.5 16 3.5 16z" fill="var(--icon-1)" stroke="currentColor"/><circle cx="16" cy="16" r="3.75" fill="var(--icon-2)" stroke="currentColor"/></g></svg>',
+  'start-a-movie-series': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="4.5" width="16" height="20" rx="2" fill="var(--icon-2)" stroke="currentColor"/><rect x="5" y="7.5" width="16" height="20" rx="2" fill="var(--icon-1)" stroke="currentColor"/><path d="m10.5 15 3-2v9m-2.5 0H16" fill="none" stroke="currentColor"/></g></svg>',
   'under-90-minutes': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="10.5" fill="var(--icon-1)" stroke="currentColor"/><path d="M16 9v7l5 3M12 3h8" fill="none" stroke="currentColor"/></g></svg>',
   'overlooked-favorites': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5-6h12l5 6-11 14z" fill="var(--icon-1)" stroke="currentColor"/><path d="M5 12h22m-15 0 4 14 4-14" fill="none" stroke="currentColor"/></g></svg>',
   'big-screen-night': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="6" width="25" height="16" rx="2" fill="var(--icon-1)" stroke="currentColor"/><path d="m13 10 7 4-7 4z" fill="var(--icon-2)" stroke="currentColor"/><path d="M10 26h12" fill="none" stroke="currentColor"/></g></svg>',
