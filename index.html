@@ -3257,65 +3257,48 @@ function reportError(err){
   .medal-xs{ width:30px; height:30px; background:var(--cv-bg); }
   .medal-xs svg{ width:20px; height:20px; }
 
-  /* DVD cases: each list on the Lists tab is a closed keep-case, the paper
-     cover under a clear sleeve, the spine on the left. Opening a list grows
-     this same case onto the disc tray at the top of the list and swings it
-     open, so the closed case and the card are one design. (The class names
-     still say passport, from the design this replaced.) */
-  .ppStack{ display:grid; grid-template-columns:repeat(auto-fill, minmax(132px, 1fr)); gap:14px; }
+  /* Rental wall: keep the case and its shelf label in a single control. */
+  .ppStack{ display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 8rem), 1fr)); gap:18px 14px; }
   .passport{
-    position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px;
-    width:100%; aspect-ratio:5 / 7; padding:10px 8px; gap:6px; margin:0;
-    border:3px solid var(--pp-case); border-left-width:9px; border-radius:6px;
-    background:var(--pp-bg); background-clip:padding-box; color:var(--ink); font:inherit; text-align:center;
-    box-shadow:0 0 0 1px var(--pp-case-edge), 0 8px 24px var(--pp-shadow), 0 2px 4px var(--pp-shadow);
+    width:100%; display:flex; flex-direction:column; gap:8px; align-items:stretch;
+    margin:0; padding:0 0 2px; border:0; border-radius:6px;
+    background:transparent; color:var(--ink); font:inherit; text-align:left; cursor:pointer;
   }
-  /* Spine ridges on the left edge, and the sheen of the clear sleeve. */
-  .passport::before{
-    content:""; position:absolute; left:-7px; top:10%; bottom:10%; width:5px; border-radius:1px; pointer-events:none;
+  .passport:focus-visible{ outline:2px solid var(--accent); outline-offset:4px; }
+  .ppCaseCover{
+    display:block; position:relative; width:100%; aspect-ratio:5 / 7;
+    border:3px solid var(--pp-case); border-left-width:8px; border-radius:6px;
+    background:var(--pp-case); box-shadow:0 0 0 1px var(--pp-case-edge), 0 5px 14px var(--pp-shadow);
+  }
+  .ppCaseCover::before{
+    content:""; position:absolute; left:-6px; top:11%; bottom:11%; width:4px; border-radius:1px; pointer-events:none;
     background:repeating-linear-gradient(to bottom, rgba(255,255,255,0.16) 0 2px, transparent 2px 7px);
   }
-  .passport::after{
-    content:""; position:absolute; inset:0; pointer-events:none;
-    background:linear-gradient(118deg, rgba(255,255,255,0.55) 0 14%, rgba(255,255,255,0) 30%);
+  .ppCaseCover::after{
+    content:""; position:absolute; inset:0; border-radius:2px; pointer-events:none;
+    background:linear-gradient(118deg, rgba(255,255,255,0.26), rgba(255,255,255,0) 32%);
     mix-blend-mode:soft-light;
   }
-  /* The cover is a movie cover: one hero poster (the first of the list's
-     posters to load) fills the top, and the name sits on a solid band in the
-     list's deep color below it, so text never sits on a picture. With no
-     poster, the list's icon on its own color takes the poster's place. One
-     number runs along the bottom. --icon-deep is checked for 5:1 on white. */
-  .passport{ padding:0; gap:0; justify-content:flex-start; }
-  /* Every case in a row matches the tallest; the 5:7 shape is the minimum. */
-  .ppStack > .passport{ align-self:stretch; }
-  .passport .ppId{ flex:1 1 auto; width:100%; gap:0; align-items:stretch; }
-  .passport .ppArt{ flex:1 1 0; position:relative; display:block; min-height:84px; margin:0; padding:0; overflow:hidden;
+  .ppCaseCover .ppArt{ position:absolute; inset:0; overflow:hidden; border-radius:2px;
     background:var(--icon-1, var(--accent-soft)); }
-  .passport .ppFan{ position:absolute; inset:0; width:auto; height:auto; display:block; }
-  .passport .ppFan .ppFanPoster.hasLoadedPoster{ position:absolute; inset:0; width:100%; height:100%; aspect-ratio:auto;
-    border:0; border-radius:0; box-shadow:none; transform:none !important; margin:0 !important; z-index:auto; }
-  /* The card's chosen lead poster shows once it loads; until then, or if it
-     fails, the first poster that loaded does. */
-  .passport .ppFan:has(.ppHero.hasLoadedPoster) .ppFanPoster:not(.ppHero),
-  .passport .ppFan:not(:has(.ppHero.hasLoadedPoster)) .ppFanPoster.hasLoadedPoster ~ .ppFanPoster{ display:none; }
-  .passport .ppFanPoster img{ object-position:center top; }
-  .passport .ppCollectionArt .medal{ width:auto; height:auto; border-radius:0; background:none; box-shadow:none; }
-  .passport .ppCollectionArt svg{ width:64px; height:64px; }
-  /* "Now showing" is a round sticker on the corner, like a store sticker. */
-  .passport .ppBadge{ left:auto; right:6px; top:6px; bottom:auto; width:44px; height:44px; padding:0; border-radius:50%;
-    display:grid; place-items:center; white-space:normal; text-align:center; font-size:7.5px; line-height:1.05;
-    transform:rotate(12deg); box-shadow:0 2px 4px rgba(0,0,0,0.3); }
-  .passport .ppName, .passport .ppSub, .passport .ppWhen{
-    background:var(--icon-deep); color:#FFFFFF; text-align:left; padding:0 8px; margin:0; }
-  .passport .ppName{ padding-top:7px; padding-bottom:2px; font-size:15px; line-height:1.1; }
-  .passport .ppSub{ padding-bottom:6px; font-size:10.5px; line-height:1.25; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
-  .passport .ppSub + .ppWhen{ margin-top:-3px; }
-  .passport .ppWhen{ padding-bottom:6px; font-size:10px; font-weight:700; }
-  .passport > .ppStats{ flex-direction:row; justify-content:center; gap:0; padding:5px 6px; background:var(--pp-bg); }
-  .passport .ppStat{ display:flex; align-items:baseline; gap:4px; padding:0; border-bottom:0; }
-  .passport .ppStat:not(:first-child){ display:none; }
-  .passport .ppNum{ font-size:12px; line-height:1.2; }
-  .passport .ppLbl{ margin-top:0; font-size:11px; color:var(--ink); }
+  .ppCaseCover .ppArt:has(.hasLoadedPoster){ background:var(--pp-case); }
+  .ppCaseCover .ppFan{ position:absolute; inset:0; width:auto; height:auto; display:block; }
+  .ppCaseCover .ppFan .ppFanPoster.hasLoadedPoster{ position:absolute; inset:0; width:100%; height:100%; aspect-ratio:auto;
+    border:0; border-radius:0; box-shadow:none; transform:none; margin:0; background:none; z-index:auto; }
+  /* Keep the chosen poster visible, with the next successful image as fallback. */
+  .ppCaseCover .ppFan:has(.ppHero.hasLoadedPoster) .ppFanPoster:not(.ppHero),
+  .ppCaseCover .ppFan:not(:has(.ppHero.hasLoadedPoster)) .ppFanPoster.hasLoadedPoster ~ .ppFanPoster{ display:none; }
+  .ppCaseCover .ppFanPoster img{ object-fit:contain; }
+  .ppCaseCover .ppCollectionArt .medal{ width:auto; height:auto; border-radius:0; background:none; box-shadow:none; }
+  .ppCaseCover .ppCollectionArt svg{ width:clamp(38px, 13vw, 60px); height:auto; }
+  .ppCaption{ display:flex; flex-direction:column; gap:3px; padding:0 2px; min-width:0; }
+  .ppCaption .ppName{ font-size:1rem; line-height:1.18; }
+  .ppFit, .ppSeasonNote{ font-size:0.8125rem; line-height:1.25; overflow-wrap:anywhere; }
+  .ppFit{ color:var(--ink-soft); }
+  .ppSeasonNote{ color:var(--accent-text); }
+  .ppSeasonDate{ white-space:nowrap; }
+  .ppSeasonNote .ppBadge{ position:static; transform:none; padding:0; border-radius:0;
+    color:inherit; background:none; font:inherit; font-weight:650; text-transform:none; letter-spacing:normal; }
   /* The open case's insert keeps a color band with a sunburst at its top. */
   .ppPageL > .ppArt{
     align-self:stretch; display:flex; justify-content:center; padding:12px 0 14px;
@@ -3324,8 +3307,6 @@ function reportError(err){
       radial-gradient(circle at 50% 55%, color-mix(in oklab, var(--icon-1, var(--accent-soft)) 70%, white) 0 30%, transparent 70%),
       linear-gradient(165deg, var(--icon-1, var(--accent-soft)), var(--icon-3, var(--accent-soft)));
   }
-  button.passport{ cursor:pointer; }
-  .ppId{ display:flex; flex-direction:column; align-items:center; gap:8px; text-align:center; min-width:0; }
   .ppFan{
     position:relative;
     display:flex;
@@ -3385,7 +3366,6 @@ function reportError(err){
   .ppName:focus{ outline:none; }
   .ppName:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
   .ppSub{ font-size:13px; line-height:1.3; color:var(--ink-soft); }
-  .ppWhen{ margin-top:-4px; font-size:13px; font-weight:600; line-height:1.3; color:var(--accent-text); }
   .ppStats{ display:flex; flex-direction:column; padding-left:12px; min-width:0; }
   .ppStat{ padding:9px 0; border-bottom:1px solid var(--pp-line); }
   .ppStat:last-child{ border-bottom:0; }
@@ -3558,9 +3538,7 @@ function reportError(err){
     .ppFanPoster{ width:36px; }
     .ppFanPoster.hasLoadedPoster ~ .hasLoadedPoster{ margin-left:-15px; }
     .ppName{ font-size:17px; }
-    .passport .ppName{ font-size:14px; }
     .ppNum{ font-size:18px; white-space:nowrap; }
-    .passport .ppNum{ font-size:12px; }
     .calendarRow{ gap:8px; }
     .returnCalendar{ grid-template-columns:48px minmax(0, 1fr) 26px; gap:9px; min-height:72px; padding:8px 10px 8px 8px; }
     .calendarDay{ font-size:20px; }
@@ -3638,8 +3616,8 @@ function reportError(err){
   .ppLeaf{ position:absolute; inset:0; transform-origin:left center; transform-style:preserve-3d; }
   /* The faces also swap by opacity at the halfway point (see ppFaces), because
      Safari can draw a face's own layered children through backface-visibility. */
-  .ppLeaf > .passport, .ppLeafBack{ position:absolute; inset:0; backface-visibility:hidden; -webkit-backface-visibility:hidden; }
-  .ppLeaf > .passport{ width:100%; height:100%; aspect-ratio:auto; margin:0; transform:none; transition:none; }
+  .ppLeaf > .ppCaseCover, .ppLeafBack{ position:absolute; inset:0; backface-visibility:hidden; -webkit-backface-visibility:hidden; }
+  .ppLeaf > .ppCaseCover{ width:100%; height:100%; aspect-ratio:auto; margin:0; transform:none; transition:none; }
   .ppLeafBack{ transform:rotateY(180deg); }
   .ppLeafBack > .ppPage{ position:absolute; inset:0; }
   .ppLeafShade{
@@ -3647,8 +3625,8 @@ function reportError(err){
     background:linear-gradient(90deg, rgba(var(--shadow-rgb),0.04), rgba(var(--shadow-rgb),0.30));
   }
   @media (prefers-reduced-motion:no-preference){
-    .passport{ transition:transform 0.2s ease; }
-    .passport:hover{ transform:translateY(-2px); }
+    .passport .ppCaseCover{ transition:transform 160ms ease, box-shadow 160ms ease; }
+    .passport:hover .ppCaseCover{ transform:translateY(-2px); box-shadow:0 0 0 1px var(--pp-case-edge), 0 8px 18px var(--pp-shadow); }
   }
 </style>
 </head>
@@ -5794,37 +5772,39 @@ function listYearSpan(list){
   const lo = Math.min(...years), hi = Math.max(...years);
   return lo === hi ? String(lo) : `${lo}–${hi}`;
 }
-// A passport card: a fan of its first three curated movies, name and one line of copy on the left, three
-// numbers on the right. Used for every list, and the top of an opened list.
+// The case is the decorative cover. The adjacent label is part of the same button.
 function createPassport(list, opts = {}){
-  const card = document.createElement(opts.tag || 'button');
+  const card = document.createElement('button');
   card.className = 'passport listCover' + (opts.badge ? ' hero' : '');
   card.dataset.list = list.id;
-  card.dataset.listIcon = list.id;
-  if(card.tagName === 'BUTTON'){
-    card.type = 'button';
-    card.onclick = () => openListWithFlight(card, list.id);
-  }
-  const id = document.createElement(card.tagName === 'BUTTON' ? 'span' : 'div');
-  id.className = 'ppId';
+  card.type = 'button';
+  card.onclick = () => openListWithFlight(card, list.id);
+
+  const cover = spanText('ppCaseCover', '');
+  cover.dataset.list = list.id;
+  cover.dataset.listIcon = list.id;
+  cover.setAttribute('aria-hidden', 'true');
   const art = spanText('ppArt', '');
   art.appendChild(createListPosterFan(list, { hero: true }));
   const collectionArt = spanText('ppCollectionArt', '');
-  collectionArt.setAttribute('aria-hidden', 'true');
   collectionArt.appendChild(createListMedal(list.id));
   art.appendChild(collectionArt);
-  if(opts.badge) art.appendChild(spanText('ppBadge', opts.badge));
-  id.appendChild(art);
-  id.appendChild(opts.nameEl || spanText('ppName', list.name));
-  const sub = opts.sub !== undefined ? opts.sub : list.copy;
-  if(sub) id.appendChild(spanText('ppSub', sub));
-  if(opts.when) id.appendChild(spanText('ppWhen', opts.when));
-  card.appendChild(id);
-  card.appendChild(passportStats(list, { years: false }));
+  cover.appendChild(art);
+
+  const caption = spanText('ppCaption', '');
+  caption.appendChild(spanText('ppName', list.name));
+  const kids = selectedKids();
+  caption.appendChild(spanText('ppFit', kids.length ? `${listFitCount(list)} fit ${kidNames()}` : listFitLine(list)));
+  if(opts.badge || opts.when){
+    const season = spanText('ppSeasonNote', '');
+    if(opts.badge) season.appendChild(spanText('ppBadge', opts.badge));
+    if(opts.when) season.append(opts.badge ? ' · ' : '', spanText('ppSeasonDate', opts.when));
+    caption.appendChild(season);
+  }
+  card.append(cover, caption);
   return card;
 }
-// The three numbers on a passport: how many fit, how many films, which years.
-function passportStats(list, opts = {}){
+function passportStats(list){
   const stats = spanText('ppStats', '');
   const stat = (num, label) => {
     const row = spanText('ppStat', '');
@@ -5834,7 +5814,7 @@ function passportStats(list, opts = {}){
   };
   if(selectedKids().length) stat(String(listFitCount(list)), `fit ${kidNames()}`);
   stat(String(listIndices(list).length), 'films');
-  const span = opts.years === false ? '' : listYearSpan(list);
+  const span = listYearSpan(list);
   if(span) stat(span, 'years');
   return stats;
 }
@@ -6150,22 +6130,11 @@ function openList(id){
   if(heading) heading.focus();
 }
 
-// ---- Passport flight ----
-// After Airbnb's Host Passport (airbnb.tech, May 2024). Each list on the Lists
-// tab is a closed passport cover. Tapping one flies that same cover onto the
-// right page of the open passport at the top of the list, where it swings open
-// on the spine and lands as the left page. Back closes it and flies it home.
-// Lessons we kept from Airbnb's write-up:
-// - Each property gets its own timing: the move springs, the shadow lifts and
-//   settles, the posters spread, the cover turns on an ease-in-out once the
-//   book has landed.
-// - A spring's long tail makes a copy jump when it is swapped for the real
-//   view, so ours is sampled to settle fully inside its duration.
-// - The flying cover is a copy of the real cover, and its back is a copy of the
-//   left page, so there is no point where one design turns into another and
-//   the swap to the real page at either end is invisible.
-// Back during an opening reverses it. Reduced motion gets a short fade instead.
-const PP_FLIGHT_MS = 1200;
+// ---- DVD case flight ----
+// The case lifts from the shelf, then hinges open to reveal the real insert and disc.
+// Its caption stays on the shelf. Back reverses an opening or closes the case before
+// returning it. Reduced motion gets a short fade instead.
+const PP_FLIGHT_MS = 880;
 let ppFlight = null;
 let ppCardCopies = {};
 // Where the Lists tab was scrolled when a list opened, so Back returns there.
@@ -6198,6 +6167,14 @@ function ppCopy(el){
   const copy = el.cloneNode(true);
   copy.removeAttribute('id');
   copy.querySelectorAll('[id]').forEach(n => n.removeAttribute('id'));
+  // The insert's posters may still be loading when the flight starts.
+  // A clone does not inherit the original image's load handler.
+  copy.querySelectorAll('.ppFanPoster img').forEach(img => {
+    const loaded = () => img.parentElement.classList.add('hasLoadedPoster');
+    if(img.complete && img.naturalWidth) loaded();
+    else img.addEventListener('load', loaded, { once: true });
+    img.loading = 'eager';
+  });
   return copy;
 }
 function ppPlace(el, rect){
@@ -6260,16 +6237,6 @@ function ppFaces(parts, opening, timing){
     parts.back.animate(opening ? hide : show, timing)
   ];
 }
-function ppSpreadPosters(cover, D, delay = 0){
-  return [...cover.querySelectorAll('.ppFanPoster.hasLoadedPoster')].map((poster, i, all) => {
-    const side = i - (all.length - 1) / 2;
-    return poster.animate([
-      { translate: '0 0' },
-      { translate: `${side * 6}px -6px`, offset: 0.5 },
-      { translate: '0 0' }
-    ], { duration: D * 0.4, delay: delay + i * 40, easing: 'ease-in-out' });
-  });
-}
 function ppStart(anims, parts, extra = {}){
   const flight = { opening: !!extra.opening, done: false, onDone: [] };
   const all = [...anims, ...(extra.restore || [])];
@@ -6296,10 +6263,11 @@ function ppStart(anims, parts, extra = {}){
 function openListWithFlight(card, id){
   if(ppFlight) ppFlight.finish();
   const list = listById(id);
-  const fly = ppCanAnimate() && !!list && card.isConnected && !!card.closest('#listsBody');
-  const cardRect = fly ? card.getBoundingClientRect() : null;
-  const cover = fly ? ppCopy(card) : null;
-  if(cover) ppCardCopies = { [id]: ppCopy(card) };
+  const source = card.querySelector('.ppCaseCover');
+  const fly = ppCanAnimate() && !!list && !!source && card.isConnected && !!card.closest('#listsBody');
+  const coverRect = fly ? source.getBoundingClientRect() : null;
+  const cover = fly ? ppCopy(source) : null;
+  ppCardCopies = cover ? { [id]: ppCopy(source) } : {};
   ppReturnScroll = window.scrollY;
   openList(id);
   const open = document.getElementById('listOpen');
@@ -6313,16 +6281,15 @@ function openListWithFlight(card, id){
   const pageRect = right.getBoundingClientRect();
   const parts = ppBuildFlight({ cover, pageRect, leftPage: ppCopy(left) });
   const D = PP_FLIGHT_MS;
-  const fly1 = D * 0.55;
+  const fly1 = D * 0.46;
   const anims = [
     // The cover lifts out of the grid and grows onto the right page...
-    parts.book.animate([{ transform: ppMap(pageRect, cardRect) }, { transform: 'none' }], { duration: fly1, easing: PP_SPRING, fill: 'both' }),
+    parts.book.animate([{ transform: ppMap(pageRect, coverRect) }, { transform: 'none' }], { duration: fly1, easing: PP_SPRING, fill: 'both' }),
     parts.shadow.animate([
       { boxShadow: '0 8px 24px var(--pp-shadow)' },
       { boxShadow: '0 26px 52px var(--pp-shadow)', offset: 0.45 },
       { boxShadow: '0 8px 24px var(--pp-shadow)' }
     ], { duration: fly1, easing: 'ease-in-out', fill: 'forwards' }),
-    ...ppSpreadPosters(parts.cover, D),
     // ...then swings open on the spine and lands as the left page.
     parts.leaf.animate([{ transform: PP_LIFT + 'rotateY(0deg)' }, { transform: PP_LIFT + 'rotateY(-180deg)' }],
       { duration: D - fly1, delay: fly1, easing: 'cubic-bezier(0.45, 0, 0.25, 1)', fill: 'both' }),
@@ -6333,8 +6300,8 @@ function openListWithFlight(card, id){
   // The page arrives under the flight. The right page shows once the closed
   // book is over it; the real left page only when the cover has landed on it.
   const restore = [
-    open.animate([{ opacity: 0 }, { opacity: 1 }], { duration: D * 0.45, easing: 'ease-out', fill: 'backwards' }),
-    right.animate([{ opacity: 0 }, { opacity: 0, offset: 0.5 }, { opacity: 1, offset: 0.56 }, { opacity: 1 }], { duration: D, fill: 'backwards' }),
+    open.animate([{ opacity: 0 }, { opacity: 1 }], { duration: D * 0.36, easing: 'ease-out', fill: 'backwards' }),
+    right.animate([{ opacity: 0 }, { opacity: 0, offset: 0.45 }, { opacity: 1, offset: 0.5 }, { opacity: 1 }], { duration: D, fill: 'backwards' }),
     left.animate([{ opacity: 0 }, { opacity: 0, offset: 0.99 }, { opacity: 1 }], { duration: D, fill: 'backwards' })
   ];
   ppStart(anims, parts, { opening: true, restore });
@@ -6375,10 +6342,11 @@ function closeListWithFlight(){
   const leftCopy = fly ? ppCopy(left) : null;
   const rightCopy = fly ? ppCopy(right) : null;
   const target = closeList();
-  if(!fly || !target || !target.classList.contains('passport')) return;
-  const cardRect = target.getBoundingClientRect();
-  // The cover copied on the way in already has its posters loaded.
-  const cover = ppCardCopies[id] || ppCopy(target);
+  const destination = target?.querySelector('.ppCaseCover');
+  if(!fly || !destination) return;
+  const coverRect = destination.getBoundingClientRect();
+  // The copy from opening already has the images that were visible on the shelf.
+  const cover = ppCardCopies[id] || ppCopy(destination);
   const parts = ppBuildFlight({ cover, pageRect, leftPage: leftCopy, rightPage: rightCopy });
   const D = PP_FLIGHT_MS * 0.85;
   const turn = D * 0.42;
@@ -6392,7 +6360,7 @@ function closeListWithFlight(){
     parts.backShade.animate([{ opacity: 0 }, { opacity: 1 }], { duration: turn / 2, easing: 'ease-in', fill: 'both' }),
     parts.frontShade.animate([{ opacity: 1 }, { opacity: 0 }], { duration: turn / 2, delay: turn / 2, easing: 'ease-out', fill: 'both' }),
     // ...then the closed passport flies home to its place in the grid.
-    parts.book.animate([{ transform: 'none' }, { transform: ppMap(pageRect, cardRect) }], { duration: D - turn, delay: turn, easing: PP_SPRING, fill: 'both' }),
+    parts.book.animate([{ transform: 'none' }, { transform: ppMap(pageRect, coverRect) }], { duration: D - turn, delay: turn, easing: PP_SPRING, fill: 'both' }),
     parts.shadow.animate([
       { boxShadow: '0 8px 24px var(--pp-shadow)' },
       { boxShadow: '0 24px 48px var(--pp-shadow)', offset: 0.45 },
@@ -6400,7 +6368,7 @@ function closeListWithFlight(){
     ], { duration: D - turn, delay: turn, easing: 'ease-in-out', fill: 'both' })
   ];
   const restore = [
-    target.animate([{ opacity: 0 }, { opacity: 0, offset: 0.99 }, { opacity: 1 }], { duration: D, fill: 'backwards' })
+    destination.animate([{ opacity: 0 }, { opacity: 0, offset: 0.99 }, { opacity: 1 }], { duration: D, fill: 'backwards' })
   ];
   ppStart(anims, parts, { restore });
 }
