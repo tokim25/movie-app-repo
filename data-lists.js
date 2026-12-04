@@ -396,6 +396,114 @@ const MOVIE_LISTS = Object.freeze([
     copy: 'Follow the clues together.',
     blurb: 'Missing animals, stolen jewels and buried secrets. Pick a suspect or make a guess before the reveal.',
     pins: [13, 127, 277, 508, 838, 865, 835, 346, 274, 1265, 876]
+  },
+  {
+    id: 'losing-someone-we-love',
+    short: 'Losing someone',
+    name: 'Losing someone we love',
+    copy: 'Gentle stories about grief and remembering.',
+    blurb: 'Films where a character loses a parent, grandparent, friend or pet, from gentle picture-book stories to tearjerkers for older kids. Open a film’s watch notes to see what happens before you start.',
+    pins: [6, 984, 15, 20, 22, 111, 282, 621, 35, 302, 657, 37, 458, 1014, 338, 425, 62, 1012]
+  },
+  {
+    id: 'grandparents',
+    name: 'Grandparents',
+    copy: 'Wise, funny and full of stories.',
+    blurb: 'Grandparents at the heart of the story, from a family trip to see Grandpère to a boy and his grandfather in Mexico.',
+    pins: [1201, 1266, 989, 625, 303, 11, 37, 827, 1104, 1246, 111, 1084, 672, 306, 1435, 191, 1193, 1438]
+  },
+  {
+    id: 'adopted-and-found-families',
+    short: 'Found families',
+    name: 'Adopted and found families',
+    copy: 'Families made by choosing each other.',
+    blurb: 'Adoption, foster care and families built by choice, from a mouse adopted by the Littles to a robot raising a gosling.',
+    pins: [1278, 639, 278, 671, 922, 287, 292, 652, 655, 22, 5, 518, 615, 409, 391, 618, 297, 641, 1079, 112, 542, 1161, 127, 1014]
+  },
+  {
+    id: 'when-parents-live-apart',
+    short: 'Parents apart',
+    name: 'When parents live apart',
+    copy: 'Two homes, still one family.',
+    blurb: 'Kids whose parents are divorced, separated or far away, and the families they make work.',
+    pins: [1221, 606, 172, 182, 155, 57, 390, 1289, 1097, 117, 600]
+  },
+  {
+    id: 'kids-with-disabilities',
+    short: 'Disability stories',
+    name: 'Kids with disabilities at the center',
+    copy: 'Their goals, their friends, their way.',
+    blurb: 'Deaf, blind, autistic and disabled kids and teens leading their own stories, plus the families and teachers beside them.',
+    pins: [484, 654, 1297, 1059, 199, 188, 171, 369, 1238, 1277, 1377, 1435, 1292, 1281, 97, 1387, 1324, 1425, 1287, 1358, 98]
+  },
+  {
+    id: 'kindness-and-fitting-in',
+    short: 'Kindness',
+    name: 'Kindness and fitting in',
+    copy: 'Being different, and being kind.',
+    blurb: 'Bullies, outsiders and kids who don’t quite fit, and the kindness that changes things.',
+    pins: [301, 255, 107, 5, 120, 662, 527, 936, 292, 196, 12, 64, 32, 466, 231, 46, 542, 284, 118, 125, 98]
+  },
+  {
+    id: 'superheroes-kid-sized',
+    short: 'Kid-sized heroes',
+    name: 'Superheroes, kid-sized',
+    copy: 'Capes and powers, without the PG-13 punch.',
+    blurb: 'Superhero films rated for ages 8 and under by Common Sense Media, for kids who want heroes before the big Marvel and DC films.',
+    pins: [1192, 1427, 517, 795, 167, 302, 427, 762, 1262, 65, 417, 489, 490, 1154, 770]
+  },
+  {
+    id: 'space-and-stars',
+    short: 'Space and stars',
+    name: 'Space and stars',
+    copy: 'Rockets, rovers and friendly aliens.',
+    blurb: 'Astronauts, aliens and planets, from a little Mars rover to the real Apollo missions.',
+    pins: [1428, 1204, 66, 15, 25, 75, 1167, 496, 363, 1296, 527, 437, 515, 982, 996, 36, 293, 123, 1213, 1233, 1363, 1356, 93, 1207, 1011, 1196, 1380, 1222]
+  },
+  {
+    id: 'dinosaurs',
+    name: 'Dinosaurs',
+    copy: 'Long necks, sharp teeth, big feet.',
+    blurb: 'Dinosaur films from a preschool train ride to Jurassic Park for older kids.',
+    pins: [1202, 1187, 1125, 621, 944, 945, 946, 950, 289, 941, 1359, 1360, 678, 254, 964, 8, 881]
+  },
+  {
+    id: 'under-the-sea',
+    short: 'Under the sea',
+    name: 'Under the sea',
+    copy: 'Reefs, whales and one lost clownfish.',
+    blurb: 'Oceans, reefs, whales and mermaids, in cartoons and real underwater footage.',
+    pins: [1135, 1327, 1053, 1055, 9, 279, 2, 484, 303, 12, 471, 16, 578, 538, 675, 1119, 654, 506, 86, 1390, 1384, 83]
+  },
+  {
+    id: 'robots',
+    name: 'Robots',
+    copy: 'Beep, boop, best friends.',
+    blurb: 'Robot friends, robot helpers and a few robots who need to learn what feelings are.',
+    pins: [646, 109, 644, 1167, 302, 236, 116, 46, 53, 542, 161, 879, 1011]
+  },
+  {
+    id: 'pirates-and-treasure',
+    short: 'Pirates and treasure',
+    name: 'Pirates and treasure',
+    copy: 'Maps, ships and an X that marks the spot.',
+    blurb: 'Treasure maps, pirate ships and buried gold, from Jake’s Never Land crew to the Goonies.',
+    pins: [1365, 1189, 333, 312, 1121, 1383, 349, 265, 337, 42, 293, 341, 602, 114, 413]
+  },
+  {
+    id: 'take-care-of-the-planet',
+    short: 'Care for the planet',
+    name: 'Take care of the planet',
+    copy: 'Forests, oceans and the creatures in them.',
+    blurb: 'Stories and documentaries about protecting forests, oceans and wildlife, and kids who speak up for the Earth.',
+    pins: [1055, 9, 109, 1144, 1244, 623, 66, 955, 1299, 1433, 1468, 551, 280, 577, 170, 204, 54, 60, 1446, 1270, 1259, 83, 1358, 824]
+  },
+  {
+    id: 'horses',
+    name: 'Horse movies',
+    copy: 'Wild horses and the kids who ride them.',
+    blurb: 'Wild mustangs, racehorses and the riders who love them, plus a zebra who thinks he is one.',
+    pins: [918, 669, 32, 503, 628, 1258, 173, 1085, 1080, 535, 166, 435]
   }
 ]);
 
@@ -407,10 +515,12 @@ const MOVIE_LISTS = Object.freeze([
 const MOVIE_LIST_SHELVES = Object.freeze([
   { id: 'movie-night-picks', name: 'Movie night picks', aside: 'Pick the kind of night you want', lists: ['under-90-minutes', 'overlooked-favorites', 'big-screen-night', 'big-feelings', 'mystery-night'] },
   { id: 'story-time', name: 'Story time', aside: 'Books, puppets and songs', lists: ['read-the-book-first', 'studio-ghibli', 'made-by-hand', 'sing-along-musicals'] },
-  { id: 'families-and-neighbors', name: 'Families and neighbors', aside: 'Home, identity and the wider world', lists: ['muslim-kids-at-the-center', 'black-joy-family-big-dreams', 'latino-families-many-stories', 'asian-families-many-stories', 'more-than-one-culture-at-home', 'families-with-pride', 'sibling-teams', 'food-family-and-the-table', 'around-the-world'] },
+  { id: 'kids-keep-asking', name: 'They keep asking for', aside: 'Space, dinosaurs, the sea and more', lists: ['space-and-stars', 'dinosaurs', 'under-the-sea', 'robots', 'pirates-and-treasure', 'horses'] },
+  { id: 'families-and-neighbors', name: 'Families and neighbors', aside: 'Home, identity and the wider world', lists: ['muslim-kids-at-the-center', 'black-joy-family-big-dreams', 'latino-families-many-stories', 'asian-families-many-stories', 'more-than-one-culture-at-home', 'families-with-pride', 'kids-with-disabilities', 'sibling-teams', 'food-family-and-the-table', 'around-the-world'] },
+  { id: 'life-at-home', name: 'Life at home', aside: 'For the big moments families go through', lists: ['losing-someone-we-love', 'grandparents', 'adopted-and-found-families', 'when-parents-live-apart'] },
   { id: 'game-day', name: 'Game day', aside: 'Courts, fields, ice and open water', lists: ['nothing-but-net', 'the-beautiful-game', 'friday-night-football', 'ice-snow-and-underdogs', 'wheels-and-waves', 'girls-in-the-game'] },
-  { id: 'brave-and-curious', name: 'Brave and curious', aside: 'Leaders, makers and bright ideas', lists: ['girls-lead-the-way', 'inventors-and-problem-solvers'] },
-  { id: 'cheer-them-on', name: 'Cheer them on', aside: 'Teams, long shots, good dogs', lists: ['good-teammates', 'underdogs', 'dogs', 'real-life-adventures'] },
+  { id: 'brave-and-curious', name: 'Brave and curious', aside: 'Leaders, makers and bright ideas', lists: ['girls-lead-the-way', 'inventors-and-problem-solvers', 'superheroes-kid-sized', 'take-care-of-the-planet'] },
+  { id: 'cheer-them-on', name: 'Cheer them on', aside: 'Teams, long shots, good dogs', lists: ['good-teammates', 'underdogs', 'kindness-and-fitting-in', 'dogs', 'real-life-adventures'] },
   { id: 'from-the-grown-ups', name: 'From the grown-ups', aside: 'The ones you remember', lists: ['eighties', 'nineties', 'funny-for-grown-ups-too', 'award-winners'] }
 ]);
 // One small two-tone icon per list (32x32, currentColor plus var(--icon-tint)),
@@ -461,5 +571,19 @@ const LIST_ICONS = Object.freeze({
   "latino-families-many-stories": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" aria-hidden=\"true\"><path fill=\"var(--icon-tint, #ECC6B3)\" stroke=\"currentColor\" stroke-width=\"2\" d=\"M5 28V13C5 6 10 3 16 3s11 3 11 10v15z\"/><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M11 28V16c0-4 2-6 5-6s5 2 5 6v12\"/><path fill=\"currentColor\" d=\"M24 5c-1-3-4-2-4 0-2-2-5 0-3 2l3 2 2-2 2 2 3-2c2-2-1-4-3-2zM9 7h2v7c2-1 4 0 4 2s-2 3-4 3-4-1-4-3c0-1 1-2 2-2z\"/></svg>",
   "asian-families-many-stories": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" aria-hidden=\"true\"><rect fill=\"var(--icon-tint, #ECC6B3)\" stroke=\"currentColor\" stroke-width=\"2\" x=\"3\" y=\"3\" width=\"26\" height=\"26\" rx=\"4\"/><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" d=\"M16 4v24M4 16h24\"/><path fill=\"currentColor\" d=\"M10 7a4 4 0 1 0 3 6 3.5 3.5 0 1 1-3-6zM19 13l3-5 4 5zM8 25h6l-3-5z\"/><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" d=\"M20 25v-6l5-1v5M20 25c-2 0-2-3 0-3M25 23c2 0 2-3 0-3\"/></svg>",
   "more-than-one-culture-at-home": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" aria-hidden=\"true\"><path fill=\"var(--icon-tint, #ECC6B3)\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" d=\"M3 15 16 4l13 11v14H3z\"/><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" d=\"M16 5v24M3 20h26M8 15l4-4M20 14l4-4M6 25l4-4M20 27l7-7\"/><path fill=\"currentColor\" d=\"M16 17c-3-3-7 1-4 4l4 4 4-4c3-3-1-7-4-4z\"/></svg>",
-  "families-with-pride": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" aria-hidden=\"true\"><path fill=\"var(--icon-tint, #ECC6B3)\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" d=\"M3 15 16 4l13 11v14H3z\"/><path fill=\"none\" stroke=\"#D96A5F\" stroke-width=\"2.2\" stroke-linecap=\"round\" d=\"M7 23a9 9 0 0 1 18 0\"/><path fill=\"none\" stroke=\"#D99B27\" stroke-width=\"2.2\" stroke-linecap=\"round\" d=\"M10 23a6 6 0 0 1 12 0\"/><path fill=\"none\" stroke=\"#4F86C6\" stroke-width=\"2.2\" stroke-linecap=\"round\" d=\"M13 23a3 3 0 0 1 6 0\"/><path fill=\"currentColor\" d=\"M16 20c-2-3-6 0-3 3l3 3 3-3c3-3-1-6-3-3z\"/></svg>"
+  "families-with-pride": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" aria-hidden=\"true\"><path fill=\"var(--icon-tint, #ECC6B3)\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" d=\"M3 15 16 4l13 11v14H3z\"/><path fill=\"none\" stroke=\"#D96A5F\" stroke-width=\"2.2\" stroke-linecap=\"round\" d=\"M7 23a9 9 0 0 1 18 0\"/><path fill=\"none\" stroke=\"#D99B27\" stroke-width=\"2.2\" stroke-linecap=\"round\" d=\"M10 23a6 6 0 0 1 12 0\"/><path fill=\"none\" stroke=\"#4F86C6\" stroke-width=\"2.2\" stroke-linecap=\"round\" d=\"M13 23a3 3 0 0 1 6 0\"/><path fill=\"currentColor\" d=\"M16 20c-2-3-6 0-3 3l3 3 3-3c3-3-1-6-3-3z\"/></svg>",
+  'losing-someone-we-love': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 27S5 20.5 5 12.5A5.5 5.5 0 0 1 16 10a5.5 5.5 0 0 1 11 2.5C27 20.5 16 27 16 27Z" fill="var(--icon-1)" stroke="currentColor"/><path d="m16 4 1 2 2 .3-1.5 1.4.4 2.1-1.9-1-1.9 1 .4-2.1L13 6.3l2-.3Z" fill="none" stroke="currentColor"/></g></svg>',
+  'grandparents': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.5" cy="18" r="5.5" fill="var(--icon-1)" stroke="currentColor"/><circle cx="22.5" cy="18" r="5.5" fill="var(--icon-1)" stroke="currentColor"/><path d="M15 17.5c.7-.7 1.3-.7 2 0M4 16l-1-4m25 4 1-4" fill="none" stroke="currentColor"/></g></svg>',
+  'adopted-and-found-families': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 16 5l11 10v12H5Z" fill="var(--icon-1)" stroke="currentColor"/><path d="M16 23s-4.5-2.6-4.5-5.6a2.2 2.2 0 0 1 4.5-.9 2.2 2.2 0 0 1 4.5.9c0 3-4.5 5.6-4.5 5.6Z" fill="none" stroke="currentColor"/></g></svg>',
+  'when-parents-live-apart': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17 8.5 12l5.5 5v8H3Zm15 0 5.5-5 5.5 5v8H18Z" fill="var(--icon-1)" stroke="currentColor"/><path d="M11 9c3-3 7-3 10 0" fill="none" stroke="currentColor" stroke-dasharray="2 3"/></g></svg>',
+  'kids-with-disabilities': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="21" r="6.5" fill="var(--icon-1)" stroke="currentColor"/><circle cx="14" cy="5.5" r="2" fill="none" stroke="currentColor"/><path d="M14 9v8h7l3 6M10 13h8" fill="none" stroke="currentColor"/></g></svg>',
+  'kindness-and-fitting-in': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7h22v14H14l-6 5v-5H5Z" fill="var(--icon-1)" stroke="currentColor"/><path d="M16 18s-4-2.3-4-5a2 2 0 0 1 4-.8 2 2 0 0 1 4 .8c0 2.7-4 5-4 5Z" fill="none" stroke="currentColor"/></g></svg>',
+  'superheroes-kid-sized': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4 26 8v7c0 6.5-4.5 10.5-10 13C10.5 25.5 6 21.5 6 15V8Z" fill="var(--icon-1)" stroke="currentColor"/><path d="m17 9-4 8h4l-2 6" fill="none" stroke="currentColor"/></g></svg>',
+  'space-and-stars': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3c5 4 6 10 4 17h-8c-2-7-1-13 4-17Z" fill="var(--icon-1)" stroke="currentColor"/><path d="M12 20l-4 4 1-6m11 2 4 4-1-6m-9 4v4m4-4v4" fill="none" stroke="currentColor"/><circle cx="16" cy="11" r="2" fill="none" stroke="currentColor"/></g></svg>',
+  'dinosaurs': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 28c-5 0-8-3-8-7 0-3 3-6 8-6s8 3 8 6c0 4-3 7-8 7Z" fill="var(--icon-1)" stroke="currentColor"/><ellipse cx="8" cy="10" rx="2.2" ry="3.2" transform="rotate(-20 8 10)" fill="var(--icon-1)" stroke="currentColor"/><ellipse cx="16" cy="7" rx="2.2" ry="3.4" fill="var(--icon-1)" stroke="currentColor"/><ellipse cx="24" cy="10" rx="2.2" ry="3.2" transform="rotate(20 24 10)" fill="var(--icon-1)" stroke="currentColor"/></g></svg>',
+  'under-the-sea': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15c4-6 11-6 15 0-4 6-11 6-15 0Zm15 0 6-4v8Z" fill="var(--icon-1)" stroke="currentColor"/><path d="M3 26c3-2 5-2 8 0s5 2 8 0 5-2 8 0" fill="none" stroke="currentColor"/><circle cx="10" cy="14" r=".5" fill="none" stroke="currentColor"/></g></svg>',
+  'robots': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="10" width="18" height="15" rx="3" fill="var(--icon-1)" stroke="currentColor"/><path d="M16 10V5m-4 15h8M4 15v5m24-5v5" fill="none" stroke="currentColor"/><circle cx="16" cy="4" r="1.5" fill="none" stroke="currentColor"/><circle cx="12" cy="15.5" r="1.5" fill="none" stroke="currentColor"/><circle cx="20" cy="15.5" r="1.5" fill="none" stroke="currentColor"/></g></svg>',
+  'pirates-and-treasure': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7l7-3 10 3 7-3v21l-7 3-10-3-7 3Z" fill="var(--icon-1)" stroke="currentColor"/><path d="m18 13 5 5m0-5-5 5M8 21c2-2 4-3 7-4" fill="none" stroke="currentColor" stroke-dasharray="0"/></g></svg>',
+  'take-care-of-the-planet': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="11" fill="var(--icon-1)" stroke="currentColor"/><path d="M16 23c0-6 3-9 8-10-1 6-4 9-8 10Zm0 0c-1-4-3-6-7-7 0 4 3 6 7 7" fill="none" stroke="currentColor"/></g></svg>',
+  'horses': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 26V15a7 7 0 0 1 14 0v11h-5V15a2 2 0 0 0-4 0v11Z" fill="var(--icon-1)" stroke="currentColor"/><path d="M11 18h1m8 0h1m-10 4h1m8 0h1" fill="none" stroke="currentColor"/></g></svg>'
 });
