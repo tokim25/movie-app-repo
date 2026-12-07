@@ -1251,3 +1251,58 @@ The catalog bundle build, data version stamp, catalog validator, guidance valida
 PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/283) and [flags](https://github.com/tokim25/movie-app-repo/pull/284).
 
 Co-authored with ChatGPT.
+
+2026-12-06 (Codex catalog batch) — Added 15 titles, nums 1482–1496.
+
+- 1482 Alex Rider: Operation Stormbreaker (2006), CSM 11+, 93 min, Samuelson Productions. Poster verified.
+- 1483 All In: Miracle at St. Bernard's (2022), CSM 10+, 96 min, Gravitas Ventures. Poster unavailable.
+- 1484 Alvin and the Chipmunks Meet Frankenstein (1999), CSM 6+, 78 min, Universal Pictures. Poster verified.
+- 1485 Amazing Antoine (2023), CSM 10+, 42 min, ComediHa!. Poster unavailable.
+- 1486 An American Girl: Isabelle Dances into the Spotlight (2014), CSM 6+, 99 min, Universal Pictures. Poster verified.
+- 1487 An American Girl: Saige Paints the Sky (2013), CSM 6+, 100 min, Universal Pictures. Poster unavailable.
+- 1488 An American Girl Story - Melody, 1963: Love Has to Win (2016), CSM 7+, 48 min, Amazon Studios. Poster verified.
+- 1489 An Angel for May (2002), CSM 10+, 95 min, Spice Factory. Poster unavailable.
+- 1490 An Inconvenient Sequel: Truth to Power (2017), CSM 12+, 99 min, Paramount Pictures. Poster verified.
+- 1491 And the Children Shall Lead (1985), CSM 9+, 58 min, Rainbow Television Workshop. Poster unavailable.
+- 1492 Angela's Christmas (2017), CSM 6+, 30 min, Netflix. Poster verified.
+- 1493 Angelina Ballerina: Dreams Do Come True (2012), CSM 4+, 56 min, HIT Entertainment. Poster unavailable.
+- 1494 Annabelle's Wish (1997), CSM 5+, 54 min, Ralph Edwards Films. Poster verified.
+- 1495 Another Cinderella Story (2008), CSM 9+, 92 min, Warner Bros.. Poster verified.
+- 1496 Anuja (2024), CSM 10+, 22 min, Shine Global. Poster verified.
+
+- **All the King's Men (1949).** CSM 12+. The adult political drama centers on corruption, blackmail and affairs, and shows two people being shot and killed. CSM also notes that children are unlikely to find it engaging. Hold for family audience judgment.
+- **An Affair to Remember.** CSM 12+ and explicitly describes an adult story. The central romance hinges on the aftermath of a severe injury, Terry’s shame and her decision to conceal it from Nickie. The source also lists a 119-minute edition while AFI records 114–115 minutes for the original theatrical release.
+- **An Alpine Holiday.** The CSM review lists 120 minutes, Apple TV lists 90 and Plex lists 84. The Hallmark release is verified, but a film-only runtime needs a matching encyclopedia infobox or equivalent edition evidence.
+- **Anne Frank Remembered.** CSM 9+ with brutal descriptions of Holocaust violence and archival images of starved, unclothed victims' bodies piled together. Hold for the owner to decide how this educational documentary fits the family catalog. The US distributor lists 122 minutes and CSM lists 117 minutes.
+- **Anne of Green Gables: The Good Stars.** CSM lists 90 minutes, while another listing for the same cast and title gives 87. The exact film-only edition remains unresolved after confirming the 2017 Breakthrough/PBS adaptation.
+- **Antarctica: A Year on Ice.** The U.S. distributor Music Box Films gives 92 minutes while CSM records 91. Hold until the listed U.S. version has a matching runtime source.
+- **All the Freckles in the World.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/all-the-freckles-in-the-world
+- **All the President's Men.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/all-the-presidents-men
+- **All Together Now.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/all-together-now
+- **Allswell in New York.** R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/allswell-in-new-york
+- **Aloha.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/aloha
+- **Along for the Ride.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/along-for-the-ride
+- **Always Be My Maybe.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/always-be-my-maybe
+- **Amber: The Girl Behind the Alert.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/amber-the-girl-behind-the-alert
+- **American Factory.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/american-factory
+- **American Graffiti.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/american-graffiti
+- **American Symphony.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/american-symphony
+- **An Inconvenient Truth.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/an-inconvenient-truth
+- **And Mrs.** CSM age above 12. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/and-mrs
+- **Angelina Ballerina: Ballerina Princess.** This 2012 DVD collects five previously released Angelina Ballerina: The Next Steps episodes, including Angelina's Big Part and Angelina's Fancy Tutu. It is not a standalone film or special.
+- **Angelina Ballerina: Dancing on Ice.** This release collects five separate Angelina Ballerina stories, including Angelina and Alice's Big Night and Angelina's Lunch Table. The reviewed release is an episode compilation, not a standalone film or special.
+- **#AnneFrank - Parallel Stories.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/annefrank-parallel-stories
+
+The backlog has 1,113 unchecked candidates.
+
+Nine Wikipedia infobox images returned HTTP 200 with image content types and verified dimensions. The earlier guarded Wikipedia metadata pass stopped after an HTTP 404 for An Angel for May. This run used the saved exact Common Sense Media review for its 95-minute runtime. The TMDB movie-page lookup was blocked by robots.txt. External lookup stopped there, and six titles use the app’s poster placeholder.
+
+Another Cinderella Story uses the 92-minute U.S. edition listed by Common Sense Media and Swank. The existing sequel Angela’s Christmas Wish (#1221) predates this batch and has no prerequisite entry. The new Angela’s Christmas is its predecessor. An Inconvenient Truth is absent from the catalog, so the new An Inconvenient Sequel has no prerequisite link.
+
+This batch checked backlog positions 85–122, after the previously documented holds. The initial pass used 36 Common Sense Media requests and reused two saved reviews. A fresh offline screen against master reused all 38 reviews. Ape Star remains unchecked for the next batch.
+
+The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 327 Playwright tests all passed locally. The flags dry run and apply completed. The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 327 Playwright tests all passed locally.
+
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/294) and [flags](https://github.com/tokim25/movie-app-repo/pull/295).
+
+Co-authored with ChatGPT.
