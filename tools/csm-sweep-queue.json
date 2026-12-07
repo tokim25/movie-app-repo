@@ -8622,7 +8622,22 @@
   "abe",
   "adventure-planet",
   "agent-cody-banks",
-  "alakazam-the-great"
+  "alakazam-the-great",
+  "alex-rider-operation-stormbreaker",
+  "all-in-miracle-at-st-bernards",
+  "alvin-and-the-chipmunks-meet-frankenstein",
+  "amazing-antoine",
+  "an-american-girl-isabelle-dances-into-the-spotlight",
+  "an-american-girl-saige-paints-the-sky",
+  "an-american-girl-story-melody-1963-love-has-to-win",
+  "an-angel-for-may",
+  "an-inconvenient-sequel-truth-to-power",
+  "and-the-children-shall-lead",
+  "angelas-christmas",
+  "angelina-ballerina-dreams-do-come-true",
+  "annabelles-wish",
+  "another-cinderella-story",
+  "anuja"
  ],
  "skipped": [
   {
@@ -9272,6 +9287,70 @@
   {
    "slug": "all-the-empty-rooms",
    "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/all-the-empty-rooms"
+  },
+  {
+   "slug": "all-the-freckles-in-the-world",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/all-the-freckles-in-the-world"
+  },
+  {
+   "slug": "all-the-presidents-men",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/all-the-presidents-men"
+  },
+  {
+   "slug": "all-together-now",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/all-together-now"
+  },
+  {
+   "slug": "allswell-in-new-york",
+   "reason": "R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/allswell-in-new-york"
+  },
+  {
+   "slug": "aloha",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/aloha"
+  },
+  {
+   "slug": "along-for-the-ride",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/along-for-the-ride"
+  },
+  {
+   "slug": "always-be-my-maybe",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/always-be-my-maybe"
+  },
+  {
+   "slug": "amber-the-girl-behind-the-alert",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/amber-the-girl-behind-the-alert"
+  },
+  {
+   "slug": "american-factory",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/american-factory"
+  },
+  {
+   "slug": "american-graffiti",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/american-graffiti"
+  },
+  {
+   "slug": "american-symphony",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/american-symphony"
+  },
+  {
+   "slug": "an-inconvenient-truth",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/an-inconvenient-truth"
+  },
+  {
+   "slug": "and-mrs",
+   "reason": "CSM age above 12. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/and-mrs"
+  },
+  {
+   "slug": "angelina-ballerina-ballerina-princess",
+   "reason": "This 2012 DVD collects five previously released Angelina Ballerina: The Next Steps episodes, including Angelina's Big Part and Angelina's Fancy Tutu. It is not a standalone film or special."
+  },
+  {
+   "slug": "angelina-ballerina-dancing-on-ice",
+   "reason": "This release collects five separate Angelina Ballerina stories, including Angelina and Alice's Big Night and Angelina's Lunch Table. The reviewed release is an episode compilation, not a standalone film or special."
+  },
+  {
+   "slug": "annefrank-parallel-stories",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/annefrank-parallel-stories"
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",

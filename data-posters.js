@@ -1465,4 +1465,13 @@ const MOVIE_POSTERS = Object.freeze({
   1479: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/pt2SbE1UHMtrX69jAqHMIfPYdXQ.jpg","w":500,"h":750,"id":136368}},
   1480: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/fhK0mqqirPsckxkNisvi32A4lf6.jpg","w":500,"h":750,"id":10923}},
   1481: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/p9MPMTMZyQ4bGv9TqePvGiPcXUI.jpg","w":500,"h":750,"id":76721}},
+  1482: {"u":"https://upload.wikimedia.org/wikipedia/en/b/b7/Stormbreakerposter2.jpg","w":236,"h":350,"p":"Stormbreaker (film)"},
+  1484: {"u":"https://upload.wikimedia.org/wikipedia/en/7/78/Alvin_and_the_chipmunks_meet_frankenstein_vhs_cover.jpg","w":254,"h":390,"p":"Alvin and the Chipmunks Meet Frankenstein"},
+  1486: {"u":"https://upload.wikimedia.org/wikipedia/en/d/d0/AG_Isabelle_Dances_Into_the_Spotlight_cover.jpg","w":258,"h":387,"p":"An American Girl: Isabelle Dances Into the Spotlight"},
+  1488: {"u":"https://upload.wikimedia.org/wikipedia/en/b/b6/AmGirl_Melody_1963_Poster.jpg","w":260,"h":384,"p":"An American Girl Story – Melody 1963: Love Has to Win"},
+  1490: {"u":"https://upload.wikimedia.org/wikipedia/en/d/de/An_Inconvenient_Sequel_Truth_to_Power_Movie_Poster.png","w":220,"h":343,"p":"An Inconvenient Sequel: Truth to Power"},
+  1492: {"u":"https://upload.wikimedia.org/wikipedia/en/5/59/Angela%27s_Christmas_film_poster.jpg","w":259,"h":385,"p":"Angela's Christmas"},
+  1494: {"u":"https://upload.wikimedia.org/wikipedia/en/9/99/AnnaBelle%27s_Wish%2C_VHS_cover.png","w":266,"h":375,"p":"Annabelle's Wish"},
+  1495: {"u":"https://upload.wikimedia.org/wikipedia/en/8/8b/AnotherCinderellaStory.jpg","w":255,"h":350,"p":"Another Cinderella Story"},
+  1496: {"u":"https://upload.wikimedia.org/wikipedia/en/1/18/Anuja_film_poster.jpg","w":311,"h":321,"p":"Anuja (film)"},
 });
