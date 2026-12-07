@@ -5012,5 +5012,198 @@
     "why": "The review describes a knife being pulled on another character on screen."
    }
   }
+ },
+ "1482": {
+  "csm": {
+   "age": 11,
+   "v": 3,
+   "s": 0,
+   "l": 0,
+   "d": 3,
+   "src": "page",
+   "on": "2026-12-03"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1483": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 0,
+   "l": 3,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-03"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1484": {
+  "csm": {
+   "age": 6,
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-03"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "One of the brothers is poisoned and gets an electric shock",
+    "why": "CSM describes the poisoning and electric shock as events depicted in the film."
+   }
+  }
+ },
+ "1485": {
+  "csm": {
+   "age": 10,
+   "v": 3,
+   "s": 0,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-03"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1486": {
+  "csm": {
+   "age": 6,
+   "v": 1,
+   "s": 0,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-03"
+  },
+  "rule": 1
+ },
+ "1487": {
+  "csm": {
+   "age": 6,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-03"
+  },
+  "rule": 1
+ },
+ "1488": {
+  "csm": {
+   "age": 7,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-03"
+  },
+  "rule": 1
+ },
+ "1489": {
+  "csm": {
+   "age": 10,
+   "v": 3,
+   "s": 1,
+   "l": 3,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-03"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1490": {
+  "csm": {
+   "age": 12,
+   "v": 3,
+   "s": 1,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-03"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1491": {
+  "csm": {
+   "age": 9,
+   "v": 3,
+   "s": 0,
+   "l": 2,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-03"
+  },
+  "rule": 1
+ },
+ "1492": {
+  "csm": {
+   "age": 6,
+   "v": 1,
+   "s": 0,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-03"
+  },
+  "rule": 1
+ },
+ "1493": {
+  "csm": {
+   "age": 4,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-03"
+  },
+  "rule": 1
+ },
+ "1494": {
+  "csm": {
+   "age": 5,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-03"
+  },
+  "rule": 1
+ },
+ "1495": {
+  "csm": {
+   "age": 9,
+   "v": 1,
+   "s": 2,
+   "l": 1,
+   "d": 2,
+   "src": "page",
+   "on": "2026-12-03"
+  },
+  "rule": 1
+ },
+ "1496": {
+  "csm": {
+   "age": 10,
+   "v": 1,
+   "s": 0,
+   "l": 2,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-03"
+  },
+  "rule": 1,
+  "held": true
  }
 }
