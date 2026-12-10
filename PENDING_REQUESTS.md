@@ -1306,3 +1306,5 @@ The catalog bundle build, data version stamp, catalog validator, guidance valida
 PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/294) and [flags](https://github.com/tokim25/movie-app-repo/pull/295).
 
 Co-authored with ChatGPT.
+
+12/10/2026 — Weekly run. Request sheet: nothing new since 9/25. CSM's new kids' list had four titles not seen before. Added The Man with the Bag (2026, Amazon, PG, CSM 8+) as num 1497 in data-extra.js and pinned it to the Christmas list; flags go in a separate PR. Holding Flavia: Girl Detective (PG-13, CSM 10+) for tokim25. Skipped All for Christmas (Netflix) and Holiday Ever After: A Disney World Wish Come True (Disney+) as grown-up holiday romances, like A Merry Christmas Wish before them. No poster: this session can't reach the poster hosts.
