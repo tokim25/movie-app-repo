@@ -1340,6 +1340,6 @@ The catalog bundle build, data version stamp, catalog validator, guidance valida
 
 The backlog has 1,100 unchecked candidates.
 
-PRs: links added when opened.
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/302) and [flags](https://github.com/tokim25/movie-app-repo/pull/303).
 
 Co-authored with Claude.
