@@ -1345,3 +1345,13 @@ PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/302) and [flags](ht
 Co-authored with Claude.
 
 12/14/2026 — Direct request. Added Mickey's Twice Upon a Christmas (2004, Disney, CSM 5+) as num 1523 and Beauty and the Beast: The Enchanted Christmas (1997, Disney, CSM 8+) as num 1524 in data-extra. Both are pinned in the Christmas list: Twice Upon a Christmas right after Mickey's Once Upon a Christmas, Enchanted Christmas at the end because CSM calls it much darker than most Disney holiday titles. Flags come in a separate PR. No posters yet because image hosts are blocked from this session.
+
+12/14/2026 (Codex backlog cleanup). Marked three queued titles as duplicates after matching their exact Common Sense Media review URLs to the catalog on master.
+
+- 1505 Mickey's Once Upon a Christmas (1999). https://www.commonsensemedia.org/movie-reviews/mickeys-once-upon-a-christmas
+- 1503 Olaf's Frozen Adventure (2017). https://www.commonsensemedia.org/movie-reviews/olafs-frozen-adventure
+- 1501 Santa Claus Is Comin' to Town (1970). https://www.commonsensemedia.org/movie-reviews/santa-claus-is-comin-to-town
+
+The queue has 1,097 unchecked candidates. This pass made no source requests. The earlier Wikipedia HTTP 429 remained in effect. Existing editorial holds remain in the queue.
+
+Co-authored with ChatGPT.

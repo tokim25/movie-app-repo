@@ -9367,6 +9367,18 @@
   {
    "slug": "archies-weird-mysteries-archie-and-the-riverdale-vampires",
    "reason": "CSM review covers a compilation of episodes from the Archie's Weird Mysteries TV series, not a standalone film or special."
+  },
+  {
+   "slug": "mickeys-once-upon-a-christmas",
+   "reason": "Already in the catalog as #1505 Mickey's Once Upon a Christmas (1999). Exact Common Sense Media review URL match."
+  },
+  {
+   "slug": "olafs-frozen-adventure",
+   "reason": "Already in the catalog as #1503 Olaf's Frozen Adventure (2017). Exact Common Sense Media review URL match."
+  },
+  {
+   "slug": "santa-claus-is-comin-to-town",
+   "reason": "Already in the catalog as #1501 Santa Claus Is Comin' to Town (1970). Exact Common Sense Media review URL match."
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",
