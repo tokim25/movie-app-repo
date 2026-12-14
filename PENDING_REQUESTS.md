@@ -1308,3 +1308,5 @@ PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/294) and [flags](ht
 Co-authored with ChatGPT.
 
 12/10/2026 — Weekly run. Request sheet: nothing new since 9/25. CSM's new kids' list had four titles not seen before. Added The Man with the Bag (2026, Amazon, PG, CSM 8+) as num 1497 in data-extra.js and pinned it to the Christmas list; flags go in a separate PR. Holding Flavia: Girl Detective (PG-13, CSM 10+) for tokim25. Skipped All for Christmas (Netflix) and Holiday Ever After: A Disney World Wish Come True (Disney+) as grown-up holiday romances, like A Merry Christmas Wish before them. No poster: this session can't reach the poster hosts.
+
+12/14/2026 — Direct request. Added Mickey's Twice Upon a Christmas (2004, Disney, CSM 5+) as num 1523 and Beauty and the Beast: The Enchanted Christmas (1997, Disney, CSM 8+) as num 1524 in data-extra. Both are pinned in the Christmas list: Twice Upon a Christmas right after Mickey's Once Upon a Christmas, Enchanted Christmas at the end because CSM calls it much darker than most Disney holiday titles. Flags come in a separate PR. No posters yet because image hosts are blocked from this session.
