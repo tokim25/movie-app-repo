@@ -228,4 +228,6 @@ const MOVIE_PREREQUISITES = Object.freeze({
   1360: 1241, // Ice Age: Dawn of the Dinosaurs (2009) <- Ice Age: The Meltdown (2006)
   1379: 1255, // Maya the Bee 3: The Golden Orb (2021) <- Maya the Bee 2: The Honey Games (2018)
   1430: 1429, // The Snowman and the Snowdog (2012) <- The Snowman (1982)
+  1520: 88, // Back to the Future Part II (1989) <- Back to the Future (1985)
+  1521: 1520, // Back to the Future Part III (1990) <- Back to the Future Part II (1989)
 });
