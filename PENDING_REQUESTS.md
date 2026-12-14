@@ -1343,3 +1343,5 @@ The backlog has 1,100 unchecked candidates.
 PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/302) and [flags](https://github.com/tokim25/movie-app-repo/pull/303).
 
 Co-authored with Claude.
+
+12/14/2026 — Direct request. Added Mickey's Twice Upon a Christmas (2004, Disney, CSM 5+) as num 1523 and Beauty and the Beast: The Enchanted Christmas (1997, Disney, CSM 8+) as num 1524 in data-extra. Both are pinned in the Christmas list: Twice Upon a Christmas right after Mickey's Once Upon a Christmas, Enchanted Christmas at the end because CSM calls it much darker than most Disney holiday titles. Flags come in a separate PR. No posters yet because image hosts are blocked from this session.
