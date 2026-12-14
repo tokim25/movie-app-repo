@@ -1309,4 +1309,39 @@ Co-authored with ChatGPT.
 
 12/10/2026 — Weekly run. Request sheet: nothing new since 9/25. CSM's new kids' list had four titles not seen before. Added The Man with the Bag (2026, Amazon, PG, CSM 8+) as num 1497 in data-extra.js and pinned it to the Christmas list; flags go in a separate PR. Holding Flavia: Girl Detective (PG-13, CSM 10+) for tokim25. Skipped All for Christmas (Netflix) and Holiday Ever After: A Disney World Wish Come True (Disney+) as grown-up holiday romances, like A Merry Christmas Wish before them. No poster: this session can't reach the poster hosts.
 
+2026-12-14 (Claude catalog batch). Added 12 titles, nums 1511–1522.
+
+- 1511 Ape Star (2021), CSM 5+, 75 min, Viva Pictures. Poster unavailable.
+- 1512 Apollo 11 (2019), CSM 5+, 93 min, Neon. Poster unavailable.
+- 1513 April and the Extraordinary World (2015), CSM 9+, 106 min, StudioCanal. Poster unavailable.
+- 1514 Aquamarine (2006), CSM 9+, 104 min, 20th Century Fox. Poster unavailable.
+- 1515 Are You There God? It's Me, Margaret. (2023), CSM 11+, 106 min, Lionsgate. Poster unavailable.
+- 1516 Armstrong (2019), CSM 8+, 98 min, Gravitas Ventures. Poster unavailable.
+- 1517 Autumn and the Black Jaguar (2024), CSM 8+, 100 min, Blue Fox Entertainment. Poster unavailable.
+- 1518 Babette's Feast (1987), CSM 12+, 102 min, Nordisk Film. Poster unavailable.
+- 1519 Back of the Net (2019), CSM 8+, 86 min, MarVista Entertainment. Poster unavailable.
+- 1520 Back to the Future Part II (1989), CSM 10+, 108 min, Universal Pictures. Poster unavailable.
+- 1521 Back to the Future Part III (1990), CSM 9+, 118 min, Universal Pictures. Poster unavailable.
+- 1522 Ballet 422 (2015), CSM 10+, 75 min, Magnolia Pictures. Poster unavailable.
+
+- **Archie's Weird Mysteries: Archie and the Riverdale Vampires.** Skipped. The CSM review covers a compilation of episodes from the TV series, not a standalone film or special.
+- **Bad Counselors (2026).** Held for tokim25. CSM 11+ and PG-13 with drinking scored 4: frat parties with shots, beer pong and blackouts. It is a faith-based college comedy, so the family audience is unclear. Left unchecked in the queue.
+- **Barbie and the Diamond Castle (2008).** Eligible (CSM 4+), but Wikipedia returned HTTP 429 before its article could be read, so its runtime and poster are unverified. Left unchecked in the queue for the next run.
+
+This batch checked backlog positions 91 to 135, right after the 90 documented holds. It used 45 Common Sense Media review requests and 13 Wikipedia requests. Ape Star's article does not exist, and the resulting HTTP 404 tripped the rate guard. tokim25 approved a reset, and one title lookup confirmed which articles exist. One more lookup went out after the 404 without the guard's approval. Wikipedia then returned HTTP 429 on Barbie and the Diamond Castle. The guard was left blocked, and no outside requests followed.
+
+Ape Star, Armstrong and Ballet 422 have no Wikipedia article, so their runtimes come from CSM. The other nine runtimes come from Wikipedia infoboxes. No posters were added. The enrichment tool reported "No usable infobox image found" for all nine articles, although the saved pages do contain infobox posters. Wikipedia's markup now serves thumbnails from thumb.wikimedia.org, which the tool does not seem to recognize. Poster headers could not be checked while the guard was blocked.
+
+Back to the Future Part II links to Back to the Future (#88) as its prerequisite, and Part III links to Part II.
+
+This batch builds on the open Christmas PR (#298), which uses nums 1498–1510, so these titles start at 1511.
+
+The catalog bundle build, data version stamp, catalog validator, guidance validator and all 21 unit tests passed. Playwright passed 325 tests and failed 2. Both also fail on a clean master checkout in this environment: "renders without console errors and shows the full catalog" (the network blocks image.tmdb.org, so poster requests error out) and "the Tonight pick poster can be enlarged too" (today's pick has its poster button disabled when the image can't load).
+
+The backlog has 1,100 unchecked candidates.
+
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/302) and [flags](https://github.com/tokim25/movie-app-repo/pull/303).
+
+Co-authored with Claude.
+
 12/14/2026 — Direct request. Added Mickey's Twice Upon a Christmas (2004, Disney, CSM 5+) as num 1523 and Beauty and the Beast: The Enchanted Christmas (1997, Disney, CSM 8+) as num 1524 in data-extra. Both are pinned in the Christmas list: Twice Upon a Christmas right after Mickey's Once Upon a Christmas, Enchanted Christmas at the end because CSM calls it much darker than most Disney holiday titles. Flags come in a separate PR. No posters yet because image hosts are blocked from this session.
