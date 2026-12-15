@@ -5523,5 +5523,217 @@
    "on": "2026-12-14"
   },
   "rule": 1
+ },
+ "1525": {
+  "csm": {
+   "age": 4,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1
+ },
+ "1526": {
+  "csm": {
+   "age": 5,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1
+ },
+ "1527": {
+  "csm": {
+   "age": 4,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "The movie shows someone nearly drowning",
+    "why": "The review describes a near-drowning shown on screen despite the recorded violence score of 0."
+   },
+   "romance": {
+    "kind": "depicted",
+    "quote": "a romance includes a wedding kiss",
+    "why": "The review confirms a wedding kiss on screen despite the recorded romance score of 0."
+   }
+  }
+ },
+ "1528": {
+  "csm": {
+   "age": 5,
+   "v": 1,
+   "s": 1,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1
+ },
+ "1529": {
+  "csm": {
+   "age": 4,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1
+ },
+ "1530": {
+  "csm": {
+   "age": 4,
+   "v": 1,
+   "s": 1,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1
+ },
+ "1531": {
+  "csm": {
+   "age": 4,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1
+ },
+ "1532": {
+  "csm": {
+   "age": 4,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1
+ },
+ "1533": {
+  "csm": {
+   "age": 5,
+   "v": 2,
+   "s": 1,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "turns people into ice statues and makes them dance until they are exhausted",
+    "why": "The review describes magical assaults and forced exhaustion that viewers see happen."
+   }
+  }
+ },
+ "1534": {
+  "csm": {
+   "age": 4,
+   "v": 1,
+   "s": 1,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1
+ },
+ "1535": {
+  "csm": {
+   "age": 5,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1
+ },
+ "1536": {
+  "csm": {
+   "age": 5,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1
+ },
+ "1537": {
+  "csm": {
+   "age": 2,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1
+ },
+ "1538": {
+  "csm": {
+   "age": 11,
+   "v": 0,
+   "s": 0,
+   "l": 3,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1539": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 0,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "Two people are trapped in a hole as cement hardens over them",
+    "why": "Common Sense Media describes a depicted trap in which the characters are at immediate risk of being buried."
+   },
+   "romance": {
+    "kind": "depicted",
+    "quote": "There is brief flirting, an almost-kiss",
+    "why": "Common Sense Media gives romance a score of zero but describes a near kiss shown in the film."
+   }
+  }
  }
 }
