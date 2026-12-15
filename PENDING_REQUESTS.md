@@ -1410,3 +1410,59 @@ The catalog bundle build, data version stamp, catalog validator, guidance valida
 PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/307) and [flags](https://github.com/tokim25/movie-app-repo/pull/308).
 
 Co-authored with ChatGPT.
+
+2026-12-14 (Codex catalog batch) — Added 13 titles, nums 1540–1552.
+
+- 1540 Becoming Cousteau (2021), CSM 10+, 96 min, National Geographic. Poster unavailable.
+- 1541 Beethoven's Christmas Adventure (2011), CSM 6+, 90 min, Universal Pictures. Poster unavailable.
+- 1542 Before the Flood (2016), CSM 10+, 96 min, National Geographic. Poster unavailable.
+- 1543 Belle (2021), CSM 10+, 121 min, GKIDS. Poster unavailable.
+- 1544 Bethany Hamilton: Unstoppable (2019), CSM 8+, 100 min, Entertainment Studios Motion Pictures. Poster unavailable.
+- 1545 Better Nate Than Ever (2022), CSM 10+, 91 min, Disney. Poster unavailable.
+- 1546 Beverly Hills Chihuahua (2008), CSM 5+, 91 min, Disney. Poster unavailable.
+- 1547 Beverly Hills Chihuahua 3: Viva La Fiesta! (2012), CSM 4+, 89 min, Disney. Poster unavailable.
+- 1548 Bob the Builder: Mega Machines - The Movie (2017), CSM 4+, 63 min, HIT Entertainment. Poster unavailable.
+- 1549 Bob the Builder: The Big Dino Dig (2011), CSM 3+, 63 min, HIT Entertainment. Poster unavailable.
+- 1550 Bon Voyage, Charlie Brown (And Don't Come Back) (1980), CSM 5+, 76 min, Paramount Pictures. Poster unavailable.
+- 1551 Born to Be Wild (2011), CSM 5+, 40 min, Warner Bros.. Poster unavailable.
+- 1552 Boruto: Naruto the Movie (2015), CSM 10+, 95 min, Toho. Poster unavailable.
+
+- **Beethoven Lives Upstairs.** CSM 5+. CSM gives a 30-minute runtime. The reviewed HBO film's complete edition needs an exact runtime check before this can be stamped. It is unrelated to the Universal dog films.
+- **Billie Eilish: Hit Me Hard and Soft - The Tour Live in 3D.** CSM 11+, PG-13, language 4. The concert film's lyrics include strong profanity, sexual references and mentions of suicidal thoughts. There is apparent alcohol use and a vape pen. Hold for family audience judgment.
+- **Bite Size.** CSM 10+. The documentary follows four children in weight-loss programs and includes weight-based bullying, a father's heart attack, and an adult recalling depression and repeated suicide attempts as a teen. Hold for family audience judgment.
+- **Blue's Big Musical Movie.** CSM verifies a 78-minute standalone musical at age 3+, with four zero content scores. Its release fields give a 1999 theatrical date and a 2000 home-video date. Verify the original release year before adding the title.
+- **Book of Joshua: Walls of Jericho.** CSM 9+ with violence at 4. Shown violence includes bloody whippings, multiple fatal stabbings, and wounds from axes and spears. Hold the graphic religious drama for family audience judgment.
+- **Boonie Bears: Time Twist.** CSM 9+ with violence at 4. The animated finale includes gunfire and explosions, a shot to a character's cheek, and a city being destroyed while possessed people and animals rampage. The film also includes bullying and depression. Hold for family audience judgment.
+- **Bedtime Stories (Time-Life Kids).** The 1998/1999 Time-Life Kids release collects eight separate animated bedtime stories. CSM explicitly describes it as intended for episodic viewing. It is distinct from the 2008 Disney film already in the catalog.
+- **Belfast.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/belfast
+- **Benediction.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/benediction
+- **Beyonce: Life Is But a Dream.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/beyonce-life-is-but-a-dream
+- **Big George Foreman.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/big-george-foreman
+- **Black as Night.** CSM age above 12. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/black-as-night
+- **Black Boys.** CSM age above 12. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/black-boys
+- **Black Hawk Down.** R or NC-17 rating. CSM 17+. Source: https://www.commonsensemedia.org/movie-reviews/black-hawk-down
+- **Blackfish.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/blackfish
+- **BlacKkKlansman.** R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/blackkklansman
+- **Blade Runner 2049.** R or NC-17 rating. CSM 16+. Source: https://www.commonsensemedia.org/movie-reviews/blade-runner-2049
+- **Blinded by the Light.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/blinded-by-the-light
+- **Blue Jean.** CSM age above 12. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/blue-jean
+- **Blue Moon.** R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/blue-moon
+- **Bonus Track.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/bonus-track
+- **Book Club: The Next Chapter.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/book-club-the-next-chapter
+- **Boyhood.** R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/boyhood
+- **Brahmastra Part One: Shiva.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/brahmastra-part-one-shiva
+- **Bram Stoker's Dracula.** R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/bram-stokers-dracula
+
+The backlog has 1,032 unchecked candidates.
+
+This batch reviewed backlog positions 95–132. It used 0 live Common Sense Media review pages and reused 38 saved reviews.
+
+The current offline screen covered the next 50 unchecked entries after past editorial holds. It found 38 full saved Common Sense Media reviews. The other 12 need a first review or a fresh retrieval. This PR adds 13 titles, records 19 verified exclusions, and leaves six editorial holds unchecked. No live requests were made. The shared guard still carries the Wikimedia HTTP 429 on the prior batch's Rapunzel poster, so this batch uses poster placeholders.
+
+Bethany Hamilton: Unstoppable uses the 2019 U.S. theatrical release and 100-minute edition identified by Common Sense Media. Beethoven's Big Break and Beverly Hills Chihuahua 2 are absent from the catalog. The new sequels have no qualifying direct predecessor already in the catalog. The next unchecked candidate requiring a fresh review is Brats. This batch contributes 13 films toward the requested 50 additions.
+
+The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 327 Playwright tests all passed locally. The flags dry run and apply completed. The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 327 Playwright tests all passed locally.
+
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/309) and [flags](https://github.com/tokim25/movie-app-repo/pull/310).
+
+Co-authored with ChatGPT.
