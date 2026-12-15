@@ -1466,3 +1466,74 @@ The catalog bundle build, data version stamp, catalog validator, guidance valida
 PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/309) and [flags](https://github.com/tokim25/movie-app-repo/pull/310).
 
 Co-authored with ChatGPT.
+
+12/15/2026 (Claude catalog batch) — Added 46 titles from the backlog, nums 1553–1598.
+
+- 1553 Breathe (2017), CSM 12+, 117 min, Bleecker Street. Poster unavailable.
+- 1554 Brian and Charles (2022), CSM 10+, 90 min, Focus Features. Poster unavailable.
+- 1555 Bring the Soul: The Movie (2019), CSM 10+, 103 min, Trafalgar Releasing. Poster unavailable.
+- 1556 BTS: Permission to Dance on Stage – LA (2022), CSM 8+, 130 min, Disney. Poster unavailable.
+- 1557 Buena Vista Social Club: Adios (2017), CSM 10+, 110 min, Broad Green Pictures. Poster unavailable.
+- 1558 Buffalo Kids (2026), CSM 8+, 81 min, Viva Pictures. Poster unavailable.
+- 1559 Butterfly in the Sky (2024), CSM 10+, 87 min, AMC Theatres. Poster unavailable.
+- 1560 Camp Courage (2023), CSM 10+, 33 min, Netflix. Poster unavailable.
+- 1561 Camp Cucamonga (1990), CSM 10+, 93 min, Henstooth Video. Poster unavailable.
+- 1562 Camp Hideout (2023), CSM 8+, 100 min, Roadside Attractions. Poster unavailable.
+- 1563 Cantinflas (2014), CSM 12+, 106 min, Pantelion Films. Poster unavailable.
+- 1564 Canvas (2020), CSM 8+, 9 min, Netflix. Poster unavailable.
+- 1565 Capture the Flag (2015), CSM 7+, 94 min, Paramount Pictures. Poster unavailable.
+- 1566 Carrie Underwood: Reflection (2025), CSM 10+, 98 min, Hulu. Poster unavailable.
+- 1567 Casper Meets Wendy (1998), CSM 6+, 94 min, 20th Century Fox. Poster unavailable.
+- 1568 Cats (2019), CSM 10+, 110 min, Universal Pictures. Poster unavailable.
+- 1569 Cave of Forgotten Dreams (2011), CSM 9+, 95 min, IFC Films. Poster unavailable.
+- 1570 Chef Flynn (2018), CSM 10+, 82 min, Kino Lorber. Poster unavailable.
+- 1571 Children of Heaven (1999), CSM 10+, 89 min, Lionsgate. Poster unavailable.
+- 1572 Christmas Angel (2012), CSM 8+, 98 min, Pure Flix. Poster unavailable.
+- 1573 Christmas at the Chalet (2023), CSM 8+, 84 min, Lifetime. Poster unavailable.
+- 1574 Ciao Alberto (2021), CSM 5+, 8 min, Pixar. Poster unavailable.
+- 1575 Citizen Kane (1941), CSM 12+, 119 min, Warner Bros.. Poster unavailable.
+- 1576 Clifford the Big Red Dog (2021), CSM 6+, 97 min, Paramount Pictures. Poster unavailable.
+- 1577 Common Ground (2023), CSM 10+, 102 min, Area 23a. Poster unavailable.
+- 1578 Conni and the Cat (2021), CSM 4+, 78 min, Blue Fox Entertainment. Poster unavailable.
+- 1579 Contact (1997), CSM 10+, 150 min, Warner Bros.. Poster unavailable.
+- 1580 Curious George 2: Follow That Monkey! (2009), CSM 4+, 81 min, Universal Pictures. Poster unavailable.
+- 1581 Dads (2020), CSM 10+, 87 min, Apple Original Films. Poster unavailable.
+- 1582 Dance with Me (1998), CSM 8+, 126 min, Sony Pictures. Poster unavailable.
+- 1583 Dangal (2017), CSM 12+, 161 min, Netflix. Poster unavailable.
+- 1584 Danny (1977), CSM 8+, 90 min, Janson Media. Poster unavailable.
+- 1585 Darby O'Gill and the Little People (1959), CSM 8+, 93 min, Disney. Poster unavailable.
+- 1586 Dave (1993), CSM 12+, 110 min, Warner Bros.. Poster unavailable.
+- 1587 David Attenborough: A Life on Our Planet (2020), CSM 10+, 83 min, Netflix. Poster unavailable.
+- 1588 David Holmes: The Boy Who Lived (2023), CSM 11+, 83 min, HBO. Poster unavailable.
+- 1589 Dear Dumb Diary (2013), CSM 6+, 84 min, ARC Entertainment. Poster unavailable.
+- 1590 Dear Santa (2020), CSM 8+, 84 min, IFC Films. Poster unavailable.
+- 1591 DeBugged (2018), CSM 5+, 35 min, Wildlife Film. Poster unavailable.
+- 1592 DEEPSEA CHALLENGE 3D (2014), CSM 9+, 85 min, National Geographic. Poster unavailable.
+- 1593 Dilwale Dulhania Le Jayenge (1995), CSM 11+, 189 min, Yash Raj Films. Poster unavailable.
+- 1594 Dinosaur Train: Dinosaur Big City (2011), CSM 3+, 100 min, PBS Home Videos. Poster unavailable.
+- 1595 Dog Gone (2023) (2023), CSM 10+, 95 min, Netflix. Poster unavailable.
+- 1596 Dogtanian and the Three Muskehounds (2021), CSM 6+, 84 min, Viva Pictures. Poster unavailable.
+- 1597 Dot Conner: Webtective (2025), CSM 8+, 85 min, Huff Media Productions. Poster unavailable.
+- 1598 Dr. No (1962), CSM 11+, 111 min, MGM. Poster unavailable.
+
+Held for tokim25 (left unchecked in the queue):
+
+- **Bugs Bunny's Easter Funnies.** A compilation of separate Looney Tunes shorts rather than a standalone film or special, like the earlier Bedtime Stories hold. Hold for a decision on compilations.
+- **Bugs Bunny's Halloween Hijinx.** A compilation of separate Looney Tunes shorts rather than a standalone film or special. Hold for a decision on compilations.
+- **Care Bears: Journey to Joke-a-Lot.** CSM 4+, but the review page has no content scores, so the entry cannot be checked or flagged.
+- **Cars Toon: Mater's Tall Tales.** A compilation of separate Cars Toons shorts (38 minutes). Hold for a decision on compilations.
+- **Charade.** CSM 12+ with violence 4 and drinking 4. Heavy content for a 12+ title; hold for family audience judgment.
+- **Citizen Ashe.** CSM 10+. The review lists no studio, and Wikipedia was rate-limited, so the credits could not be confirmed.
+- **City Lights.** CSM 8+. CSM's only release dates are 2001 re-release dates, and the original 1931 year could not be sourced while Wikipedia was rate-limited.
+- **Crossfire.** CSM 12+ with violence 4 and drinking 4. A 1947 crime drama about an antisemitic murder; hold for family audience judgment.
+- **Deep Blue.** CSM 6+. CSM's dates are the 2006 home-video release, and the original release year could not be sourced while Wikipedia was rate-limited.
+
+Skipped and recorded in the queue: 44 titles that CSM rates above 12+ or that are rated R, plus the Classic Caballeros Collection, which pairs two films already in the catalog (#257 and #258).
+
+This batch screened backlog positions 101–200, Brats through Dr. No, after the 100 documented holds. It used 100 live Common Sense Media review pages. The first Wikipedia request returned HTTP 429, and the shared rate guard stopped there. On tokim25's instruction the batch ships without Wikipedia: every runtime comes from the CSM review, and so does every year. Where CSM's text names the original year (Dr. No, Darby O'Gill, Danny, Camp Cucamonga, Curious George 2), that year is used. No posters were added. A later run with Wikipedia access should backfill posters for 1553–1598 and confirm the years for Buffalo Kids, Children of Heaven, Dangal, Butterfly in the Sky, Conni and the Cat and Dads, where CSM's date may be a U.S. release rather than the original.
+
+The backlog has 941 unchecked candidates.
+
+PRs: titles and flags (links added below once opened).
+
+Co-authored with Claude.

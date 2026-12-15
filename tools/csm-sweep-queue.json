@@ -8677,7 +8677,53 @@
   "bob-the-builder-the-big-dino-dig",
   "bon-voyage-charlie-brown-and-dont-come-back",
   "born-to-be-wild",
-  "boruto-naruto-the-movie"
+  "boruto-naruto-the-movie",
+  "breathe-0",
+  "brian-and-charles",
+  "bring-the-soul-the-movie",
+  "bts-permission-to-dance-on-stage-la",
+  "buena-vista-social-club-adios",
+  "buffalo-kids",
+  "butterfly-in-the-sky",
+  "camp-courage",
+  "camp-cucamonga",
+  "camp-hideout",
+  "cantinflas",
+  "canvas",
+  "capture-the-flag",
+  "carrie-underwood-reflection",
+  "casper-meets-wendy",
+  "cats",
+  "cave-of-forgotten-dreams",
+  "chef-flynn",
+  "children-of-heaven",
+  "christmas-angel",
+  "christmas-at-the-chalet",
+  "ciao-alberto",
+  "citizen-kane",
+  "clifford-the-big-red-dog",
+  "common-ground",
+  "conni-and-the-cat",
+  "contact",
+  "curious-george-2-follow-that-monkey",
+  "dads",
+  "dance-with-me",
+  "dangal",
+  "danny",
+  "darby-ogill-and-the-little-people",
+  "dave",
+  "david-attenborough-a-life-on-our-planet",
+  "david-holmes-the-boy-who-lived",
+  "dear-dumb-diary",
+  "dear-santa-0",
+  "debugged",
+  "deepsea-challenge-3d",
+  "dilwale-dulhania-le-jayenge",
+  "dinosaur-train-dinosaur-big-city",
+  "dog-gone-2023",
+  "dogtanian-and-the-three-muskehounds",
+  "dot-conner-webtective",
+  "dr-no"
  ],
  "skipped": [
   {
@@ -9555,6 +9601,186 @@
   {
    "slug": "bram-stokers-dracula",
    "reason": "R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/bram-stokers-dracula"
+  },
+  {
+   "slug": "brats",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/brats"
+  },
+  {
+   "slug": "brave-the-dark",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/brave-the-dark"
+  },
+  {
+   "slug": "braveheart",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/braveheart"
+  },
+  {
+   "slug": "bridget-jones-mad-about-the-boy",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/bridget-jones-mad-about-the-boy"
+  },
+  {
+   "slug": "bridget-joness-diary",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/bridget-joness-diary"
+  },
+  {
+   "slug": "broker",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/broker"
+  },
+  {
+   "slug": "brown-sugar",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/brown-sugar"
+  },
+  {
+   "slug": "buffy-the-vampire-slayer",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/buffy-the-vampire-slayer"
+  },
+  {
+   "slug": "bugonia",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/bugonia"
+  },
+  {
+   "slug": "caddo-lake",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/caddo-lake"
+  },
+  {
+   "slug": "can-you-ever-forgive-me",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/can-you-ever-forgive-me"
+  },
+  {
+   "slug": "candy-jar",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/candy-jar"
+  },
+  {
+   "slug": "carmilla",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/carmilla"
+  },
+  {
+   "slug": "carol",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/carol"
+  },
+  {
+   "slug": "carrie",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/carrie"
+  },
+  {
+   "slug": "casino-royale-2006",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/casino-royale-2006"
+  },
+  {
+   "slug": "causeway",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/causeway"
+  },
+  {
+   "slug": "celeste-and-jesse-forever",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/celeste-and-jesse-forever"
+  },
+  {
+   "slug": "changing-the-game",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/changing-the-game"
+  },
+  {
+   "slug": "charlies-angels-2019",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/charlies-angels-2019"
+  },
+  {
+   "slug": "chef",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/chef"
+  },
+  {
+   "slug": "christmas-eve-in-millers-point",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/christmas-eve-in-millers-point"
+  },
+  {
+   "slug": "circle-of-friends",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/circle-of-friends"
+  },
+  {
+   "slug": "claudine",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/claudine"
+  },
+  {
+   "slug": "coach-carter",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/coach-carter"
+  },
+  {
+   "slug": "come-see-me-in-the-good-light",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/come-see-me-in-the-good-light"
+  },
+  {
+   "slug": "cottontail",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/cottontail"
+  },
+  {
+   "slug": "coup-de-chance",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/coup-de-chance"
+  },
+  {
+   "slug": "creed",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/creed"
+  },
+  {
+   "slug": "cry-baby",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/cry-baby"
+  },
+  {
+   "slug": "cuba-and-the-cameraman",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/cuba-and-the-cameraman"
+  },
+  {
+   "slug": "cyrano",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/cyrano"
+  },
+  {
+   "slug": "daddys-head",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/daddys-head"
+  },
+  {
+   "slug": "dance-first",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/dance-first"
+  },
+  {
+   "slug": "dances-with-wolves",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/dances-with-wolves"
+  },
+  {
+   "slug": "dark-shadows",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/dark-shadows"
+  },
+  {
+   "slug": "darkest-hour",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/darkest-hour"
+  },
+  {
+   "slug": "daughters",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/daughters"
+  },
+  {
+   "slug": "deepwater-horizon",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/deepwater-horizon"
+  },
+  {
+   "slug": "defiance",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/defiance"
+  },
+  {
+   "slug": "denial",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/denial"
+  },
+  {
+   "slug": "diamonds-are-forever",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/diamonds-are-forever"
+  },
+  {
+   "slug": "didi",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/didi"
+  },
+  {
+   "slug": "disco-inferno",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/disco-inferno"
+  },
+  {
+   "slug": "classic-caballeros-collection-saludos-amigos-and-the-three-caballeros",
+   "reason": "Home-video pairing of Saludos Amigos (#257) and The Three Caballeros (#258), both already in the catalog."
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",
