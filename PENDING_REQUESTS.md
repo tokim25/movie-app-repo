@@ -1534,6 +1534,6 @@ This batch screened backlog positions 101–200, Brats through Dr. No, after the
 
 The backlog has 941 unchecked candidates.
 
-PRs: titles and flags (links added below once opened).
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/311) and [flags](https://github.com/tokim25/movie-app-repo/pull/312).
 
 Co-authored with Claude.
