@@ -5735,5 +5735,187 @@
     "why": "Common Sense Media gives romance a score of zero but describes a near kiss shown in the film."
    }
   }
+ },
+ "1540": {
+  "csm": {
+   "age": 10,
+   "v": 3,
+   "s": 1,
+   "l": 2,
+   "d": 3,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1541": {
+  "csm": {
+   "age": 6,
+   "v": 2,
+   "s": 0,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1
+ },
+ "1542": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 1,
+   "l": 3,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1543": {
+  "csm": {
+   "age": 10,
+   "v": 3,
+   "s": 1,
+   "l": 2,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1544": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 1,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "Bethany recovering in the hospital, including the visible extent of her injury",
+    "why": "Common Sense Media describes footage showing the extent of the amputation during her recovery."
+   }
+  }
+ },
+ "1545": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 1,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1546": {
+  "csm": {
+   "age": 5,
+   "v": 2,
+   "s": 1,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1
+ },
+ "1547": {
+  "csm": {
+   "age": 4,
+   "v": 1,
+   "s": 1,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1,
+  "adj": {
+   "language": {
+    "kind": "depicted",
+    "quote": "characters call the Chihuahuas mutts",
+    "why": "Common Sense Media records mild insults spoken in the scene despite the zero category score."
+   }
+  }
+ },
+ "1548": {
+  "csm": {
+   "age": 4,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1
+ },
+ "1549": {
+  "csm": {
+   "age": 3,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1
+ },
+ "1550": {
+  "csm": {
+   "age": 5,
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "A fire puts Linus and a girl in danger.",
+    "why": "CSM describes the children being directly threatened by a fire depicted on screen."
+   }
+  }
+ },
+ "1551": {
+  "csm": {
+   "age": 5,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1
+ },
+ "1552": {
+  "csm": {
+   "age": 10,
+   "v": 3,
+   "s": 0,
+   "l": 2,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-14"
+  },
+  "rule": 1,
+  "held": true
  }
 }
