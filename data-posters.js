@@ -1474,4 +1474,5 @@ const MOVIE_POSTERS = Object.freeze({
   1494: {"u":"https://upload.wikimedia.org/wikipedia/en/9/99/AnnaBelle%27s_Wish%2C_VHS_cover.png","w":266,"h":375,"p":"Annabelle's Wish"},
   1495: {"u":"https://upload.wikimedia.org/wikipedia/en/8/8b/AnotherCinderellaStory.jpg","w":255,"h":350,"p":"Another Cinderella Story"},
   1496: {"u":"https://upload.wikimedia.org/wikipedia/en/1/18/Anuja_film_poster.jpg","w":311,"h":321,"p":"Anuja (film)"},
+  1525: {"u":"https://upload.wikimedia.org/wikipedia/en/8/8b/Barbie_%26_the_Diamond_Castle_cover.jpg","w":260,"h":367,"p":"Barbie & the Diamond Castle"},
 });

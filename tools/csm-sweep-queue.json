@@ -8649,7 +8649,22 @@
   "back-of-the-net",
   "back-to-the-future-part-ii",
   "back-to-the-future-part-iii",
-  "ballet-422"
+  "ballet-422",
+  "barbie-and-the-diamond-castle",
+  "barbie-as-rapunzel",
+  "barbie-as-the-island-princess",
+  "barbie-as-the-princess-and-the-pauper",
+  "barbie-fairytopia-magic-of-the-rainbow",
+  "barbie-her-sisters-in-a-pony-tale",
+  "barbie-her-sisters-in-the-great-puppy-adventure",
+  "barbie-in-rock-n-royals",
+  "barbie-in-the-pink-shoes",
+  "barbie-mariposa-the-fairy-princess",
+  "barbie-spy-squad",
+  "barbie-star-light-adventure",
+  "barney-celebrating-around-the-world",
+  "baseball-and-the-ballerina",
+  "batman-vs-two-face"
  ],
  "skipped": [
   {
@@ -9379,6 +9394,78 @@
   {
    "slug": "santa-claus-is-comin-to-town",
    "reason": "Already in the catalog as #1501 Santa Claus Is Comin' to Town (1970). Exact Common Sense Media review URL match."
+  },
+  {
+   "slug": "appaloosa",
+   "reason": "R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/appaloosa"
+  },
+  {
+   "slug": "argentina-1985",
+   "reason": "R or NC-17 rating. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/argentina-1985"
+  },
+  {
+   "slug": "argylle",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/argylle"
+  },
+  {
+   "slug": "aristotle-and-dante-discover-the-secrets-of-the-universe",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/aristotle-and-dante-discover-the-secrets-of-the-universe"
+  },
+  {
+   "slug": "armageddon",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/armageddon"
+  },
+  {
+   "slug": "at-eternitys-gate",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/at-eternitys-gate"
+  },
+  {
+   "slug": "athlete-a",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/athlete-a"
+  },
+  {
+   "slug": "audible",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/audible"
+  },
+  {
+   "slug": "austin-powers-the-spy-who-shagged-me",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/austin-powers-the-spy-who-shagged-me"
+  },
+  {
+   "slug": "avatar",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/avatar"
+  },
+  {
+   "slug": "avatar-fire-and-ash",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/avatar-fire-and-ash"
+  },
+  {
+   "slug": "avatar-the-way-of-water",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/avatar-the-way-of-water"
+  },
+  {
+   "slug": "bad-genius",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/bad-genius"
+  },
+  {
+   "slug": "bad-river",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/bad-river"
+  },
+  {
+   "slug": "badhaai-do",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/badhaai-do"
+  },
+  {
+   "slug": "ballad-of-a-small-player",
+   "reason": "R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/ballad-of-a-small-player"
+  },
+  {
+   "slug": "bank-of-dave-2-the-loan-ranger",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/bank-of-dave-2-the-loan-ranger"
+  },
+  {
+   "slug": "bardo-false-chronicle-of-a-handful-of-truths",
+   "reason": "R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/bardo-false-chronicle-of-a-handful-of-truths"
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",
