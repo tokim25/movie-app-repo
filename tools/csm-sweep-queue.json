@@ -8664,7 +8664,20 @@
   "barbie-star-light-adventure",
   "barney-celebrating-around-the-world",
   "baseball-and-the-ballerina",
-  "batman-vs-two-face"
+  "batman-vs-two-face",
+  "becoming-cousteau",
+  "beethovens-christmas-adventure",
+  "before-the-flood",
+  "belle-0",
+  "bethany-hamilton-unstoppable",
+  "better-nate-than-ever",
+  "beverly-hills-chihuahua",
+  "beverly-hills-chihuahua-3-viva-la-fiesta",
+  "bob-the-builder-mega-machines-the-movie",
+  "bob-the-builder-the-big-dino-dig",
+  "bon-voyage-charlie-brown-and-dont-come-back",
+  "born-to-be-wild",
+  "boruto-naruto-the-movie"
  ],
  "skipped": [
   {
@@ -9466,6 +9479,82 @@
   {
    "slug": "bardo-false-chronicle-of-a-handful-of-truths",
    "reason": "R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/bardo-false-chronicle-of-a-handful-of-truths"
+  },
+  {
+   "slug": "bedtime-stories-0",
+   "reason": "The 1998/1999 Time-Life Kids release collects eight separate animated bedtime stories. CSM explicitly describes it as intended for episodic viewing. It is distinct from the 2008 Disney film already in the catalog."
+  },
+  {
+   "slug": "belfast",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/belfast"
+  },
+  {
+   "slug": "benediction",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/benediction"
+  },
+  {
+   "slug": "beyonce-life-is-but-a-dream",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/beyonce-life-is-but-a-dream"
+  },
+  {
+   "slug": "big-george-foreman",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/big-george-foreman"
+  },
+  {
+   "slug": "black-as-night",
+   "reason": "CSM age above 12. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/black-as-night"
+  },
+  {
+   "slug": "black-boys",
+   "reason": "CSM age above 12. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/black-boys"
+  },
+  {
+   "slug": "black-hawk-down",
+   "reason": "R or NC-17 rating. CSM 17+. Source: https://www.commonsensemedia.org/movie-reviews/black-hawk-down"
+  },
+  {
+   "slug": "blackfish",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/blackfish"
+  },
+  {
+   "slug": "blackkklansman",
+   "reason": "R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/blackkklansman"
+  },
+  {
+   "slug": "blade-runner-2049",
+   "reason": "R or NC-17 rating. CSM 16+. Source: https://www.commonsensemedia.org/movie-reviews/blade-runner-2049"
+  },
+  {
+   "slug": "blinded-by-the-light",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/blinded-by-the-light"
+  },
+  {
+   "slug": "blue-jean",
+   "reason": "CSM age above 12. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/blue-jean"
+  },
+  {
+   "slug": "blue-moon",
+   "reason": "R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/blue-moon"
+  },
+  {
+   "slug": "bonus-track",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/bonus-track"
+  },
+  {
+   "slug": "book-club-the-next-chapter",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/book-club-the-next-chapter"
+  },
+  {
+   "slug": "boyhood",
+   "reason": "R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/boyhood"
+  },
+  {
+   "slug": "brahmastra-part-one-shiva",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/brahmastra-part-one-shiva"
+  },
+  {
+   "slug": "bram-stokers-dracula",
+   "reason": "R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/bram-stokers-dracula"
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",
