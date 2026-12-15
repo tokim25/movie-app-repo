@@ -1355,3 +1355,58 @@ Co-authored with Claude.
 The queue has 1,097 unchecked candidates. This pass made no source requests. The earlier Wikipedia HTTP 429 remained in effect. Existing editorial holds remain in the queue.
 
 Co-authored with ChatGPT.
+
+2026-12-14 (Codex catalog batch) — Added 15 titles, nums 1525–1539.
+
+- 1525 Barbie and the Diamond Castle (2008), CSM 4+, 78 min, Mattel Television. Poster verified.
+- 1526 Barbie as Rapunzel (2002), CSM 5+, 83 min, Mattel Television. Poster unavailable.
+- 1527 Barbie as the Island Princess (2007), CSM 4+, 86 min, Mattel Television. Poster unavailable.
+- 1528 Barbie as the Princess and the Pauper (2004), CSM 5+, 85 min, Mattel Television. Poster unavailable.
+- 1529 Barbie Fairytopia: Magic of the Rainbow (2007), CSM 4+, 75 min, Mattel Television. Poster unavailable.
+- 1530 Barbie & Her Sisters in a Pony Tale (2013), CSM 4+, 75 min, Mattel Television. Poster unavailable.
+- 1531 Barbie & Her Sisters in the Great Puppy Adventure (2015), CSM 4+, 76 min, Mattel Television. Poster unavailable.
+- 1532 Barbie in Rock 'N Royals (2015), CSM 4+, 84 min, Mattel Television. Poster unavailable.
+- 1533 Barbie in the Pink Shoes (2013), CSM 5+, 75 min, Mattel Television. Poster unavailable.
+- 1534 Barbie Mariposa & the Fairy Princess (2013), CSM 4+, 75 min, Mattel Television. Poster unavailable.
+- 1535 Barbie Spy Squad (2016), CSM 5+, 75 min, Mattel Television. Poster unavailable.
+- 1536 Barbie: Star Light Adventure (2016), CSM 5+, 79 min, Mattel Television. Poster unavailable.
+- 1537 Barney: Celebrating Around the World (2008), CSM 2+, 54 min, 20th Century Fox. Poster unavailable.
+- 1538 Baseball and the Ballerina (2002), CSM 11+, 95 min, Tricoast Worldwide. Poster unavailable.
+- 1539 Batman vs. Two-Face (2017), CSM 8+, 72 min, Warner Bros. Animation. Poster unavailable.
+
+- **Bad Counselors.** Preserved editorial hold. CSM 11+ and PG-13, with drinking scored 4. Frat party scenes show shots and beer pong, and alcohol-related blackouts are implied. The audience for this faith-based college comedy remains an editorial judgment.
+- **Barbie and the Three Musketeers.** The exact CSM review verifies the 2009 film, 81 minutes, and age 5+, but omits language and drinking/drugs from both structured ratings and the visible content grid. Leave the score fields unresolved rather than assuming zeros.
+- **Barney: Jungle Friends.** CSM 2+. The saved page gives a 51-minute standalone film but has no displayed scores for sex, language or drinking. Its embedded scores for those categories are null. Keep pending as the missing category scores cannot be verified.
+- **Barry Lyndon.** CSM 12+ with violence, sex, and drinking each at 4. This adult period drama shows bloody duels and war deaths, a child dying after a riding accident, nudity, and drinking to the point of passing out. Hold for family audience judgment.
+- **Appaloosa.** R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/appaloosa
+- **Argentina, 1985.** R or NC-17 rating. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/argentina-1985
+- **Argylle.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/argylle
+- **Aristotle and Dante Discover the Secrets of the Universe.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/aristotle-and-dante-discover-the-secrets-of-the-universe
+- **Armageddon.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/armageddon
+- **At Eternity's Gate.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/at-eternitys-gate
+- **Athlete A.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/athlete-a
+- **Audible.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/audible
+- **Austin Powers: The Spy Who Shagged Me.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/austin-powers-the-spy-who-shagged-me
+- **Avatar.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/avatar
+- **Avatar: Fire and Ash.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/avatar-fire-and-ash
+- **Avatar: The Way of Water.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/avatar-the-way-of-water
+- **Bad Genius.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/bad-genius
+- **Bad River.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/bad-river
+- **Badhaai Do.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/badhaai-do
+- **Ballad of a Small Player.** R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/ballad-of-a-small-player
+- **Bank of Dave 2: The Loan Ranger.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/bank-of-dave-2-the-loan-ranger
+- **Bardo, False Chronicle of a Handful of Truths.** R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/bardo-false-chronicle-of-a-handful-of-truths
+
+The backlog has 1,064 unchecked candidates.
+
+This batch reviewed backlog positions 91–127. It used 37 live Common Sense Media review pages and reused 0 saved reviews.
+
+The reviewed queue starts after the previously documented holds. The prior reviews identify Baseball and the Ballerina as the retitled 2002 film A Little Inside. Batman: Return of the Caped Crusaders is absent from the catalog, so Batman vs. Two-Face has no prerequisite link. The immediate predecessors for the two linked Barbie continuities are also absent. Mattel Television matches the catalog's existing Barbie studio label.
+
+The guarded Wikipedia pass verified runtimes for Barbie and the Diamond Castle and Barbie as Rapunzel. The Diamond Castle cover returned HTTP 200 with an image content type and verified dimensions. Wikimedia returned HTTP 429 for the Rapunzel cover. The shared guard signaled a stop, so the remaining films use poster placeholders and no TMDB lookups were made.
+
+The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 327 Playwright tests all passed locally. 2 Playwright test(s) passed on retry. The flags dry run and apply completed. The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 327 Playwright tests all passed locally. 1 Playwright test(s) passed on retry.
+
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/307) and [flags](https://github.com/tokim25/movie-app-repo/pull/308).
+
+Co-authored with ChatGPT.
