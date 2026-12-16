@@ -493,7 +493,7 @@ const MOVIE_LISTS = Object.freeze([
     name: 'Dinosaurs',
     copy: 'Long necks, sharp teeth, big feet.',
     blurb: 'Dinosaur films from a preschool train ride to Jurassic Park for older kids.',
-    pins: [1202, 1187, 1125, 621, 944, 945, 946, 950, 289, 941, 1359, 1360, 678, 254, 964, 8, 881, 1549, 1594]
+    pins: [1202, 1187, 1125, 621, 944, 945, 946, 950, 289, 941, 1359, 1360, 678, 254, 964, 8, 881, 1549]
   },
   {
     id: 'under-the-sea',

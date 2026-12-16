@@ -1475,4 +1475,7 @@ const MOVIE_POSTERS = Object.freeze({
   1495: {"u":"https://upload.wikimedia.org/wikipedia/en/8/8b/AnotherCinderellaStory.jpg","w":255,"h":350,"p":"Another Cinderella Story"},
   1496: {"u":"https://upload.wikimedia.org/wikipedia/en/1/18/Anuja_film_poster.jpg","w":311,"h":321,"p":"Anuja (film)"},
   1525: {"u":"https://upload.wikimedia.org/wikipedia/en/8/8b/Barbie_%26_the_Diamond_Castle_cover.jpg","w":260,"h":367,"p":"Barbie & the Diamond Castle"},
+  1512: {"u":"https://upload.wikimedia.org/wikipedia/en/2/29/Apollo_11_%282019_film%29.png","w":250,"h":370,"p":"Apollo 11 (2019 film)"},
+  1513: {"u":"https://upload.wikimedia.org/wikipedia/en/7/74/Avril_et_le_Monde_Truqu%C3%A9_poster.jpg","w":220,"h":299,"p":"April and the Extraordinary World"},
+  1514: {"u":"https://upload.wikimedia.org/wikipedia/en/7/74/Aquamarine_%28poster%29.jpg","w":250,"h":369,"p":"Aquamarine (film)"},
 });
