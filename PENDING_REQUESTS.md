@@ -1467,7 +1467,7 @@ PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/309) and [flags](ht
 
 Co-authored with ChatGPT.
 
-12/15/2026 (Claude catalog batch) — Added 46 titles from the backlog, nums 1553–1598.
+12/15/2026 (Claude catalog batch) — Added 45 titles from the backlog, spanning nums 1553–1598.
 
 - 1553 Breathe (2017), CSM 12+, 117 min, Bleecker Street. Poster unavailable.
 - 1554 Brian and Charles (2022), CSM 10+, 90 min, Focus Features. Poster unavailable.
@@ -1510,13 +1510,14 @@ Co-authored with ChatGPT.
 - 1591 DeBugged (2018), CSM 5+, 35 min, Wildlife Film. Poster unavailable.
 - 1592 DEEPSEA CHALLENGE 3D (2014), CSM 9+, 85 min, National Geographic. Poster unavailable.
 - 1593 Dilwale Dulhania Le Jayenge (1995), CSM 11+, 189 min, Yash Raj Films. Poster unavailable.
-- 1594 Dinosaur Train: Dinosaur Big City (2011), CSM 3+, 100 min, PBS Home Videos. Poster unavailable.
 - 1595 Dog Gone (2023) (2023), CSM 10+, 95 min, Netflix. Poster unavailable.
 - 1596 Dogtanian and the Three Muskehounds (2021), CSM 6+, 84 min, Viva Pictures. Poster unavailable.
 - 1597 Dot Conner: Webtective (2025), CSM 8+, 85 min, Huff Media Productions. Poster unavailable.
 - 1598 Dr. No (1962), CSM 11+, 111 min, MGM. Poster unavailable.
 
 Held for tokim25 (left unchecked in the queue):
+
+- **Dinosaur Train: Dinosaur Big City.** The 100-minute reviewed DVD includes four bonus episodes. PBS describes the movie as a one-hour broadcast. Hold pending the exact standalone runtime. [PBS release](https://www.pbs.org/about/about-pbs/blogs/news/dinosaur-train-heads-to-the-big-city-on-pbs-kids/)
 
 - **Bugs Bunny's Easter Funnies.** A compilation of separate Looney Tunes shorts rather than a standalone film or special, like the earlier Bedtime Stories hold. Hold for a decision on compilations.
 - **Bugs Bunny's Halloween Hijinx.** A compilation of separate Looney Tunes shorts rather than a standalone film or special. Hold for a decision on compilations.
@@ -1532,7 +1533,7 @@ Skipped and recorded in the queue: 44 titles that CSM rates above 12+ or that ar
 
 This batch screened backlog positions 101–200, Brats through Dr. No, after the 100 documented holds. It used 100 live Common Sense Media review pages. The first Wikipedia request returned HTTP 429, and the shared rate guard stopped there. On tokim25's instruction the batch ships without Wikipedia: every runtime comes from the CSM review, and so does every year. Where CSM's text names the original year (Dr. No, Darby O'Gill, Danny, Camp Cucamonga, Curious George 2), that year is used. No posters were added. A later run with Wikipedia access should backfill posters for 1553–1598 and confirm the years for Buffalo Kids, Children of Heaven, Dangal, Butterfly in the Sky, Conni and the Cat and Dads, where CSM's date may be a U.S. release rather than the original.
 
-The backlog has 941 unchecked candidates.
+The backlog has 942 unchecked candidates.
 
 PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/311) and [flags](https://github.com/tokim25/movie-app-repo/pull/312).
 
