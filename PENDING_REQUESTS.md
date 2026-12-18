@@ -1538,3 +1538,9 @@ The backlog has 942 unchecked candidates.
 PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/311) and [flags](https://github.com/tokim25/movie-app-repo/pull/312).
 
 Co-authored with Claude.
+
+12/17/2026 — Weekly run. Request sheet: nothing new since 8/24. CSM's new kids' list had one title not seen before: added Diary of a Wimpy Kid Christmas: The Getaway (2026, Disney+, PG, CSM 8+) as num 1599 and pinned it to the Christmas list. Runtime is 70 minutes from the Wikipedia infobox; CSM lists 90. Flags go in a separate PR. Monster High: New Ghoul at School and Holiday Ever After are still skipped from earlier weeks, and Flavia: Girl Detective and Hershey are still held.
+
+Poster backfill for the 12/15 backlog batch (1553–1598): Breathe, Brian and Charles and Bring the Soul have no usable infobox image, and their Wikipedia runtimes match CSM. A guessed page title for the BTS concert film returned HTTP 404 and tripped the shared rate guard, so the backfill stopped there and needs tokim25's approval to reset the guard. No posters were added.
+
+Co-authored with Claude.
