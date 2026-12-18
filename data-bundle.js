@@ -1658,6 +1658,11 @@ const MOVIE_POSTERS = Object.freeze({
   1512: {"u":"https://upload.wikimedia.org/wikipedia/en/2/29/Apollo_11_%282019_film%29.png","w":250,"h":370,"p":"Apollo 11 (2019 film)"},
   1513: {"u":"https://upload.wikimedia.org/wikipedia/en/7/74/Avril_et_le_Monde_Truqu%C3%A9_poster.jpg","w":220,"h":299,"p":"April and the Extraordinary World"},
   1514: {"u":"https://upload.wikimedia.org/wikipedia/en/7/74/Aquamarine_%28poster%29.jpg","w":250,"h":369,"p":"Aquamarine (film)"},
+  1553: {"u":"https://upload.wikimedia.org/wikipedia/en/3/38/BreathePoster2.jpg","w":220,"h":326,"p":"Breathe (2017 film)"},
+  1555: {"u":"https://upload.wikimedia.org/wikipedia/en/f/fa/Bring_the_Soul_The_Movie.jpg","w":245,"h":350,"p":"Bring the Soul: The Movie"},
+  1557: {"u":"https://upload.wikimedia.org/wikipedia/en/0/03/Buena_Vista_Social_Club_Adios.jpg","w":220,"h":326,"p":"Buena Vista Social Club: Adios"},
+  1567: {"u":"https://upload.wikimedia.org/wikipedia/en/6/6d/Casper_Meets_Wendy_-_official_poster.jpg","w":250,"h":403,"p":"Casper Meets Wendy"},
+  1582: {"u":"https://upload.wikimedia.org/wikipedia/en/4/48/Dance_With_Me2.jpg","w":199,"h":300,"p":"Dance with Me (1998 film)"},
 });
 // MOVIE_GUIDANCE: per-movie content guidance for "Check a worry" and the
 // Pre-Show card on Tonight's pick, keyed by movie `num` (as a string).

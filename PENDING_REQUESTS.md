@@ -1544,3 +1544,11 @@ Co-authored with Claude.
 Poster backfill for the 12/15 backlog batch (1553–1598): Breathe, Brian and Charles and Bring the Soul have no usable infobox image, and their Wikipedia runtimes match CSM. A guessed page title for the BTS concert film returned HTTP 404 and tripped the shared rate guard, so the backfill stopped there and needs tokim25's approval to reset the guard. No posters were added.
 
 Co-authored with Claude.
+
+12/18/2026 (Claude poster backfill) — With tokim25's OK, reset the rate guard and resumed the poster backfill for the 12/15 backlog batch. Added Wikipedia posters for Breathe (#1553), Bring the Soul: The Movie (#1555), Buena Vista Social Club: Adios (#1557), Casper Meets Wendy (#1567) and Dance with Me (#1582). Each image returned HTTP 200 with an image content type.
+
+Two Wikipedia changes were blocking posters. First, infobox image links now carry utm_* tracking parameters, which the enrichment tool rejected as query strings. The tool now strips those parameters, and a regression test covers it. Second, larger thumbnails are now served from thumb.wikimedia.org. The app's image policy allows only upload.wikimedia.org, so those posters are still skipped. The same page links the full-size original on upload.wikimedia.org, which a follow-up could use.
+
+Exact page titles came from Wikipedia's search API first, so no guessed title returned 404. Twelve films have no matching article. Camp Cucamonga, Cantinflas, Christmas Angel and Clifford matched a page whose infobox did not confirm the film, so they need review. Wikipedia returned HTTP 429 after about 30 article requests and the guard stopped the run; the remaining titles wait for the next window.
+
+Co-authored with Claude.
