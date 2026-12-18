@@ -1544,3 +1544,68 @@ Co-authored with Claude.
 Poster backfill for the 12/15 backlog batch (1553–1598): Breathe, Brian and Charles and Bring the Soul have no usable infobox image, and their Wikipedia runtimes match CSM. A guessed page title for the BTS concert film returned HTTP 404 and tripped the shared rate guard, so the backfill stopped there and needs tokim25's approval to reset the guard. No posters were added.
 
 Co-authored with Claude.
+
+2026-12-17 (Codex catalog batch) — Added 15 titles, nums 1600–1614.
+
+- 1600 Dragon Ball Super: Super Hero (2022), CSM 10+, 99 min, Crunchyroll. Poster verified.
+- 1601 Dragonkeeper (2024), CSM 9+, 98 min, Viva Pictures. Poster verified.
+- 1602 Dragons: Dawn of the Dragon Racers (2014), CSM 6+, 26 min, DreamWorks. Poster verified with TMDB fallback.
+- 1603 Dragons: Rescue Riders: Secrets of the Songwing (2020), CSM 5+, 46 min, Netflix. Poster verified with TMDB fallback.
+- 1604 DreamWorks Dragons: Gift of the Night Fury (2011), CSM 7+, 22 min, DreamWorks. Poster verified with TMDB fallback.
+- 1605 Eddie the Eagle (2016), CSM 12+, 105 min, 20th Century Fox. Poster verified with TMDB fallback.
+- 1606 Emily's First 100 Days of School (2007), CSM 3+, 36 min, New Video Group. Poster unavailable.
+- 1607 Emma (1996), CSM 10+, 120 min, Miramax. Poster verified.
+- 1608 Enola Holmes (2020), CSM 11+, 123 min, Netflix. Poster verified.
+- 1609 EPiC: Elvis Presley in Concert (2026), CSM 10+, 96 min, Neon. Poster unavailable.
+- 1610 Fairy Tale: A True Story (1997), CSM 6+, 98 min, Paramount Pictures. Poster verified.
+- 1611 Falling for Christmas (2022), CSM 10+, 95 min, Netflix. Poster verified.
+- 1612 Far from the Tree (2018), CSM 10+, 93 min, Sundance Selects. Poster unavailable.
+- 1613 Fearless (2020), CSM 8+, 89 min, Netflix. Poster verified.
+- 1614 Fed Up (2014), CSM 10+, 92 min, RADiUS-TWC. Poster verified.
+
+- **Dungeons & Dragons: Honor Among Thieves.** CSM 12+, with violence scored 4. This game adaptation includes frequent life-or-death fights, a wizard killing people with magic, the poisoning death of a parent in flashbacks, and serious injury to a lead character. Hold for the family audience decision.
+- **Elf Pets: A Fox Cub's Tale.** The CSM review identifies the 2019 Christmas special, age 4+, and a 28-minute runtime. The romance category is absent from both the structured score fields and the visible content grid.
+- **Eloise's Rawther Unusual Halloween.** CSM verifies the 45-minute animated special and its September 2008 DVD. The year of the original television release still needs a reliable source.
+- **Ender's Game.** CSM age 12+. An academy trains children for combat. Two fights severely injure boys and leave their survival uncertain, and the movie depicts the destruction of a planet and mass killing of its inhabitants. Hold for family-audience review.
+- **F1: The Movie.** CSM 12+ with language at 4 and both sex and drinking at 3. The review describes frequent strong profanity, implied sex, drinking and smoking, and a crash followed by visible burns and rehabilitation. Hold the PG-13 film for family audience judgment.
+- **Family Pack.** CSM 12+ with violence at 4. The fantasy adventure includes bloody aftermath from executions, wolf attacks, stabbings, people tied to a pyre and the death of a young character. Hold for family audience judgment.
+- **Fantastic Beasts: The Secrets of Dumbledore.** CSM 12+ with violence at 4. The film shows a wizard killing a baby animal with a knife, deadly torture curses and frightening prison creatures that kill people. Hold for family audience judgment. Its direct predecessor is The Crimes of Grindelwald (#862).
+- **Drag Me to Hell.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/drag-me-to-hell
+- **Dragon: The Bruce Lee Story.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/dragon-the-bruce-lee-story
+- **Dumplin'.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/dumplin
+- **Dune: Part Two.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/dune-part-two
+- **Dunkirk.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/dunkirk
+- **Eat Drink Man Woman.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/eat-drink-man-woman
+- **Edward Scissorhands.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/edward-scissorhands
+- **Eighth Grade.** R or NC-17 rating. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/eighth-grade
+- **Eleanor the Great.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/eleanor-the-great
+- **Elizabeth Blue.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/elizabeth-blue
+- **Elton John: Never Too Late.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/elton-john-never-too-late
+- **Emperor.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/emperor-0
+- **Empire Waist.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/empire-waist
+- **Enys Men.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/enys-men
+- **Europa Europa.** R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/europa-europa
+- **Eurovision Song Contest: The Story of Fire Saga.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/eurovision-song-contest-the-story-of-fire-saga
+- **Every Body.** R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/every-body
+- **Everybody's Talking About Jamie.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/everybodys-talking-about-jamie
+- **Exit 8.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/exit-8
+- **Explorer.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/explorer
+- **Fair Play.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/fair-play
+- **Fateless.** R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/fateless
+- **Father of the Bride.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/father-of-the-bride-0
+
+The backlog has 904 unchecked candidates.
+
+This batch reviewed backlog positions 111–155. It used 45 live Common Sense Media review pages and reused 0 saved reviews.
+
+The guarded screen covered 48 Common Sense Media reviews without a stop. This batch records decisions for the first 45 entries. Three further reviews are saved so the next batch can resume at Feel the Beat.
+
+Eight Wikimedia posters and four TMDB posters returned verified image responses with measured dimensions. The four TMDB posters were checked against the exact title and release year, and the image itself was inspected. Three titles use the app's poster placeholder.
+
+The catalog uses the 2016 U.S. theatrical release of Eddie the Eagle documented by the Common Sense Media review and TMDB. Wikipedia records an earlier festival showing. The runtime stays with the reviewed CSM edition. [TMDB film page](https://www.themoviedb.org/movie/319888-eddie-the-eagle)
+
+The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 327 Playwright tests all passed locally. The flags dry run and apply completed. The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 327 Playwright tests all passed locally.
+
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/316) and [flags](https://github.com/tokim25/movie-app-repo/pull/317).
+
+Co-authored with ChatGPT.
