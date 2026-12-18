@@ -8723,7 +8723,22 @@
   "dogtanian-and-the-three-muskehounds",
   "dot-conner-webtective",
   "dr-no",
-  "diary-of-a-wimpy-kid-christmas-the-getaway"
+  "diary-of-a-wimpy-kid-christmas-the-getaway",
+  "dragon-ball-super-super-hero",
+  "dragonkeeper",
+  "dragons-dawn-of-the-dragon-racers",
+  "dragons-rescue-riders-secrets-of-the-songwing",
+  "dreamworks-dragons-gift-of-the-night-fury",
+  "eddie-the-eagle",
+  "emilys-first-100-days-of-school",
+  "emma",
+  "enola-holmes",
+  "epic-elvis-presley-in-concert",
+  "fairy-tale-a-true-story",
+  "falling-for-christmas",
+  "far-from-the-tree",
+  "fearless",
+  "fed-up"
  ],
  "skipped": [
   {
@@ -9781,6 +9796,98 @@
   {
    "slug": "classic-caballeros-collection-saludos-amigos-and-the-three-caballeros",
    "reason": "Home-video pairing of Saludos Amigos (#257) and The Three Caballeros (#258), both already in the catalog."
+  },
+  {
+   "slug": "drag-me-to-hell",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/drag-me-to-hell"
+  },
+  {
+   "slug": "dragon-the-bruce-lee-story",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/dragon-the-bruce-lee-story"
+  },
+  {
+   "slug": "dumplin",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/dumplin"
+  },
+  {
+   "slug": "dune-part-two",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/dune-part-two"
+  },
+  {
+   "slug": "dunkirk",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/dunkirk"
+  },
+  {
+   "slug": "eat-drink-man-woman",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/eat-drink-man-woman"
+  },
+  {
+   "slug": "edward-scissorhands",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/edward-scissorhands"
+  },
+  {
+   "slug": "eighth-grade",
+   "reason": "R or NC-17 rating. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/eighth-grade"
+  },
+  {
+   "slug": "eleanor-the-great",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/eleanor-the-great"
+  },
+  {
+   "slug": "elizabeth-blue",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/elizabeth-blue"
+  },
+  {
+   "slug": "elton-john-never-too-late",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/elton-john-never-too-late"
+  },
+  {
+   "slug": "emperor-0",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/emperor-0"
+  },
+  {
+   "slug": "empire-waist",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/empire-waist"
+  },
+  {
+   "slug": "enys-men",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/enys-men"
+  },
+  {
+   "slug": "europa-europa",
+   "reason": "R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/europa-europa"
+  },
+  {
+   "slug": "eurovision-song-contest-the-story-of-fire-saga",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/eurovision-song-contest-the-story-of-fire-saga"
+  },
+  {
+   "slug": "every-body",
+   "reason": "R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/every-body"
+  },
+  {
+   "slug": "everybodys-talking-about-jamie",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/everybodys-talking-about-jamie"
+  },
+  {
+   "slug": "exit-8",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/exit-8"
+  },
+  {
+   "slug": "explorer",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/explorer"
+  },
+  {
+   "slug": "fair-play",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/fair-play"
+  },
+  {
+   "slug": "fateless",
+   "reason": "R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/fateless"
+  },
+  {
+   "slug": "father-of-the-bride-0",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/father-of-the-bride-0"
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",
