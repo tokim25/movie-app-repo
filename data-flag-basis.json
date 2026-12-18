@@ -6492,5 +6492,201 @@
    "on": "2026-12-17"
   },
   "rule": 1
+ },
+ "1600": {
+  "csm": {
+   "age": 10,
+   "v": 3,
+   "s": 2,
+   "l": 2,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-17"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1601": {
+  "csm": {
+   "age": 9,
+   "v": 4,
+   "s": 0,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-17"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1602": {
+  "csm": {
+   "age": 6,
+   "v": 3,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-17"
+  },
+  "rule": 1
+ },
+ "1603": {
+  "csm": {
+   "age": 5,
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-17"
+  },
+  "rule": 1
+ },
+ "1604": {
+  "csm": {
+   "age": 7,
+   "v": 1,
+   "s": 1,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-17"
+  },
+  "rule": 1
+ },
+ "1605": {
+  "csm": {
+   "age": 12,
+   "v": 1,
+   "s": 3,
+   "l": 3,
+   "d": 3,
+   "src": "page",
+   "on": "2026-12-17"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1606": {
+  "csm": {
+   "age": 3,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-17"
+  },
+  "rule": 1
+ },
+ "1607": {
+  "csm": {
+   "age": 10,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-17"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1608": {
+  "csm": {
+   "age": 11,
+   "v": 3,
+   "s": 1,
+   "l": 1,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-17"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1609": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 2,
+   "l": 2,
+   "d": 3,
+   "src": "page",
+   "on": "2026-12-17"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1610": {
+  "csm": {
+   "age": 6,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-17"
+  },
+  "rule": 1
+ },
+ "1611": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 1,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-17"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1612": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 2,
+   "l": 1,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-17"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1613": {
+  "csm": {
+   "age": 8,
+   "v": 3,
+   "s": 0,
+   "l": 2,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-17"
+  },
+  "rule": 1,
+  "adj": {
+   "romance": {
+    "kind": "depicted",
+    "quote": "Reid and Melanie go on a date, and he touches her hand",
+    "why": "CSM describes the date and romantic hand contact as visible in the final scene."
+   }
+  }
+ },
+ "1614": {
+  "csm": {
+   "age": 10,
+   "v": 0,
+   "s": 0,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-17"
+  },
+  "rule": 1,
+  "held": true
  }
 }
