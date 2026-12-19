@@ -232,4 +232,5 @@ const MOVIE_PREREQUISITES = Object.freeze({
   1521: 1520, // Back to the Future Part III (1990) <- Back to the Future Part II (1989)
   1557: 1316, // Buena Vista Social Club: Adios (2017) <- Buena Vista Social Club (1999)
   1580: 967, // Curious George 2: Follow That Monkey! (2009) <- Curious George (2006)
+  1604: 14, // DreamWorks Dragons: Gift of the Night Fury (2011) <- How to Train Your Dragon (2010)
 });
