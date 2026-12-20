@@ -1617,3 +1617,53 @@ Two Wikipedia changes were blocking posters. First, infobox image links now carr
 Exact page titles came from Wikipedia's search API first, so no guessed title returned 404. Twelve films have no matching article. Camp Cucamonga, Cantinflas, Christmas Angel and Clifford matched a page whose infobox did not confirm the film, so they need review. Wikipedia returned HTTP 429 after about 30 article requests and the guard stopped the run; the remaining titles wait for the next window.
 
 Co-authored with Claude.
+
+2026-12-19 (Codex catalog batch) — Added 15 titles, nums 1615–1629.
+
+- 1615 Feel the Beat (2020), CSM 10+, 107 min, Netflix. Poster unavailable.
+- 1616 Finding You (2021), CSM 10+, 115 min, Roadside Attractions. Poster unavailable.
+- 1617 Fireball: Visitors from Darker Worlds (2020), CSM 10+, 97 min, Apple Original Films. Poster unavailable.
+- 1618 Firedrake the Silver Dragon (2021), CSM 8+, 93 min, Netflix. Poster unavailable.
+- 1619 First Position (2012), CSM 9+, 94 min, Sundance Selects. Poster unavailable.
+- 1620 F(l)ag Football (2017), CSM 11+, 94 min, Greenleaf Productions. Poster unavailable.
+- 1621 Flicka 2 (2010), CSM 8+, 95 min, 20th Century Fox. Poster unavailable.
+- 1622 Food Evolution (2017), CSM 10+, 92 min, Abramorama. Poster unavailable.
+- 1623 Forbidden Planet (1956), CSM 6+, 98 min, Warner Bros.. Poster unavailable.
+- 1624 Forever Strong (2008), CSM 11+, 112 min, Crane. Poster unavailable.
+- 1625 Frankenstein (1931), CSM 10+, 71 min, Universal Pictures. Poster unavailable.
+- 1626 Fred 3: Camp Fred (2012), CSM 10+, 80 min, Lionsgate. Poster unavailable.
+- 1627 Frozen: The Hit Broadway Musical (2025), CSM 5+, 111 min, Disney. Poster unavailable.
+- 1628 Frybread Face and Me (2023), CSM 10+, 83 min, Netflix. Poster unavailable.
+- 1629 Full Out (2015), CSM 8+, 90 min, Netflix. Poster unavailable.
+
+- **Ferris Bueller's Day Off.** CSM 12+, with language scored 4. Frequent strong profanity accompanies sexual references, scenes of dangerous driving and a dog that appears to die after being poisoned. A passing line refers to suicidal thoughts. Hold for family audience judgment.
+- **Fly Me to the Moon (2024).** The CSM 12+ Apollo 11 romantic comedy includes strong profanity, frequent cigarette smoking and drinking, and references and flashbacks to the fatal Apollo 1 fire. Hold for owner review of the combined content.
+- **Food Chains.** The saved Common Sense Media review verifies the 2014 release and 83-minute runtime but names no production studio or distributor. Hold for a reliable studio credit.
+- **Forgiveness Girl.** CSM 9+, violence score 4. The story shows the immediate aftermath of a teen suicide attempt following cyberbullying, including her collapse and hospitalization. Repeated disability-related bullying and the limited portrayal of recovery also warrant a family-audience decision.
+- **From Mao to Mozart: Isaac Stern in China.** The saved review confirms the documentary and an 84-minute runtime, but only dates the visit it documents (1979) and a later 2001 release. Its original film release year needs independent verification.
+- **From Russia with Love.** CSM 12+, violence 4 and sexual content 3. The review lists strangling, gun battles and fistfights, plus frequent sexual innuendo. Hold for family audience judgment. If approved later, the direct predecessor is Dr. No (#1598).
+- **Five Feet Apart.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/five-feet-apart
+- **Food, Inc..** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/food-inc
+- **Footloose (1984).** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/footloose-1984
+- **For Your Eyes Only.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/for-your-eyes-only
+- **Ford v Ferrari.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/ford-v-ferrari
+- **Forks Over Knives.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/forks-over-knives
+- **Forrest Gump.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/forrest-gump
+- **Four Letters of Love.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/four-letters-of-love
+- **Frankenstein.** R or NC-17 rating. CSM 16+. Source: https://www.commonsensemedia.org/movie-reviews/frankenstein-0
+- **Free Guy.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/free-guy
+- **Freedom Writers.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/freedom-writers
+
+The backlog has 878 unchecked candidates.
+
+This batch reviewed backlog positions 118–149. It used 0 live Common Sense Media review pages and reused 32 saved reviews.
+
+The earlier screening saved 37 live Common Sense Media reviews and reused three existing reviews across positions 118–157. This run made no new Common Sense Media requests and used the 32 saved reviews through the final selected title, Full Out.
+
+The guarded artwork pass made one Wikipedia page request and one Wikimedia image request. The Feel the Beat image returned HTTP 429. The shared source guard stopped live movie-source requests, including TMDB. No cached poster verification matched this batch, so all 15 use the app's placeholders.
+
+The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 327 Playwright tests all passed locally. The flags dry run and apply completed. The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 327 Playwright tests all passed locally. 1 Playwright test(s) passed on retry.
+
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/319) and [flags](https://github.com/tokim25/movie-app-repo/pull/320).
+
+Co-authored with ChatGPT.
