@@ -73,6 +73,8 @@ export function extractWikipediaFilm(html, url, nomination) {
   if (image) {
     const src = attribute(image, 'src');
     const candidate = src ? new URL(src, wikiOrigin) : null;
+    // Wikipedia appends utm_* tracking parameters to image links; they are not part of the file URL.
+    for (const key of [...(candidate?.searchParams.keys() ?? [])]) if (key.startsWith('utm_')) candidate.searchParams.delete(key);
     const w = Number(attribute(image, 'width'));
     const h = Number(attribute(image, 'height'));
     if (candidate?.origin === imageOrigin && !candidate.search && !candidate.hash && !candidate.username && !candidate.password &&
