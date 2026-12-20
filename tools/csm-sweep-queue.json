@@ -8738,7 +8738,22 @@
   "falling-for-christmas",
   "far-from-the-tree",
   "fearless",
-  "fed-up"
+  "fed-up",
+  "feel-the-beat",
+  "finding-you",
+  "fireball-visitors-from-darker-worlds",
+  "firedrake-the-silver-dragon",
+  "first-position",
+  "flag-football",
+  "flicka-2",
+  "food-evolution",
+  "forbidden-planet",
+  "forever-strong",
+  "frankenstein",
+  "fred-3-camp-fred",
+  "frozen-the-hit-broadway-musical",
+  "frybread-face-and-me",
+  "full-out"
  ],
  "skipped": [
   {
@@ -9888,6 +9903,50 @@
   {
    "slug": "father-of-the-bride-0",
    "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/father-of-the-bride-0"
+  },
+  {
+   "slug": "five-feet-apart",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/five-feet-apart"
+  },
+  {
+   "slug": "food-inc",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/food-inc"
+  },
+  {
+   "slug": "footloose-1984",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/footloose-1984"
+  },
+  {
+   "slug": "for-your-eyes-only",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/for-your-eyes-only"
+  },
+  {
+   "slug": "ford-v-ferrari",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/ford-v-ferrari"
+  },
+  {
+   "slug": "forks-over-knives",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/forks-over-knives"
+  },
+  {
+   "slug": "forrest-gump",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/forrest-gump"
+  },
+  {
+   "slug": "four-letters-of-love",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/four-letters-of-love"
+  },
+  {
+   "slug": "frankenstein-0",
+   "reason": "R or NC-17 rating. CSM 16+. Source: https://www.commonsensemedia.org/movie-reviews/frankenstein-0"
+  },
+  {
+   "slug": "free-guy",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/free-guy"
+  },
+  {
+   "slug": "freedom-writers",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/freedom-writers"
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",
