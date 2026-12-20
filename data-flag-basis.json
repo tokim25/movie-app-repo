@@ -6688,5 +6688,201 @@
   },
   "rule": 1,
   "held": true
+ },
+ "1615": {
+  "csm": {
+   "age": 10,
+   "v": 1,
+   "s": 1,
+   "l": 3,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-17"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1616": {
+  "csm": {
+   "age": 10,
+   "v": 1,
+   "s": 2,
+   "l": 2,
+   "d": 3,
+   "src": "page",
+   "on": "2026-12-17"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1617": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 0,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-18"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1618": {
+  "csm": {
+   "age": 8,
+   "v": 3,
+   "s": 0,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-18"
+  },
+  "rule": 1
+ },
+ "1619": {
+  "csm": {
+   "age": 9,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-18"
+  },
+  "rule": 1
+ },
+ "1620": {
+  "csm": {
+   "age": 11,
+   "v": 1,
+   "s": 2,
+   "l": 4,
+   "d": 2,
+   "src": "page",
+   "on": "2026-12-18"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1621": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 1,
+   "l": 1,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-18"
+  },
+  "rule": 1
+ },
+ "1622": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 0,
+   "l": 1,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-18"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1623": {
+  "csm": {
+   "age": 6,
+   "v": 1,
+   "s": 1,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-18"
+  },
+  "rule": 1
+ },
+ "1624": {
+  "csm": {
+   "age": 11,
+   "v": 2,
+   "s": 1,
+   "l": 1,
+   "d": 3,
+   "src": "page",
+   "on": "2026-12-18"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1625": {
+  "csm": {
+   "age": 10,
+   "v": 3,
+   "s": 1,
+   "l": 0,
+   "d": 2,
+   "src": "page",
+   "on": "2026-12-18"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1626": {
+  "csm": {
+   "age": 10,
+   "v": 1,
+   "s": 1,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-18"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1627": {
+  "csm": {
+   "age": 5,
+   "v": 2,
+   "s": 1,
+   "l": 1,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-18"
+  },
+  "rule": 1
+ },
+ "1628": {
+  "csm": {
+   "age": 10,
+   "v": 1,
+   "s": 0,
+   "l": 3,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-18"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1629": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-18"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "A car crash involving Ariana and her mother leaves Ariana with multiple broken bones and other serious injuries.",
+    "why": "The review describes the serious car crash involving Ariana and her mother and the major injuries that drive Ariana's physical recovery."
+   }
+  }
  }
 }
