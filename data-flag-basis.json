@@ -6884,5 +6884,200 @@
     "why": "The review describes the serious car crash involving Ariana and her mother and the major injuries that drive Ariana's physical recovery."
    }
   }
+ },
+ "1630": {
+  "csm": {
+   "age": 10,
+   "v": 0,
+   "s": 2,
+   "l": 1,
+   "d": 2,
+   "src": "page",
+   "on": "2026-12-18"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1631": {
+  "csm": {
+   "age": 5,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-18"
+  },
+  "rule": 1
+ },
+ "1632": {
+  "csm": {
+   "age": 8,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-18"
+  },
+  "rule": 1
+ },
+ "1633": {
+  "csm": {
+   "age": 10,
+   "v": 3,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-18"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1634": {
+  "csm": {
+   "age": 6,
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-20"
+  },
+  "rule": 1
+ },
+ "1635": {
+  "csm": {
+   "age": 10,
+   "v": 3,
+   "s": 3,
+   "l": 3,
+   "d": 2,
+   "src": "page",
+   "on": "2026-12-20"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1636": {
+  "csm": {
+   "age": 10,
+   "v": 1,
+   "s": 2,
+   "l": 0,
+   "d": 2,
+   "src": "page",
+   "on": "2026-12-20"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1637": {
+  "csm": {
+   "age": 8,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-20"
+  },
+  "rule": 1,
+  "adj": {
+   "language": {
+    "kind": "depicted",
+    "quote": "The campers occasionally say “pissed” or “idiot.”",
+    "why": "The saved review specifically reports these words spoken by the campers even though the structured language score is zero."
+   }
+  }
+ },
+ "1638": {
+  "csm": {
+   "age": 10,
+   "v": 0,
+   "s": 1,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-20"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1639": {
+  "csm": {
+   "age": 10,
+   "v": 3,
+   "s": 0,
+   "l": 3,
+   "d": 3,
+   "src": "page",
+   "on": "2026-12-20"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1640": {
+  "csm": {
+   "age": 10,
+   "v": 3,
+   "s": 1,
+   "l": 2,
+   "d": 3,
+   "src": "page",
+   "on": "2026-12-20"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1641": {
+  "csm": {
+   "age": 6,
+   "v": 3,
+   "s": 1,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-20"
+  },
+  "rule": 1
+ },
+ "1642": {
+  "csm": {
+   "age": 5,
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-20"
+  },
+  "rule": 1
+ },
+ "1643": {
+  "csm": {
+   "age": 12,
+   "v": 1,
+   "s": 0,
+   "l": 3,
+   "d": 2,
+   "src": "page",
+   "on": "2026-12-20"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1644": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 1,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-20"
+  },
+  "rule": 1
  }
 }
