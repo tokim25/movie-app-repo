@@ -1495,4 +1495,6 @@ const MOVIE_POSTERS = Object.freeze({
   1611: {"u":"https://upload.wikimedia.org/wikipedia/en/3/35/Falling_for_Christmas_poster.png","w":260,"h":385,"p":"Falling for Christmas"},
   1613: {"u":"https://upload.wikimedia.org/wikipedia/en/a/ad/Fearless_%282020_film%29.jpg","w":252,"h":395,"p":"Fearless (2020 film)"},
   1614: {"u":"https://upload.wikimedia.org/wikipedia/en/3/3c/Fed_Up_poster.jpg","w":255,"h":378,"p":"Fed Up (film)"},
+  1630: {"u":"https://upload.wikimedia.org/wikipedia/en/8/88/FunnyGirlPoster.jpg","w":220,"h":341,"p":"Funny Girl (film)"},
+  1635: {"u":"https://upload.wikimedia.org/wikipedia/en/d/d1/Ghostbusters_-_Afterlife_official_theatrical_poster.jpg","w":258,"h":392,"p":"Ghostbusters: Afterlife"},
 });

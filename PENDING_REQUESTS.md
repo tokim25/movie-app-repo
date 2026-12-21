@@ -1667,3 +1667,59 @@ The catalog bundle build, data version stamp, catalog validator, guidance valida
 PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/319) and [flags](https://github.com/tokim25/movie-app-repo/pull/320).
 
 Co-authored with ChatGPT.
+
+2026-12-20 (Codex catalog batch) — Added 15 titles, nums 1630–1644.
+
+- 1630 Funny Girl (1968), CSM 10+, 149 min, Sony Pictures. Poster verified.
+- 1631 Garrett's Gift (2007), CSM 5+, 20 min, Sweet Blackberry. Poster unavailable.
+- 1632 Getting to the Nutcracker (2014), CSM 8+, 98 min, Confiscated Film. Poster unavailable.
+- 1633 Ghost Elephants (2026), CSM 10+, 98 min, National Geographic. Poster unavailable.
+- 1634 Ghost of the Mountains (2017), CSM 6+, 78 min, Disney. Poster unavailable.
+- 1635 Ghostbusters: Afterlife (2021), CSM 10+, 124 min, Sony Pictures. Poster verified.
+- 1636 Ghosts of Christmas Past (2021), CSM 10+, 87 min, Lifetime. Poster unavailable.
+- 1637 Girls Rock! (2008), CSM 8+, 90 min, Shadow Distribution. Poster unavailable.
+- 1638 Glee: The 3D Concert Movie (2011), CSM 10+, 84 min, 20th Century Fox. Poster unavailable.
+- 1639 Glory Road (2006), CSM 10+, 106 min, Disney. Poster unavailable.
+- 1640 Goodbye Christopher Robin (2017), CSM 10+, 107 min, Fox Searchlight Pictures. Poster unavailable.
+- 1641 Grand Prix of Europe (2025), CSM 6+, 98 min, Viva Pictures. Poster unavailable.
+- 1642 Great Bear Rainforest: Land of the Spirit Bear (2019), CSM 5+, 42 min, MacGillivray Freeman. Poster unavailable.
+- 1643 Greater (2016), CSM 12+, 130 min, Hammond Entertainment. Poster unavailable.
+- 1644 Guardians of the Galapagos (2025), CSM 8+, 73 min, Disney. Poster unavailable.
+
+- **Gender Revolution.** CSM 12+. The documentary includes frank discussion of reproductive biology, brief genital surgery footage with visible fluids, accounts of hate-crime victimization and discussion of suicide. These specific scenes and discussions warrant a family audience decision.
+- **Gentleman's Agreement.** CSM 12+, language 4 and drugs 4. The film depicts antisemitism using explicit antisemitic and racist slurs, includes a child crying after being targeted, and has frequent adult smoking and drinking. Hold for family audience judgment.
+- **Get Smart.** CSM 12+ and PG-13. The 2008 film has gunfire with sudden deaths, sustained weapon and explosion peril, strong swearing and sexual jokes. Hold this borderline spy comedy for family audience judgment.
+- **Godzilla Minus One.** CSM 11+ and PG-13, with violence scored 4. A monster bites people in half, and its atomic blast devastates a city. The review also describes bloody injuries and bodies. Hold for family audience judgment.
+- **Goodnight Moon and Other Sleepytime Tales.** The Common Sense Media review verifies a 26-minute HBO bedtime special for ages 2 and up. Its release field lists January 1, 2000 as a theatrical date and March 15, 2005 for the later home edition. The original HBO broadcast year needs confirmation before assigning the catalog year.
+- **Grease.** CSM 11+, with sexual content scored 4. A teen forces kisses on his girlfriend until she pushes him away, and the story treats this and other harassment as normal. It also includes a pregnancy scare, sexual jokes and swearing, frequent smoking, and teens drinking while driving. Hold for family audience judgment.
+- **Groundhog Day.** CSM 11+. The repeated day includes multiple depicted attempts at suicide and the death of an unhoused man whom Phil cannot save. Sexual jokes, seduction tactics and drunk driving add to the intensity. Hold for family audience judgment.
+- **Gary.** CSM 13+, above the batch's eligibility cap. The saved review identifies this as the Gary Coleman documentary.
+- **Ghosted.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/ghosted
+- **Girl in Progress.** CSM age above 12. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/girl-in-progress
+- **Gladiator (2000).** The Common Sense Media review identifies the 2000 film as rated R and recommends it for ages 16 and up. Source: https://www.commonsensemedia.org/movie-reviews/gladiator
+- **Going in Style.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/going-in-style
+- **GoldenEye.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/goldeneye
+- **Goldfish.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/goldfish
+- **Good Boy (2025).** The Common Sense Media review for this 2025 film recommends it for ages 14 and up. Source: https://www.commonsensemedia.org/movie-reviews/good-boy-0
+- **Good Will Hunting.** R or NC-17 rating. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/good-will-hunting
+- **Grand Theft Hamlet.** R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/grand-theft-hamlet
+- **Green Book.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/green-book
+- **Ground Control.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/ground-control
+
+The backlog has 851 unchecked candidates.
+
+This batch reviewed backlog positions 124–157. It used 26 live Common Sense Media review pages and reused 8 saved reviews.
+
+The guarded Common Sense Media screen reviewed 42 positions using 34 live requests and eight saved reviews. Decisions through Guardians of the Galapagos are included in this batch. The remaining eight reviews are saved for the next run.
+
+The artwork pass made three Wikipedia page requests and three Wikimedia image requests. The posters for Funny Girl and Ghostbusters: Afterlife returned HTTP 200 with image data and were measured. The Glee concert poster returned HTTP 429. The shared source guard stopped live movie research before any TMDB requests. Thirteen films use the in-app poster placeholder.
+
+The Ghostbusters: Afterlife article confirms it continues the original film series after Ghostbusters II (#903). The catalog uses the matching Wikipedia infobox runtimes for Funny Girl (149 minutes) and Glee: The 3D Concert Movie (84 minutes). The saved Common Sense Media reviews list 165 and 90 minutes respectively. Ghost Elephants uses the 2026 Disney+ release date recorded by the saved review.
+
+Sources for those three Wikipedia records: [Ghostbusters: Afterlife](https://en.wikipedia.org/wiki/Ghostbusters:_Afterlife), [Funny Girl](https://en.wikipedia.org/wiki/Funny_Girl_(film)), and [Glee: The 3D Concert Movie](https://en.wikipedia.org/wiki/Glee:_The_3D_Concert_Movie).
+
+The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 327 Playwright tests all passed locally. The flags dry run and apply completed. The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 327 Playwright tests all passed locally. 1 Playwright test(s) passed on retry.
+
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/321) and [flags](https://github.com/tokim25/movie-app-repo/pull/322).
+
+Co-authored with ChatGPT.
