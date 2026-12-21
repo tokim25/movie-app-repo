@@ -8753,7 +8753,22 @@
   "fred-3-camp-fred",
   "frozen-the-hit-broadway-musical",
   "frybread-face-and-me",
-  "full-out"
+  "full-out",
+  "funny-girl",
+  "garretts-gift",
+  "getting-to-the-nutcracker",
+  "ghost-elephants",
+  "ghost-of-the-mountains",
+  "ghostbusters-afterlife",
+  "ghosts-of-christmas-past",
+  "girls-rock",
+  "glee-the-3d-concert-movie",
+  "glory-road",
+  "goodbye-christopher-robin",
+  "grand-prix-of-europe",
+  "great-bear-rainforest-land-of-the-spirit-bear",
+  "greater",
+  "guardians-of-the-galapagos"
  ],
  "skipped": [
   {
@@ -9947,6 +9962,54 @@
   {
    "slug": "freedom-writers",
    "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/freedom-writers"
+  },
+  {
+   "slug": "gary",
+   "reason": "CSM 13+, above the batch's eligibility cap. The saved review identifies this as the Gary Coleman documentary."
+  },
+  {
+   "slug": "ghosted",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/ghosted"
+  },
+  {
+   "slug": "girl-in-progress",
+   "reason": "CSM age above 12. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/girl-in-progress"
+  },
+  {
+   "slug": "gladiator",
+   "reason": "The Common Sense Media review identifies the 2000 film as rated R and recommends it for ages 16 and up. Source: https://www.commonsensemedia.org/movie-reviews/gladiator"
+  },
+  {
+   "slug": "going-in-style",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/going-in-style"
+  },
+  {
+   "slug": "goldeneye",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/goldeneye"
+  },
+  {
+   "slug": "goldfish",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/goldfish"
+  },
+  {
+   "slug": "good-boy-0",
+   "reason": "The Common Sense Media review for this 2025 film recommends it for ages 14 and up. Source: https://www.commonsensemedia.org/movie-reviews/good-boy-0"
+  },
+  {
+   "slug": "good-will-hunting",
+   "reason": "R or NC-17 rating. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/good-will-hunting"
+  },
+  {
+   "slug": "grand-theft-hamlet",
+   "reason": "R or NC-17 rating. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/grand-theft-hamlet"
+  },
+  {
+   "slug": "green-book",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/green-book"
+  },
+  {
+   "slug": "ground-control",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/ground-control"
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",
