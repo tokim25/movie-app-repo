@@ -1677,6 +1677,11 @@ const MOVIE_POSTERS = Object.freeze({
   1614: {"u":"https://upload.wikimedia.org/wikipedia/en/3/3c/Fed_Up_poster.jpg","w":255,"h":378,"p":"Fed Up (film)"},
   1630: {"u":"https://upload.wikimedia.org/wikipedia/en/8/88/FunnyGirlPoster.jpg","w":220,"h":341,"p":"Funny Girl (film)"},
   1635: {"u":"https://upload.wikimedia.org/wikipedia/en/d/d1/Ghostbusters_-_Afterlife_official_theatrical_poster.jpg","w":258,"h":392,"p":"Ghostbusters: Afterlife"},
+  1554: {"u":"https://upload.wikimedia.org/wikipedia/en/4/49/Brian_and_Charles.jpg","w":259,"h":384,"p":"Brian and Charles"},
+  1558: {"u":"https://upload.wikimedia.org/wikipedia/en/4/4c/Buffalo_Kids.jpg","w":263,"h":378,"p":"Buffalo Kids"},
+  1559: {"u":"https://upload.wikimedia.org/wikipedia/en/5/5d/Butterfly_in_the_sky.jpg","w":259,"h":384,"p":"Butterfly in the Sky"},
+  1562: {"u":"https://upload.wikimedia.org/wikipedia/en/5/5f/Camp_Hideout_Key_Art.jpg","w":262,"h":380,"p":"Camp Hideout"},
+  1564: {"u":"https://upload.wikimedia.org/wikipedia/en/7/7e/Canvas_%282020_film%29.jpg","w":316,"h":316,"p":"Canvas (2020 film)"},
 });
 // MOVIE_GUIDANCE: per-movie content guidance for "Check a worry" and the
 // Pre-Show card on Tonight's pick, keyed by movie `num` (as a string).
