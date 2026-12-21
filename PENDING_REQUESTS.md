@@ -1723,3 +1723,9 @@ The catalog bundle build, data version stamp, catalog validator, guidance valida
 PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/321) and [flags](https://github.com/tokim25/movie-app-repo/pull/322).
 
 Co-authored with ChatGPT.
+
+12/21/2026 (Claude poster backfill) — Using the full-size poster fallback from #323, re-parsed the 12/15 batch's cached Wikipedia articles and checked the new posters one image request at a time. Added posters for Brian and Charles (#1554), Buffalo Kids (#1558), Butterfly in the Sky (#1559), Camp Hideout (#1562) and Canvas (#1564). Each returned HTTP 200 with an image content type. Wikimedia returned HTTP 429 on the sixth image check, Capture the Flag, and the guard stopped the run. Eleven parsed posters are still waiting for their image check: Capture the Flag, Cats, Cave of Forgotten Dreams, Children of Heaven, Ciao Alberto, Contact, Curious George 2, Dads, Dangal, Darby O'Gill and Dave. Seven titles have not been fetched yet.
+
+Wikipedia gives Buffalo Kids as 2024 and Butterfly in the Sky as 2022. The catalog uses CSM's U.S. dates, 2026 and 2024, and is unchanged here.
+
+Co-authored with Claude.
