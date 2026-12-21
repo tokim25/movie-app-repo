@@ -71,16 +71,20 @@ export function extractWikipediaFilm(html, url, nomination) {
   const imageRow = [...box.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].find(match => attribute(match[0].slice(0, match[0].indexOf('>') + 1), 'class').split(/\s+/).includes('infobox-image'));
   const image = imageRow?.[1].match(/<img\b[^>]*>/i)?.[0];
   if (image) {
-    const src = attribute(image, 'src');
-    const candidate = src ? new URL(src, wikiOrigin) : null;
-    // Wikipedia appends utm_* tracking parameters to image links; they are not part of the file URL.
-    for (const key of [...(candidate?.searchParams.keys() ?? [])]) if (key.startsWith('utm_')) candidate.searchParams.delete(key);
-    const w = Number(attribute(image, 'width'));
-    const h = Number(attribute(image, 'height'));
-    if (candidate?.origin === imageOrigin && !candidate.search && !candidate.hash && !candidate.username && !candidate.password &&
-        Number.isSafeInteger(w) && Number.isSafeInteger(h) && w > 0 && h > 0) {
-      results.poster = { u: candidate.href, w, h, p: page };
-    }
+    const fileUrl = value => {
+      const url = value ? new URL(value, wikiOrigin) : null;
+      // Wikipedia appends utm_* tracking parameters to image links; they are not part of the file URL.
+      for (const key of [...(url?.searchParams.keys() ?? [])]) if (key.startsWith('utm_')) url.searchParams.delete(key);
+      return url?.origin === imageOrigin && !url.search && !url.hash && !url.username && !url.password ? url : null;
+    };
+    const size = (width, height) => [Number(attribute(image, width)), Number(attribute(image, height))];
+    const usable = ([w, h]) => Number.isSafeInteger(w) && Number.isSafeInteger(h) && w > 0 && h > 0;
+    // Larger thumbnails come from thumb.wikimedia.org, which the app's image policy does not allow.
+    // The srcset then lists the full-size original on upload.wikimedia.org, sized by data-file-width/height.
+    const original = attribute(image, 'srcset').split(/,\s+/).map(entry => fileUrl(entry.trim().split(/\s+/)[0])).find(Boolean);
+    const [candidate, [w, h]] = [[fileUrl(attribute(image, 'src')), size('width', 'height')], [original, size('data-file-width', 'data-file-height')]]
+      .find(([url, dimensions]) => url && usable(dimensions)) ?? [null, []];
+    if (candidate) results.poster = { u: candidate.href, w, h, p: page };
   }
   return { ...results, status: 'complete', posterFinding: results.poster ? 'Infobox image found' : 'No usable infobox image found' };
 }
