@@ -45,6 +45,11 @@ test('Wikipedia extraction confirms film identity and checks final image respons
   const tracked = wiki.replace(poster, `${poster}?utm_source=en.wikipedia.org&amp;utm_campaign=parser`);
   assert.deepEqual(extractWikipediaFilm(tracked, url, nomination).poster, { u: poster, w: 220, h: 330, p: title });
   assert.equal(extractWikipediaFilm(wiki.replace(poster, `${poster}?width=100`), url, nomination).poster, null);
+  const thumb = wiki.replace(`<img src="${poster}" width="220" height="330">`,
+    `<img src="//thumb.wikimedia.org/example.jpg/250px-example.jpg?utm_source=en.wikipedia.org" width="250" height="370" ` +
+    `srcset="${poster}?utm_source=en.wikipedia.org&amp;utm_content=thumbnail_unscaled 2x" data-file-width="259" data-file-height="383">`);
+  assert.deepEqual(extractWikipediaFilm(thumb, url, nomination).poster, { u: poster, w: 259, h: 383, p: title });
+  assert.equal(extractWikipediaFilm(thumb.replace(/ srcset="[^"]*"/, ''), url, nomination).poster, null);
   assert.equal(extractWikipediaFilm('<h1>Try again later</h1>', url, nomination), null);
   assert.equal(hasVerifiedImageHeaders(imageHeaders), true);
   assert.equal(hasVerifiedImageHeaders(`${imageHeaders}HTTP/2 403\r\nContent-Type: text/html\r\n`), false);
