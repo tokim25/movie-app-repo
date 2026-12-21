@@ -72,7 +72,7 @@ Before reading a title's CSM page, search every `data-*.js` file (not `data-bund
 - At most 10 CSM requests a minute (one every 7 seconds or more) and 220 a day. List pages and review pages both count. Fetch one page at a time.
 - Wikipedia: wait at least 1.5 seconds between requests, and 5 to 8 seconds after any 429.
 - If any response is not a normal page (429, 403, a CAPTCHA, an error page), stop the run, run `node scripts/csm-rate-guard.mjs signal-block "<what you saw>"`, and say so in the log. Do not switch to another source to get around it.
-- Send a generic User-Agent such as `movie-catalog-research/1.0`. Never put anyone's name, email or other personal detail in a request.
+- Send a generic User-Agent such as `movie-catalog-research/1.0` to CSM. For Wikipedia and Wikimedia, use `movie-catalog-research/1.0 (https://github.com/tokim25/movie-app-repo)`: Wikimedia's policy asks for a contact, and tokim25 approved the repository URL for that (the tools in `tools/` already send it). Never put anyone's name, email or other personal detail in a request.
 
 ## Per-title checklist
 
