@@ -1502,4 +1502,7 @@ const MOVIE_POSTERS = Object.freeze({
   1559: {"u":"https://upload.wikimedia.org/wikipedia/en/5/5d/Butterfly_in_the_sky.jpg","w":259,"h":384,"p":"Butterfly in the Sky"},
   1562: {"u":"https://upload.wikimedia.org/wikipedia/en/5/5f/Camp_Hideout_Key_Art.jpg","w":262,"h":380,"p":"Camp Hideout"},
   1564: {"u":"https://upload.wikimedia.org/wikipedia/en/7/7e/Canvas_%282020_film%29.jpg","w":316,"h":316,"p":"Canvas (2020 film)"},
+  1565: {"u":"https://upload.wikimedia.org/wikipedia/en/0/0a/Capture_the_Flag.jpg","w":259,"h":383,"p":"Capture the Flag (film)"},
+  1568: {"u":"https://upload.wikimedia.org/wikipedia/en/c/cf/Cats_2019_poster.jpg","w":259,"h":383,"p":"Cats (2019 film)"},
+  1569: {"u":"https://upload.wikimedia.org/wikipedia/en/6/61/Cave_of_forgotten_dreams_poster.jpg","w":274,"h":364,"p":"Cave of Forgotten Dreams"},
 });
