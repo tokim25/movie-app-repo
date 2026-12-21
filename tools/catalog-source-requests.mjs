@@ -45,6 +45,10 @@ export function catalogSourceRequests() {
     throw new Error(message);
   }
 
+  // Wikimedia's User-Agent policy asks automated clients to include a contact, and it
+  // throttles requests that have none. tokim25 approved the repository URL as that contact.
+  const wikimediaUserAgent = 'movie-catalog-research/1.0 (https://github.com/tokim25/movie-app-repo)';
+
   async function request(url, { body, headers, head, kind, interrupted = () => false, started = () => {} }) {
     if (!locked) throw new Error('Acquire the shared catalog source worker lock before fetching.');
     const { origin, username, password } = new URL(url);
@@ -64,7 +68,7 @@ export function catalogSourceRequests() {
     const output = headers ? ['--dump-header', headers] : [];
     if (head) output.push('--head');
     const child = spawnSync('curl', ['-q', '--silent', '--show-error', '--compressed', '--proto', '=https', '--connect-timeout', '12', '--max-time', '28',
-      '--user-agent', 'movie-catalog-research/1.0', ...output, '--output', body, '--write-out', '%{http_code}\n%{redirect_url}', url], { encoding: 'utf8' });
+      '--user-agent', kind === 'csm' ? 'movie-catalog-research/1.0' : wikimediaUserAgent, ...output, '--output', body, '--write-out', '%{http_code}\n%{redirect_url}', url], { encoding: 'utf8' });
     if (child.status !== 0) block(`${kind} transport error: ${child.stderr?.trim() || child.error?.message || 'request failed'}`);
     const [status, redirect] = child.stdout.trim().split('\n');
     if (status === '429' && kind !== 'csm') {
