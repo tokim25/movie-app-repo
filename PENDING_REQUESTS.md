@@ -1729,3 +1729,7 @@ Co-authored with ChatGPT.
 Wikipedia gives Buffalo Kids as 2024 and Butterfly in the Sky as 2022. The catalog uses CSM's U.S. dates, 2026 and 2024, and is unchanged here.
 
 Co-authored with Claude.
+
+12/21/2026 (Claude poster backfill, second pass) — With #323 (full-size fallback) and #325 (contact User-Agent) merged, resumed the image checks at one request every 5 seconds. Added posters for Capture the Flag (#1565), Cats (#1568) and Cave of Forgotten Dreams (#1569). Wikimedia returned HTTP 429 on the fourth check, Children of Heaven, and the guard stopped the run. The contact User-Agent and slower pace did not prevent it, so the throttling looks tied to this environment's shared network. Still waiting for an image check: Children of Heaven, Ciao Alberto, Contact, Curious George 2, Dads, Dangal, Darby O'Gill and Dave. Seven titles have not been fetched yet.
+
+Co-authored with Claude.
