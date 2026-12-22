@@ -1505,4 +1505,13 @@ const MOVIE_POSTERS = Object.freeze({
   1565: {"u":"https://upload.wikimedia.org/wikipedia/en/0/0a/Capture_the_Flag.jpg","w":259,"h":383,"p":"Capture the Flag (film)"},
   1568: {"u":"https://upload.wikimedia.org/wikipedia/en/c/cf/Cats_2019_poster.jpg","w":259,"h":383,"p":"Cats (2019 film)"},
   1569: {"u":"https://upload.wikimedia.org/wikipedia/en/6/61/Cave_of_forgotten_dreams_poster.jpg","w":274,"h":364,"p":"Cave of Forgotten Dreams"},
+  1645: {"u":"https://upload.wikimedia.org/wikipedia/en/0/0b/Guess_Who%27s_Coming_to_Dinner_poster.jpg","w":220,"h":345,"p":"Guess Who's Coming to Dinner"},
+  1646: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/ah5SJYm9mfZjnFPuyQplhi8iX7Y.jpg","w":500,"h":750,"id":664601}},
+  1647: {"u":"https://upload.wikimedia.org/wikipedia/en/8/80/H_is_for_Happiness_%28movie_poster%29.jpg","w":262,"h":379,"p":"H Is for Happiness"},
+  1648: {"u":"https://upload.wikimedia.org/wikipedia/en/5/5c/Hairspray2007poster.JPG","w":250,"h":370,"p":"Hairspray (2007 film)"},
+  1650: {"u":"https://upload.wikimedia.org/wikipedia/en/d/d0/Hannah_montana_miley_cyrus_best_of_both_worlds_poster.jpg","w":260,"h":384,"p":"Hannah Montana & Miley Cyrus: Best of Both Worlds Concert"},
+  1651: {"u":"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Harvey_%281950_film_poster%29.png/250px-Harvey_%281950_film_poster%29.png","w":250,"h":375,"p":"Harvey (1950 film)"},
+  1652: {"u":"https://upload.wikimedia.org/wikipedia/en/c/c1/Henry_%26_Me_cover.jpg","w":266,"h":375,"p":"Henry & Me"},
+  1653: {"u":"https://upload.wikimedia.org/wikipedia/en/1/10/Hillsong_Let_Hope_Rise_poster.jpg","w":250,"h":369,"p":"Hillsong: Let Hope Rise"},
+  1657: {"u":"https://upload.wikimedia.org/wikipedia/en/d/dc/Home_Run_Showdown_poster.jpg","w":258,"h":387,"p":"Home Run Showdown"},
 });
