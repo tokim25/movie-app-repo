@@ -7079,5 +7079,205 @@
    "on": "2026-12-20"
   },
   "rule": 1
+ },
+ "1645": {
+  "csm": {
+   "age": 12,
+   "v": 1,
+   "s": 1,
+   "l": 3,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-20"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1646": {
+  "csm": {
+   "age": 5,
+   "v": 2,
+   "s": 1,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-20"
+  },
+  "rule": 1
+ },
+ "1647": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 2,
+   "l": 2,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-20"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1648": {
+  "csm": {
+   "age": 11,
+   "v": 0,
+   "s": 0,
+   "l": 3,
+   "d": 3,
+   "src": "page",
+   "on": "2026-12-20"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1649": {
+  "csm": {
+   "age": 3,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-21"
+  },
+  "rule": 1
+ },
+ "1650": {
+  "csm": {
+   "age": 7,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-21"
+  },
+  "rule": 1
+ },
+ "1651": {
+  "csm": {
+   "age": 8,
+   "v": 1,
+   "s": 1,
+   "l": 0,
+   "d": 3,
+   "src": "page",
+   "on": "2026-12-21"
+  },
+  "rule": 1,
+  "adj": {
+   "drinking": {
+    "kind": "depicted",
+    "quote": "Elwood spends much of his time in bars, where adults are shown drinking.",
+    "why": "The review explicitly describes repeated bar scenes with people shown drinking, alongside talk of possible alcoholism."
+   }
+  }
+ },
+ "1652": {
+  "csm": {
+   "age": 10,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-21"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1653": {
+  "csm": {
+   "age": 8,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-21"
+  },
+  "rule": 1,
+  "adj": {
+   "romance": {
+    "kind": "depicted",
+    "quote": "A married couple shares a kiss on screen.",
+    "why": "The review explicitly describes an on-screen kiss despite the structured score of zero."
+   }
+  }
+ },
+ "1654": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-21"
+  },
+  "rule": 1
+ },
+ "1655": {
+  "csm": {
+   "age": 8,
+   "v": 1,
+   "s": 2,
+   "l": 0,
+   "d": 3,
+   "src": "page",
+   "on": "2026-12-21"
+  },
+  "rule": 1
+ },
+ "1656": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 2,
+   "l": 2,
+   "d": 3,
+   "src": "page",
+   "on": "2026-12-21"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1657": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 1,
+   "l": 2,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-21"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1658": {
+  "csm": {
+   "age": 5,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-21"
+  },
+  "rule": 1
+ },
+ "1659": {
+  "csm": {
+   "age": 8,
+   "v": 3,
+   "s": 1,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-21"
+  },
+  "rule": 1
  }
 }
