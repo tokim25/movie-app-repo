@@ -1733,3 +1733,61 @@ Co-authored with Claude.
 12/21/2026 (Claude poster backfill, second pass) — With #323 (full-size fallback) and #325 (contact User-Agent) merged, resumed the image checks at one request every 5 seconds. Added posters for Capture the Flag (#1565), Cats (#1568) and Cave of Forgotten Dreams (#1569). Wikimedia returned HTTP 429 on the fourth check, Children of Heaven, and the guard stopped the run. The contact User-Agent and slower pace did not prevent it, so the throttling looks tied to this environment's shared network. Still waiting for an image check: Children of Heaven, Ciao Alberto, Contact, Curious George 2, Dads, Dangal, Darby O'Gill and Dave. Seven titles have not been fetched yet.
 
 Co-authored with Claude.
+
+2026-12-21 (Codex catalog batch) — Added 15 titles, nums 1645–1659.
+
+- 1645 Guess Who's Coming to Dinner (1967), CSM 12+, 108 min, Sony Pictures. Poster verified.
+- 1646 Gunda (2021), CSM 5+, 93 min, Neon. Poster verified with TMDB fallback.
+- 1647 H Is for Happiness (2019), CSM 10+, 103 min, Samuel Goldwyn Films. Poster verified.
+- 1648 Hairspray (2007), CSM 11+, 116 min, New Line. Poster verified.
+- 1649 Handy Manny: Motorcycle Adventure (2009), CSM 3+, 45 min, Disney. Poster unavailable.
+- 1650 Hannah Montana and Miley Cyrus: Best of Both Worlds Concert (2008), CSM 7+, 74 min, Disney. Poster verified.
+- 1651 Harvey (1950), CSM 8+, 104 min, Universal Pictures. Poster verified.
+- 1652 Henry & Me (2014), CSM 10+, 67 min, Henry & Me Productions. Poster verified.
+- 1653 Hillsong: Let Hope Rise (2016), CSM 8+, 103 min, Pure Flix Entertainment. Poster verified.
+- 1654 Hold Your Breath: The Ice Dive (2022), CSM 8+, 40 min, Netflix. Poster unavailable.
+- 1655 Holiday Harmony (2022), CSM 8+, 110 min, HBO Max. Poster unavailable.
+- 1656 Holiday in the Vineyards (2023), CSM 10+, 106 min, Netflix. Poster unavailable.
+- 1657 Home Run Showdown (2012), CSM 10+, 94 min, Image Entertainment. Poster verified.
+- 1658 hoops&yoyo Ruin Christmas (2011), CSM 5+, 22 min, Hallmark Entertainment. Poster unavailable.
+- 1659 Hoppers (2026), CSM 8+, 105 min, Pixar. Poster unavailable.
+
+- **Hachi: A Dog's Tale.** The saved CSM review verifies the 93-minute English-language film and a March 2010 U.S. home-video release, with no earlier release date in its metadata. Hold for verification of the film's original release year before choosing a catalog year.
+- **Harriet.** CSM 12+, violence 4 and language 3. Characters are beaten bloody, a close-up depicts a killing, and the dialogue includes frequent racist slurs and references to rape. Hold this historical drama for family-audience judgment.
+- **Harry Styles: One Night in Manchester.** CSM 11+, sexual content 4 and drinking/drugs 3. Repeated sexual lyrics and some suggestive moves accompany lyrics about heavy drinking and brief smoking and drug references. Hold for family-audience judgment.
+- **Heaven Sent.** The saved Common Sense Media review identifies the Lifetime holiday film starring Christian Kane and Marley Shelton and gives its February 2017 home release. It does not supply the date of the earlier original Lifetime broadcast. Hold for primary release-year verification.
+- **Her Best Move.** The saved Common Sense Media review lists a 2006 date. Wikipedia did not confirm that first release year, and TMDB did not return an exact 2006 title match. Hold for verified release metadata.
+- **Hester Street.** CSM 11+, sexual content 4, violence 3, language 3 and drinking 3. Adult sexuality includes a visit to a sex worker with partial nudity. Domestic violence includes a child being struck and a man pulling his wife by the hair. A live bird has feathers plucked. Hold for family-audience judgment.
+- **High Anxiety.** CSM 12+, with on-screen bondage and spanking played for laughs, adult sexual jokes, a gunshot wound, strong language, and a scene that makes a joke of psychiatric illness. Hold this combination for family-audience judgment.
+- **High Noon.** The Common Sense Media review establishes the 1952 Western and its 85-minute runtime, but lists the later home-video company 20th Century Fox. Hold for an exact original studio or distributor credit for this 1952 release.
+- **Holiday in Santa Fe.** The saved Common Sense Media review identifies the 2021 Mario Lopez holiday movie and lists Netflix as its distributor. Verify the original holiday TV distributor before assigning the user-facing studio badge.
+- **Honor Flight.** CSM 12+, with violence scored 3. The documentary includes graphic wartime bombing and field surgery footage, a recurring image of a starved concentration camp prisoner, and scenes of terminally ill veterans. The saved review also lists the 2014 home release without verifying the original feature release. Hold for audience and edition review.
+- **HAIKYU!! The Dumpster Battle.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/haikyu-the-dumpster-battle
+- **Hail, Caesar!.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/hail-caesar
+- **Halftime.** CSM age above 12. CSM 15+. Source: https://www.commonsensemedia.org/movie-reviews/halftime
+- **Hallow Road.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/hallow-road
+- **Happy Gilmore 2.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/happy-gilmore-2
+- **Hard Lessons (The George McKenna Story).** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/hard-lessons-the-george-mckenna-story
+- **Hard Truths.** R or NC-17 rating. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/hard-truths
+- **Harold and Maude.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/harold-and-maude
+- **Hellboy II: The Golden Army.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/hellboy-ii-the-golden-army
+- **Holidate.** CSM age above 12. CSM 16+. Source: https://www.commonsensemedia.org/movie-reviews/holidate
+- **Homecoming: A Film by Beyoncé.** Common Sense Media recommends the film for ages 14 and up.
+- **Honk for Jesus. Save Your Soul..** Rated R. Common Sense Media recommends the film for ages 15 and up.
+- **Hoop Dreams.** Common Sense Media recommends the film for ages 13 and up.
+
+The backlog has 823 unchecked candidates.
+
+This batch reviewed backlog positions 131–168. It used 30 live Common Sense Media review pages and reused 8 saved reviews.
+
+The shared Common Sense Media worker screened 47 queue positions using 39 live requests and eight saved reviews. The selected batch runs through Hoppers. The later reviews remain saved for the next batch.
+
+Nine Wikipedia page requests and eight Wikimedia image requests produced eight verified posters. TMDB added a ninth verified poster for Gunda. The image was checked against the exact 2021 film listing, confirmed as HTTP 200 image data, measured and visually inspected. The TMDB image request for Hold Your Breath: The Ice Dive timed out. The shared guard recorded the transport failure, so the remaining six use the app's poster placeholder. [TMDB film record](https://www.themoviedb.org/movie/664601-gunda)
+
+Her Best Move stays on hold pending confirmation of the 2006 release date in the Common Sense Media review.
+
+The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 327 Playwright tests all passed locally. The flags dry run and apply completed. The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 327 Playwright tests all passed locally.
+
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/327) and [flags](https://github.com/tokim25/movie-app-repo/pull/328).
+
+Co-authored with ChatGPT.
