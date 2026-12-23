@@ -51,7 +51,7 @@ const MOVIE_LISTS = Object.freeze([
     blurb: 'The Exodus story for different ages, from a puppet seder to two big retellings.',
     dates: [['2027-04-14', '2027-04-29'], ['2028-04-03', '2028-04-18'], ['2029-03-23', '2029-04-07'], ['2030-04-10', '2030-04-25']],
     minFit: 2,
-    pins: [1170, 500, 1171, 1728]
+    pins: [1170, 500, 1171]
   },
   {
     // Easter (Western date) moves too: two weeks before through Easter
