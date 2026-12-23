@@ -1514,4 +1514,7 @@ const MOVIE_POSTERS = Object.freeze({
   1652: {"u":"https://upload.wikimedia.org/wikipedia/en/c/c1/Henry_%26_Me_cover.jpg","w":266,"h":375,"p":"Henry & Me"},
   1653: {"u":"https://upload.wikimedia.org/wikipedia/en/1/10/Hillsong_Let_Hope_Rise_poster.jpg","w":250,"h":369,"p":"Hillsong: Let Hope Rise"},
   1657: {"u":"https://upload.wikimedia.org/wikipedia/en/d/dc/Home_Run_Showdown_poster.jpg","w":258,"h":387,"p":"Home Run Showdown"},
+  1660: {"u":"https://upload.wikimedia.org/wikipedia/en/a/ad/How_to_Dance_in_Ohio_poster.jpg","w":259,"h":383,"p":"How to Dance in Ohio"},
+  1664: {"u":"https://upload.wikimedia.org/wikipedia/en/5/56/Imagine_That_film_poster.jpg","w":266,"h":394,"p":"Imagine That (film)"},
+  1667: {"u":"https://upload.wikimedia.org/wikipedia/en/b/b7/In_Search_of_Greatness_%28film_poster%29.jpg","w":245,"h":382,"p":"In Search of Greatness"},
 });

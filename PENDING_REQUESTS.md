@@ -1791,3 +1791,62 @@ The catalog bundle build, data version stamp, catalog validator, guidance valida
 PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/327) and [flags](https://github.com/tokim25/movie-app-repo/pull/328).
 
 Co-authored with ChatGPT.
+
+2026-12-22 (Codex catalog batch) — Added 15 titles, nums 1660–1674.
+
+- 1660 How to Dance in Ohio (2015), CSM 12+, 89 min, HBO. Poster verified.
+- 1661 How to Train Your Dragon: Homecoming (2019), CSM 7+, 21 min, DreamWorks. Poster unavailable.
+- 1662 I Am Frankelda (2026), CSM 10+, 114 min, Netflix. Poster unavailable.
+- 1663 I Believe in Santa (2022), CSM 10+, 90 min, Netflix. Poster unavailable.
+- 1664 Imagine That (2009), CSM 6+, 107 min, Paramount Pictures. Poster verified.
+- 1665 Imba Means Sing (2015), CSM 8+, 75 min, Entertainment One. Poster unavailable.
+- 1666 Immutable (2026), CSM 10+, 95 min, PBS Distribution. Poster unavailable.
+- 1667 In Search of Greatness (2018), CSM 8+, 79 min, AOS. Poster verified.
+- 1668 In Your Dreams (2025), CSM 8+, 90 min, Netflix. Poster unavailable.
+- 1669 Inside the Mind of a Cat (2022), CSM 8+, 67 min, Netflix. Poster unavailable.
+- 1670 It Could Happen to You (1994), CSM 10+, 97 min, Sony Pictures. Poster unavailable.
+- 1671 It's a Mad, Mad, Mad, Mad World (1963), CSM 8+, 154 min, MGM. Poster unavailable.
+- 1672 Ivy + Bean (2022), CSM 5+, 57 min, Netflix. Poster unavailable.
+- 1673 Jedi Junior High (2015), CSM 8+, 75 min, MarVista Entertainment. Poster unavailable.
+- 1674 Jingle and Bell's Christmas Star (2012), CSM 3+, 30 min, Hallmark. Poster unavailable.
+
+- **Horse Crazy.** CSM confirms the G-rated 90-minute film and documents its 2006 home release. The original release year is unverified in the saved review.
+- **How to Steal a Million.** CSM 11+, with the drinking and smoking category scored 4. Frequent onscreen drinking and smoking accompany an accidental shooting and a heist carried out through theft, blackmail, and deception. Hold for family audience judgment.
+- **Hud.** CSM 12+, with violence and drinking both scored 4. An intoxicated man sexually assaults a woman, and the film includes animal cruelty, the killing of a cattle herd, and grief after a fatal crash. Hold for family audience judgment.
+- **Hunt for the Wilderpeople.** CSM 12+, with violence and language both scored 3. A wild pig is killed with visible blood, a dog dies after being attacked, a body is partly visible after a sudden death, and a foster child makes an allegation of abuse. Hold for family audience judgment.
+- **I, Pastafari: A Flying Spaghetti Monster Story.** CSM 11+, with violence scored 4. Archival and news footage includes violent acts carried out in the name of religion, weapons firing during World War I, and a close view of a man who may be dead. The film also mentions sexual abuse in the Catholic Church. Hold for family audience judgment.
+- **Ice Castles.** CSM 11+, with violence, language, and drinking each scored 3. The original 1978 film includes a fall that leaves a teenage skater nearly blind, visible underage drinking, considerable swearing and homophobic insults, and implied teen sex. Hold for family audience judgment.
+- **Ikiru.** CSM 11+, with drinking and smoking scored 4. A terminal cancer diagnosis, a mugging, heavy drinking as a response to distress, and a strip club scene make this an audience hold. The saved CSM review lists the 1956 release and HBO Max, so the original release and production credit also need verification.
+- **Impy's Island.** CSM 5+ and rated G. The saved review verifies the Image Entertainment home release in November 2008, without an original theatrical date. Hold for the animated feature's original release year.
+- **Independence Day.** CSM 12+, PG-13, and violence scored 4. The film shows mass civilian and military deaths as cities are destroyed, a grotesque alien autopsy, and extended combat peril. The review also cites strong language and a strip club scene. Hold for family-audience review.
+- **Interstellar.** CSM 11+, PG-13, and violence scored 4. The film features prolonged life-threatening space peril, several deaths, a fight that leaves an astronaut losing oxygen and a father separated from his children for decades. The review also cites occasional strong profanity. Hold for family-audience review.
+- **Jake and the Never Land Pirates: Battle for the Book!.** CSM gives a January 2015 home-release date and a 141-minute runtime, while the published review is dated October 2014. The saved evidence does not establish the original standalone special's release year and runtime.
+- **Jake and the Never Land Pirates: Jake's Never Land Rescue.** CSM identifies the 148-minute reviewed edition as a DVD compilation of the standalone feature and several other episodes. The standalone feature's exact release and runtime need verification.
+- **Jasper: Journey to the End of the World.** CSM identifies its March 2015 edition as an English-language DVD reissue of a German animated film. The saved review does not establish the original release year.
+- **Jaws.** CSM 12+ and violence 4, with graphic fatal shark attacks, a child killed, severed body parts and sustained terror. The review also notes heavy drinking and strong language.
+- **House of Wax.** Common Sense Media recommends the film for ages 13 and up.
+- **How to Be a Latin Lover.** Common Sense Media recommends the film for ages 13 and up.
+- **I Am Not Your Negro.** Common Sense Media recommends the film for ages 13 and up.
+- **I Saw the TV Glow.** Common Sense Media recommends the film for ages 13 and up.
+- **If Anything Happens I Love You.** Common Sense Media recommends the film for ages 13 and up.
+- **If I Had Legs I'd Kick You.** Rated R. Common Sense Media recommends the film for ages 15 and up.
+- **Instructions Not Included.** Common Sense Media recommends the film for ages 13 and up.
+- **Ip Man.** Rated R. Common Sense Media recommends the film for ages 13 and up.
+- **It’s Dorothy!.** Common Sense Media recommends the film for ages 13 and up.
+- **Jason Nash Is Married.** Common Sense Media recommends the film for ages 16 and up.
+
+The backlog has 798 unchecked candidates.
+
+This batch reviewed backlog positions 141–179. It used 30 live Common Sense Media review pages and reused 9 saved reviews.
+
+The Common Sense Media screen covered 47 queue positions using 38 live requests and nine saved reviews. Decisions through Jingle and Bell's Christmas Star are included. The last eight reviews remain saved for the next batch.
+
+Six Wikipedia page requests and three Wikimedia image requests produced three verified posters. Wikipedia returned HTTP 404 for the nominated In Your Dreams article. The shared guard stopped further requests, including TMDB, so 12 films use the in-app poster placeholder.
+
+The encyclopedia path for I Believe in Santa opens a 2020 music album. The catalog uses the saved Common Sense Media review of the separate 2022 Netflix film. The archived article for How to Train Your Dragon: Homecoming independently confirms the 2019 DreamWorks TV special. It takes place before the epilogue of The Hidden World, so it has no direct-sequel prerequisite. [Saved article source](https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_Homecoming)
+
+The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 327 Playwright tests all passed locally. 1 Playwright test(s) passed on retry. The flags dry run and apply completed. The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 327 Playwright tests all passed locally. 1 Playwright test(s) passed on retry.
+
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/329) and [flags](https://github.com/tokim25/movie-app-repo/pull/330).
+
+Co-authored with ChatGPT.
