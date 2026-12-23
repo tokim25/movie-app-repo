@@ -8798,7 +8798,47 @@
   "its-a-mad-mad-mad-mad-world",
   "ivy-bean",
   "jedi-junior-high",
-  "jingle-and-bells-christmas-star"
+  "jingle-and-bells-christmas-star",
+  "jiro-dreams-of-sushi",
+  "jonas-brothers-the-3d-concert-experience",
+  "journey-to-space",
+  "journey-to-the-christmas-star",
+  "jungle-cry",
+  "jurassic-tale",
+  "justin-bieber-our-world",
+  "justin-biebers-believe",
+  "justin-morgan-had-a-horse",
+  "k-pops",
+  "kabhi-khushi-kabhie-gham",
+  "karate-kid-legends",
+  "karen-kingsburys-the-christmas-ring",
+  "katy-perry-part-of-me",
+  "kindness-is-contagious",
+  "knock-down-the-house",
+  "la-leyenda-de-la-llorona",
+  "la-leyenda-del-chupacabras",
+  "ladies-first",
+  "lagaan-once-upon-a-time-in-india",
+  "like-mike",
+  "like-mike-2-streetball",
+  "lili",
+  "lilo-stitch-2025",
+  "linsanity",
+  "little-darlings-the-movie",
+  "lost-in-starlight",
+  "lost-on-a-mountain-in-maine",
+  "lyle-lyle-crocodile",
+  "madly-madagascar",
+  "magic-camp",
+  "magnetosphere",
+  "maid-in-manhattan",
+  "maleficent-mistress-of-evil",
+  "max",
+  "megamind-vs-the-doom-syndicate",
+  "menashe",
+  "merry-madagascar",
+  "michael-jacksons-this-is-it",
+  "mickey-mouse-clubhouse-road-rally"
  ],
  "skipped": [
   {
@@ -10132,6 +10172,14 @@
   {
    "slug": "jason-nash-is-married",
    "reason": "Common Sense Media recommends the film for ages 16 and up."
+  },
+  {
+   "slug": "mickey-mouse-clubhouse-mickeys-monster-musical",
+   "reason": "CSM reviews a DVD of three Mickey Mouse Clubhouse TV episodes, not a standalone film."
+  },
+  {
+   "slug": "march-on-the-day-my-brother-martin-changed-the-world",
+   "reason": "CSM reviews a Scholastic DVD of four storybook readings, not a standalone film."
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",

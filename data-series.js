@@ -234,4 +234,5 @@ const MOVIE_PREREQUISITES = Object.freeze({
   1580: 967, // Curious George 2: Follow That Monkey! (2009) <- Curious George (2006)
   1604: 14, // DreamWorks Dragons: Gift of the Night Fury (2011) <- How to Train Your Dragon (2010)
   1635: 903, // Ghostbusters: Afterlife (2021) <- Ghostbusters II (1989)
+  1710: 517, // Megamind vs. The Doom Syndicate (2024) <- Megamind (2010)
 });
