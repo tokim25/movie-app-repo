@@ -8916,7 +8916,39 @@
   "sacred-soil-the-piney-woods-school-story",
   "santas-apprentice",
   "santas-magic-toy-bag",
-  "saving-christmas-0"
+  "saving-christmas-0",
+  "scooby-doo-camp-scare",
+  "scooby-doo-music-of-the-vampire",
+  "sea-lions-of-the-galapagos",
+  "second-chances",
+  "secrets-of-the-neanderthals",
+  "sense-and-sensibility",
+  "sesame-street-presents-follow-that-bird",
+  "shane",
+  "she-rises-up",
+  "shes-the-man",
+  "shorts",
+  "sing-dance-act-kabuki-featuring-toma-ikuta",
+  "sing-thriller",
+  "sky-captain-and-the-world-of-tomorrow",
+  "sneakerella",
+  "snoopy-presents-its-the-small-things-charlie-brown",
+  "snow-2-brain-freeze",
+  "snow-buddies",
+  "something-to-stand-for-with-mike-rowe",
+  "somewhere-in-time",
+  "soul-on-fire",
+  "spelling-the-dream",
+  "stan-lees-mighty-7-beginnings",
+  "stan-ollie",
+  "standout-the-ben-kjar-story",
+  "star-trek-iv-the-voyage-home",
+  "star-trek-the-motion-picture",
+  "star-wars-rebels-spark-of-rebellion",
+  "starbeam-halloween-hero",
+  "stargirl",
+  "storks",
+  "sully"
  ],
  "skipped": [
   {
@@ -10794,6 +10826,18 @@
   {
    "slug": "pocoyo-pocoyo-fiesta",
    "reason": "CSM reviews a DVD of short Pocoyo segments, not a standalone film."
+  },
+  {
+   "slug": "schoolhouse-rock",
+   "reason": "CSM reviews a 283-minute collection of Schoolhouse Rock TV shorts, not a single film."
+  },
+  {
+   "slug": "sesame-street-be-a-good-sport",
+   "reason": "CSM reviews a 124-minute Sesame Street episode collection, not a single film."
+  },
+  {
+   "slug": "sesame-street-p-is-for-princess",
+   "reason": "CSM reviews a DVD of Sesame Street segments, not a standalone film."
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",

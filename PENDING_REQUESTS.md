@@ -2040,3 +2040,58 @@ Pooh's Heffalump Halloween Movie (1767) links to Pooh's Heffalump Movie (328) as
 Requests: none new (all from the batch 2 screen). No posters.
 
 Co-authored with Claude.
+
+2026-12-23 (Claude catalog batch 4 of the 250-entry run) — Added 32 titles, nums 1793–1824.
+
+Finishes the 250-entry screen from batch 2, covering the last 50 possible films in queue order (School of Magical Animals through Sully). Applied in runs of 15, 15 and 2 on one branch.
+
+- 1793 Scooby-Doo: Camp Scare (2010), CSM 6+, 75 min, Warner Bros. Animation.
+- 1794 Scooby-Doo! Music of the Vampire (2012), CSM 8+, 79 min, Warner Bros. Animation.
+- 1795 Sea Lions of the Galapagos (2025), CSM 5+, 83 min, Disney.
+- 1796 Second Chances (2010), CSM 8+, 107 min, Bridgestone Multimedia.
+- 1797 Secrets of the Neanderthals (2024), CSM 10+, 80 min, Netflix.
+- 1798 Sense and Sensibility (1995), CSM 10+, 136 min, Sony Pictures.
+- 1799 Sesame Street Presents: Follow That Bird (1985), CSM 4+, 88 min, Warner Bros..
+- 1800 Shane (1953), CSM 10+, 118 min, Paramount Pictures.
+- 1801 She Rises Up (2024), CSM 10+, 91 min, Abramorama.
+- 1802 She's the Man (2006), CSM 12+, 105 min, DreamWorks.
+- 1803 Shorts (2009), CSM 7+, 89 min, Warner Bros..
+- 1804 Sing, Dance, Act: Kabuki Featuring Toma Ikuta (2022), CSM 8+, 87 min, Netflix.
+- 1805 Sing: Thriller (2024), CSM 5+, 11 min, Universal Pictures.
+- 1806 Sky Captain and the World of Tomorrow (2004), CSM 8+, 106 min, Paramount Pictures.
+- 1807 Sneakerella (2022), CSM 8+, 111 min, Disney.
+- 1808 Snoopy Presents: It's the Small Things, Charlie Brown (2022), CSM 5+, 38 min, Apple Original Films.
+- 1809 Snow 2: Brain Freeze (2009), CSM 5+, 86 min, ABC Family.
+- 1810 Snow Buddies (2008), CSM 5+, 70 min, Disney.
+- 1811 Something to Stand for with Mike Rowe (2024), CSM 8+, 96 min, Fathom Entertainment.
+- 1812 Somewhere in Time (1980), CSM 12+, 104 min, Universal Pictures.
+- 1813 Soul on Fire (2025), CSM 8+, 111 min, Affirm Films.
+- 1814 Spelling the Dream (2020), CSM 8+, 82 min, Netflix.
+- 1815 Stan Lee's Mighty 7: Beginnings (2014), CSM 8+, 90 min, Gaiam.
+- 1816 Stan & Ollie (2018), CSM 10+, 97 min, Sony Pictures Classics.
+- 1817 Standout: The Ben Kjar Story (2026), CSM 10+, 99 min, Angel Studios.
+- 1818 Star Trek IV: The Voyage Home (1986), CSM 10+, 119 min, Paramount Pictures.
+- 1819 Star Trek: The Motion Picture (1979), CSM 8+, 143 min, Paramount Pictures.
+- 1820 Star Wars Rebels: Spark of Rebellion (2014), CSM 8+, 43 min, Lucasfilm.
+- 1821 Starbeam: Halloween Hero (2020), CSM 4+, 33 min, Netflix.
+- 1822 Stargirl (2020), CSM 10+, 104 min, Disney.
+- 1823 Storks (2016), CSM 6+, 100 min, Warner Bros..
+- 1824 Sully (2016), CSM 12+, 96 min, Warner Bros..
+
+Held for Tony:
+
+- **Scrapper.** CSM 11+, violence scored 4.
+- **Star Trek Into Darkness.** CSM 12+, PG-13, violence scored 4.
+- **Stray Kids: The dominATE Experience.** CSM 11+, language scored 4.
+
+Waiting for Wikipedia (CSM gives only a US or home-release date, a DVD runtime that includes extra episodes, or no usable studio): School of Magical Animals, Sesame Street: Elmo's Playdate, Sesame Street Kids' Guide to Life: Big Bird Gets Lost (CSM review details need a manual check), Sesame Street's 50th Anniversary Celebration, Shaolin Soccer, Shipwrecked, Sirocco and the Kingdom of Winds, Snow, Sofia the First: Once Upon a Princess, Sofia the First: The Curse of Princess Ivy, Stagecoach and Strictly Ballroom (CSM lists the home-video label, not the film's distributor).
+
+Skipped as compilations, not single films: Schoolhouse Rock, Sesame Street: Be a Good Sport and Sesame Street: P Is for Princess.
+
+Sing: Thriller uses Universal Pictures to match Sing 2. Star Wars Rebels: Spark of Rebellion uses Lucasfilm to match the other Star Wars entries. Something to Stand for with Mike Rowe uses Fathom Entertainment, the name already in the catalog. The two Star Trek films are not linked as a series, since the films between them are not in the catalog.
+
+Requests: none new (all from the batch 2 screen). No posters.
+
+Checks: see the PR.
+
+Co-authored with Claude.
