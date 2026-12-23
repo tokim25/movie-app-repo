@@ -7279,5 +7279,216 @@
    "on": "2026-12-21"
   },
   "rule": 1
+ },
+ "1660": {
+  "csm": {
+   "age": 12,
+   "v": 0,
+   "s": 1,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-21"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1661": {
+  "csm": {
+   "age": 7,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-21"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "A fire threatens the village, and Hiccup gets bumps on the head during encounters with dragons.",
+    "why": "CSM describes a scene depicting a fire endangering the community and minor injuries shown onscreen."
+   }
+  }
+ },
+ "1662": {
+  "csm": {
+   "age": 10,
+   "v": 3,
+   "s": 1,
+   "l": 2,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-21"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1663": {
+  "csm": {
+   "age": 10,
+   "v": 1,
+   "s": 1,
+   "l": 2,
+   "d": 2,
+   "src": "page",
+   "on": "2026-12-22"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1664": {
+  "csm": {
+   "age": 6,
+   "v": 1,
+   "s": 0,
+   "l": 2,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-22"
+  },
+  "rule": 1
+ },
+ "1665": {
+  "csm": {
+   "age": 8,
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-22"
+  },
+  "rule": 1
+ },
+ "1666": {
+  "csm": {
+   "age": 10,
+   "v": 3,
+   "s": 0,
+   "l": 3,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-22"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1667": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 2,
+   "l": 3,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-22"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "boxers taking punches to the face and being knocked out",
+    "why": "The CSM review explicitly describes on-screen face punches and knockouts in archival boxing footage."
+   }
+  }
+ },
+ "1668": {
+  "csm": {
+   "age": 8,
+   "v": 3,
+   "s": 1,
+   "l": 1,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-22"
+  },
+  "rule": 1
+ },
+ "1669": {
+  "csm": {
+   "age": 8,
+   "v": 3,
+   "s": 0,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-22"
+  },
+  "rule": 1
+ },
+ "1670": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 3,
+   "l": 3,
+   "d": 2,
+   "src": "page",
+   "on": "2026-12-22"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1671": {
+  "csm": {
+   "age": 8,
+   "v": 2,
+   "s": 1,
+   "l": 2,
+   "d": 3,
+   "src": "page",
+   "on": "2026-12-22"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "A driver crashes off a cliff and dies after telling several strangers where he hid stolen money.",
+    "why": "The CSM review describes the fatal crash and the driver's on-screen death, despite its comic treatment."
+   },
+   "drinking": {
+    "kind": "depicted",
+    "quote": "One man stays drunk and flies a plane while visibly intoxicated.",
+    "why": "The CSM review describes a visibly drunk character flying a plane, with liquor available in the cockpit."
+   }
+  }
+ },
+ "1672": {
+  "csm": {
+   "age": 5,
+   "v": 2,
+   "s": 0,
+   "l": 2,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-22"
+  },
+  "rule": 1
+ },
+ "1673": {
+  "csm": {
+   "age": 8,
+   "v": 1,
+   "s": 1,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-22"
+  },
+  "rule": 1
+ },
+ "1674": {
+  "csm": {
+   "age": 3,
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-22"
+  },
+  "rule": 1
  }
 }
