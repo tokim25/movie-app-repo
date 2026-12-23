@@ -1914,3 +1914,70 @@ The backlog has 758 unchecked candidates.
 Checks: the catalog bundle build, data version stamp, catalog validator, guidance validator and all 21 unit tests passed. Playwright passed 326 of 327. The one failure ("renders without console errors and shows the full catalog") also fails on a clean master checkout here because the sandbox network blocks the Sentry and poster hosts.
 
 Co-authored with Claude.
+
+2026-12-23 (Claude catalog batch 2 of the 250-entry run) — Added 43 titles, nums 1715–1757.
+
+Screened the 250 queue entries after batch 1 (Mickey's House of Villains through Strong Island) with Tony's one-night override of the CSM daily cap. This batch takes the first 54 possible films in queue order. The batch tools cap a run at 15, so the titles were applied in runs of 15, 15 and 13 on one branch.
+
+- 1715 Mickey's House of Villains (2002), CSM 5+, 70 min, Disney.
+- 1716 Microcosmos (1996), CSM 6+, 75 min, Miramax.
+- 1717 Miffy the Movie (2013), CSM 3+, 68 min, A. Film.
+- 1718 Mike the Knight: Journey to Dragon Mountain (2014), CSM 3+, 58 min, HIT Entertainment.
+- 1719 Miley Cyrus: Something Beautiful (2025), CSM 10+, 55 min, Disney.
+- 1720 Mirai (2018), CSM 8+, 98 min, GKIDS.
+- 1721 Misty (1961), CSM 6+, 91 min, MGM.
+- 1722 Molly: An American Girl on the Home Front (2006), CSM 7+, 85 min, Warner Bros..
+- 1723 Moneyball (2011), CSM 12+, 126 min, Sony Pictures.
+- 1724 Monster High: New Ghoul at School (2010), CSM 7+, 23 min, Mattel.
+- 1725 Monte Carlo (2011), CSM 9+, 108 min, 20th Century Fox.
+- 1726 Moondance Alexander (2007), CSM 7+, 94 min, 20th Century Fox.
+- 1727 More Than a Game (2009), CSM 10+, 105 min, Lionsgate.
+- 1728 Moses (2018), CSM 10+, 130 min, Sight & Sound.
+- 1729 Mr. Malcolm's List (2022), CSM 10+, 115 min, Bleecker Street.
+- 1730 Mr. Mom (1983), CSM 11+, 91 min, 20th Century Fox.
+- 1731 Mr. Smith Goes to Washington (1939), CSM 8+, 129 min, Sony Pictures.
+- 1732 Mr. Troop Mom (2009), CSM 8+, 84 min, Nickelodeon.
+- 1733 Mulan Princess Warrior (2025), CSM 8+, 98 min, Level 33 Entertainment.
+- 1734 Music of the Heart (1999), CSM 10+, 124 min, Miramax.
+- 1735 My Dog Skip (2000), CSM 9+, 95 min, Warner Bros..
+- 1736 My Little Pony: A Very Minty Christmas (2005), CSM 3+, 66 min, Hasbro.
+- 1737 My Little Pony: Dancing in the Clouds (2004), CSM 3+, 20 min, Hasbro.
+- 1738 My Little Pony: Friends Are Never Far Away (2005), CSM 3+, 21 min, Hasbro.
+- 1739 My Little Pony: The Runaway Rainbow (2007), CSM 3+, 46 min, Hasbro.
+- 1740 My Penguin Friend (2024), CSM 8+, 97 min, Roadside Attractions.
+- 1741 Name Me Lawand (2024), CSM 10+, 91 min, PBS.
+- 1742 Nancy Drew (2007), CSM 8+, 99 min, Warner Bros..
+- 1743 Nancy Drew and the Hidden Staircase (2019), CSM 10+, 89 min, Warner Bros..
+- 1744 No Ordinary Hero: The SuperDeafy Movie (2013), CSM 7+, 78 min, Kimstim.
+- 1745 No Reservations (2007), CSM 12+, 103 min, Warner Bros..
+- 1746 Nonnas (2025), CSM 10+, 114 min, Netflix.
+- 1747 On Golden Pond (1981), CSM 9+, 105 min, Universal Pictures.
+- 1748 One Big Ocean (2017), CSM 3+, 60 min, The Jim Henson Company.
+- 1749 One Crazy Cruise (2015), CSM 6+, 67 min, Nickelodeon.
+- 1750 One Direction: This Is Us (2013), CSM 8+, 92 min, Sony Pictures.
+- 1751 One Night with the King (2006), CSM 8+, 123 min, 20th Century Fox.
+- 1752 Operation Christmas Drop (2020), CSM 8+, 96 min, Netflix.
+- 1753 Our Friend, Martin (1999), CSM 8+, 61 min, DIC Entertainment.
+- 1754 Overcomer (2019), CSM 10+, 119 min, Affirm Films.
+- 1755 Pagglait (2021), CSM 12+, 114 min, Netflix.
+- 1756 Pandas: The Journey Home (2014), CSM 6+, 40 min, National Geographic.
+- 1757 Paper Clips (2004), CSM 8+, 82 min, Miramax.
+
+Held for Tony:
+
+- **Mrs. Miniver.** CSM 12+, violence and drinking both scored 4 (World War II bombing and deaths).
+- **My Hero Academia: You're Next.** CSM 12+, PG-13, violence scored 4.
+- **Nandor Fodor and the Talking Mongoose.** CSM 12+, PG-13, language and drinking both scored 4.
+- **North by Northwest.** CSM 11+, drinking scored 4.
+
+Waiting for Wikipedia (CSM gives only a US or home-release date, or a doubtful runtime): Monster Hunt, Mumfie's Quest: The Movie, My Life as a Dog, My Little Pony: Twinkle Wish Adventure (CSM page has no structured scores), National Treasure (CSM lists 90 minutes), Okko's Inn and Panda! Go Panda!. They stay unchecked in the queue.
+
+The 88 entries from this screen that are rated R or NC-17 or above CSM 12 are recorded as skipped, along with the 43 from batch 1's screen.
+
+Requests: 245 CSM review pages (5 reused from the saved cache), no Wikipedia requests. Tony approved going past the 220-a-day cap for this run; per-minute pacing stayed at 10, and CSM returned no errors. Years, runtimes and studios come from the CSM reviews, so no title in this batch has a poster yet. Studios for Music of the Heart (Miramax) and On Golden Pond (Universal Pictures) use the original distributors rather than CSM's home-video credits; Name Me Lawand's year comes from CSM's 2024 US release date.
+
+The backlog has 582 unchecked candidates.
+
+Checks: see the PR.
+
+Co-authored with Claude.

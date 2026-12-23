@@ -8838,7 +8838,50 @@
   "menashe",
   "merry-madagascar",
   "michael-jacksons-this-is-it",
-  "mickey-mouse-clubhouse-road-rally"
+  "mickey-mouse-clubhouse-road-rally",
+  "mickeys-house-of-villains",
+  "microcosmos",
+  "miffy-the-movie",
+  "mike-the-knight-journey-to-dragon-mountain",
+  "miley-cyrus-something-beautiful",
+  "mirai",
+  "misty",
+  "molly-an-american-girl-on-the-home-front",
+  "moneyball",
+  "monster-high-new-ghoul-at-school",
+  "monte-carlo",
+  "moondance-alexander",
+  "more-than-a-game",
+  "moses",
+  "mr-malcolms-list",
+  "mr-mom",
+  "mr-smith-goes-to-washington",
+  "mr-troop-mom",
+  "mulan-princess-warrior",
+  "music-of-the-heart",
+  "my-dog-skip",
+  "my-little-pony-a-very-minty-christmas",
+  "my-little-pony-dancing-in-the-clouds",
+  "my-little-pony-friends-are-never-far-away",
+  "my-little-pony-the-runaway-rainbow",
+  "my-penguin-friend",
+  "name-me-lawand",
+  "nancy-drew",
+  "nancy-drew-and-the-hidden-staircase",
+  "no-ordinary-hero-the-superdeafy-movie",
+  "no-reservations",
+  "nonnas",
+  "on-golden-pond",
+  "one-big-ocean",
+  "one-crazy-cruise",
+  "one-direction-this-is-us",
+  "one-night-with-the-king",
+  "operation-christmas-drop",
+  "our-friend-martin",
+  "overcomer",
+  "pagglait",
+  "pandas-the-journey-home",
+  "paper-clips"
  ],
  "skipped": [
   {
@@ -10352,6 +10395,358 @@
   {
    "slug": "mermaids",
    "reason": "CSM age above 12. CSM 14+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/mermaids"
+  },
+  {
+   "slug": "miguel-wants-to-fight",
+   "reason": "CSM age above 12. CSM 15+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/miguel-wants-to-fight"
+  },
+  {
+   "slug": "miss-juneteenth",
+   "reason": "CSM age above 12. CSM 14+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/miss-juneteenth"
+  },
+  {
+   "slug": "mission-impossible",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/mission-impossible"
+  },
+  {
+   "slug": "mission-impossible-2",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/mission-impossible-2"
+  },
+  {
+   "slug": "mission-impossible-fallout",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/mission-impossible-fallout"
+  },
+  {
+   "slug": "mission-impossible-ghost-protocol",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/mission-impossible-ghost-protocol"
+  },
+  {
+   "slug": "mission-impossible-rogue-nation",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/mission-impossible-rogue-nation"
+  },
+  {
+   "slug": "mister-roberts",
+   "reason": "CSM age above 12. CSM 13+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/mister-roberts"
+  },
+  {
+   "slug": "monty-python-and-the-holy-grail",
+   "reason": "CSM age above 12. CSM 13+, rated PG. Source: https://www.commonsensemedia.org/movie-reviews/monty-python-and-the-holy-grail"
+  },
+  {
+   "slug": "moonraker",
+   "reason": "CSM age above 12. CSM 13+, rated PG. Source: https://www.commonsensemedia.org/movie-reviews/moonraker"
+  },
+  {
+   "slug": "mr-nobody-against-putin",
+   "reason": "CSM age above 12. CSM 13+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/mr-nobody-against-putin"
+  },
+  {
+   "slug": "mucho-mucho-amor",
+   "reason": "CSM age above 12. CSM 13+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/mucho-mucho-amor"
+  },
+  {
+   "slug": "murder-on-the-orient-express",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/murder-on-the-orient-express"
+  },
+  {
+   "slug": "my-name-is-pauli-murray",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/my-name-is-pauli-murray"
+  },
+  {
+   "slug": "my-spy",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/my-spy"
+  },
+  {
+   "slug": "never-say-never-again",
+   "reason": "CSM age above 12. CSM 14+, rated PG. Source: https://www.commonsensemedia.org/movie-reviews/never-say-never-again"
+  },
+  {
+   "slug": "news-of-the-world",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/news-of-the-world"
+  },
+  {
+   "slug": "nickel-boys",
+   "reason": "CSM age above 12. CSM 14+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/nickel-boys"
+  },
+  {
+   "slug": "nothing-like-the-holidays",
+   "reason": "CSM age above 12. CSM 14+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/nothing-like-the-holidays"
+  },
+  {
+   "slug": "now-you-see-me-now-you-dont",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/now-you-see-me-now-you-dont"
+  },
+  {
+   "slug": "nyad",
+   "reason": "CSM age above 12. CSM 14+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/nyad"
+  },
+  {
+   "slug": "oceans-eleven",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/oceans-eleven"
+  },
+  {
+   "slug": "octopussy",
+   "reason": "CSM age above 12. CSM 14+, rated PG. Source: https://www.commonsensemedia.org/movie-reviews/octopussy"
+  },
+  {
+   "slug": "old-henry",
+   "reason": "CSM age above 12. CSM 15+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/old-henry"
+  },
+  {
+   "slug": "on-her-majestys-secret-service",
+   "reason": "CSM age above 12. CSM 14+, rated PG. Source: https://www.commonsensemedia.org/movie-reviews/on-her-majestys-secret-service"
+  },
+  {
+   "slug": "on-the-come-up",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/on-the-come-up"
+  },
+  {
+   "slug": "once-upon-a-time-in-the-west",
+   "reason": "CSM age above 12. CSM 14+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/once-upon-a-time-in-the-west"
+  },
+  {
+   "slug": "one-night-in-miami",
+   "reason": "R or NC-17 rating. CSM 15+, rated R. Source: https://www.commonsensemedia.org/movie-reviews/one-night-in-miami"
+  },
+  {
+   "slug": "one-survivor-remembers",
+   "reason": "CSM age above 12. CSM 13+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/one-survivor-remembers"
+  },
+  {
+   "slug": "outlaw-johnny-black",
+   "reason": "CSM age above 12. CSM 15+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/outlaw-johnny-black"
+  },
+  {
+   "slug": "pans-labyrinth",
+   "reason": "R or NC-17 rating. CSM 15+, rated R. Source: https://www.commonsensemedia.org/movie-reviews/pans-labyrinth"
+  },
+  {
+   "slug": "paris-is-burning",
+   "reason": "R or NC-17 rating. CSM 15+, rated R. Source: https://www.commonsensemedia.org/movie-reviews/paris-is-burning"
+  },
+  {
+   "slug": "passages",
+   "reason": "CSM age above 12. CSM 16+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/passages"
+  },
+  {
+   "slug": "passing",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/passing"
+  },
+  {
+   "slug": "past-lives",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/past-lives"
+  },
+  {
+   "slug": "paths-of-glory",
+   "reason": "CSM age above 12. CSM 13+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/paths-of-glory"
+  },
+  {
+   "slug": "pawn-sacrifice",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/pawn-sacrifice"
+  },
+  {
+   "slug": "pearl-jam-twenty",
+   "reason": "CSM age above 12. CSM 14+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/pearl-jam-twenty"
+  },
+  {
+   "slug": "peters-friends",
+   "reason": "R or NC-17 rating. CSM 15+, rated R. Source: https://www.commonsensemedia.org/movie-reviews/peters-friends"
+  },
+  {
+   "slug": "pitch-perfect",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/pitch-perfect"
+  },
+  {
+   "slug": "poltergeist",
+   "reason": "CSM age above 12. CSM 13+, rated PG. Source: https://www.commonsensemedia.org/movie-reviews/poltergeist"
+  },
+  {
+   "slug": "prefontaine",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/prefontaine"
+  },
+  {
+   "slug": "pretty-in-pink",
+   "reason": "CSM age above 12. CSM 14+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/pretty-in-pink"
+  },
+  {
+   "slug": "primer",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/primer"
+  },
+  {
+   "slug": "prom-night-in-mississippi",
+   "reason": "CSM age above 12. CSM 15+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/prom-night-in-mississippi"
+  },
+  {
+   "slug": "puerto-ricans-in-paris",
+   "reason": "R or NC-17 rating. CSM 15+, rated R. Source: https://www.commonsensemedia.org/movie-reviews/puerto-ricans-in-paris"
+  },
+  {
+   "slug": "raazi",
+   "reason": "CSM age above 12. CSM 13+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/raazi"
+  },
+  {
+   "slug": "relationship-goals",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/relationship-goals"
+  },
+  {
+   "slug": "rent",
+   "reason": "CSM age above 12. CSM 14+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/rent"
+  },
+  {
+   "slug": "respect",
+   "reason": "CSM age above 12. CSM 14+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/respect"
+  },
+  {
+   "slug": "rita-moreno-just-a-girl-who-decided-to-go-for-it",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/rita-moreno-just-a-girl-who-decided-to-go-for-it"
+  },
+  {
+   "slug": "roma",
+   "reason": "R or NC-17 rating. CSM 16+, rated R. Source: https://www.commonsensemedia.org/movie-reviews/roma"
+  },
+  {
+   "slug": "roman-j-israel-esq",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/roman-j-israel-esq"
+  },
+  {
+   "slug": "room",
+   "reason": "R or NC-17 rating. CSM 16+, rated R. Source: https://www.commonsensemedia.org/movie-reviews/room"
+  },
+  {
+   "slug": "rosemarys-baby",
+   "reason": "R or NC-17 rating. CSM 16+, rated R. Source: https://www.commonsensemedia.org/movie-reviews/rosemarys-baby"
+  },
+  {
+   "slug": "run-the-race",
+   "reason": "CSM age above 12. CSM 13+, rated PG. Source: https://www.commonsensemedia.org/movie-reviews/run-the-race"
+  },
+  {
+   "slug": "rustin",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/rustin"
+  },
+  {
+   "slug": "rye-lane",
+   "reason": "R or NC-17 rating. CSM 15+, rated R. Source: https://www.commonsensemedia.org/movie-reviews/rye-lane"
+  },
+  {
+   "slug": "salvable",
+   "reason": "R or NC-17 rating. CSM 15+, rated R. Source: https://www.commonsensemedia.org/movie-reviews/salvable"
+  },
+  {
+   "slug": "sarahs-key",
+   "reason": "CSM age above 12. CSM 14+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/sarahs-key"
+  },
+  {
+   "slug": "saturday-church",
+   "reason": "CSM age above 12. CSM 15+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/saturday-church"
+  },
+  {
+   "slug": "saved",
+   "reason": "CSM age above 12. CSM 14+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/saved"
+  },
+  {
+   "slug": "saving-private-ryan",
+   "reason": "R or NC-17 rating. CSM 16+, rated R. Source: https://www.commonsensemedia.org/movie-reviews/saving-private-ryan"
+  },
+  {
+   "slug": "schindlers-list",
+   "reason": "R or NC-17 rating. CSM 15+, rated R. Source: https://www.commonsensemedia.org/movie-reviews/schindlers-list"
+  },
+  {
+   "slug": "scoop-0",
+   "reason": "CSM age above 12. CSM 14+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/scoop-0"
+  },
+  {
+   "slug": "searching",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/searching"
+  },
+  {
+   "slug": "selena-y-los-dinos",
+   "reason": "CSM age above 12. CSM 13+, rated PG. Source: https://www.commonsensemedia.org/movie-reviews/selena-y-los-dinos"
+  },
+  {
+   "slug": "sentenced",
+   "reason": "CSM age above 12. CSM 15+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/sentenced"
+  },
+  {
+   "slug": "september-5",
+   "reason": "R or NC-17 rating. CSM 15+, rated R. Source: https://www.commonsensemedia.org/movie-reviews/september-5"
+  },
+  {
+   "slug": "serenity",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/serenity"
+  },
+  {
+   "slug": "seven-samurai",
+   "reason": "CSM age above 12. CSM 13+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/seven-samurai"
+  },
+  {
+   "slug": "sex-and-the-city-the-movie",
+   "reason": "R or NC-17 rating. CSM 15+, rated R. Source: https://www.commonsensemedia.org/movie-reviews/sex-and-the-city-the-movie"
+  },
+  {
+   "slug": "sierra-burgess-is-a-loser",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/sierra-burgess-is-a-loser"
+  },
+  {
+   "slug": "sing-sing",
+   "reason": "R or NC-17 rating. CSM 15+, rated R. Source: https://www.commonsensemedia.org/movie-reviews/sing-sing"
+  },
+  {
+   "slug": "sister-midnight",
+   "reason": "CSM age above 12. CSM 15+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/sister-midnight"
+  },
+  {
+   "slug": "six-minutes-to-midnight",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/six-minutes-to-midnight"
+  },
+  {
+   "slug": "skyfall",
+   "reason": "CSM age above 12. CSM 14+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/skyfall"
+  },
+  {
+   "slug": "something-new",
+   "reason": "CSM age above 12. CSM 14+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/something-new"
+  },
+  {
+   "slug": "song-sung-blue",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/song-sung-blue"
+  },
+  {
+   "slug": "southside-with-you",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/southside-with-you"
+  },
+  {
+   "slug": "speed-of-life",
+   "reason": "CSM age above 12. CSM 13+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/speed-of-life"
+  },
+  {
+   "slug": "spotlight",
+   "reason": "R or NC-17 rating. CSM 15+, rated R. Source: https://www.commonsensemedia.org/movie-reviews/spotlight"
+  },
+  {
+   "slug": "stand-and-deliver",
+   "reason": "CSM age above 12. CSM 13+, rated PG. Source: https://www.commonsensemedia.org/movie-reviews/stand-and-deliver"
+  },
+  {
+   "slug": "stepmom",
+   "reason": "CSM age above 12. CSM 13+, rated PG-13. Source: https://www.commonsensemedia.org/movie-reviews/stepmom"
+  },
+  {
+   "slug": "steve",
+   "reason": "R or NC-17 rating. CSM 15+, rated R. Source: https://www.commonsensemedia.org/movie-reviews/steve"
+  },
+  {
+   "slug": "steve-jobs",
+   "reason": "R or NC-17 rating. CSM 14+, rated R. Source: https://www.commonsensemedia.org/movie-reviews/steve-jobs"
+  },
+  {
+   "slug": "stormy",
+   "reason": "CSM age above 12. CSM 15+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/stormy"
+  },
+  {
+   "slug": "strong-island",
+   "reason": "CSM age above 12. CSM 13+, rated NR. Source: https://www.commonsensemedia.org/movie-reviews/strong-island"
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",
