@@ -8783,7 +8783,22 @@
   "holiday-in-the-vineyards",
   "home-run-showdown",
   "hoopsyoyo-ruin-christmas",
-  "hoppers"
+  "hoppers",
+  "how-to-dance-in-ohio",
+  "how-to-train-your-dragon-homecoming",
+  "i-am-frankelda",
+  "i-believe-in-santa",
+  "imagine-that",
+  "imba-means-sing",
+  "immutable",
+  "in-search-of-greatness",
+  "in-your-dreams",
+  "inside-the-mind-of-a-cat",
+  "it-could-happen-to-you",
+  "its-a-mad-mad-mad-mad-world",
+  "ivy-bean",
+  "jedi-junior-high",
+  "jingle-and-bells-christmas-star"
  ],
  "skipped": [
   {
@@ -10077,6 +10092,46 @@
   {
    "slug": "hoop-dreams",
    "reason": "Common Sense Media recommends the film for ages 13 and up."
+  },
+  {
+   "slug": "house-of-wax-0",
+   "reason": "Common Sense Media recommends the film for ages 13 and up."
+  },
+  {
+   "slug": "how-to-be-a-latin-lover",
+   "reason": "Common Sense Media recommends the film for ages 13 and up."
+  },
+  {
+   "slug": "i-am-not-your-negro",
+   "reason": "Common Sense Media recommends the film for ages 13 and up."
+  },
+  {
+   "slug": "i-saw-the-tv-glow",
+   "reason": "Common Sense Media recommends the film for ages 13 and up."
+  },
+  {
+   "slug": "if-anything-happens-i-love-you",
+   "reason": "Common Sense Media recommends the film for ages 13 and up."
+  },
+  {
+   "slug": "if-i-had-legs-id-kick-you",
+   "reason": "Rated R. Common Sense Media recommends the film for ages 15 and up."
+  },
+  {
+   "slug": "instructions-not-included",
+   "reason": "Common Sense Media recommends the film for ages 13 and up."
+  },
+  {
+   "slug": "ip-man",
+   "reason": "Rated R. Common Sense Media recommends the film for ages 13 and up."
+  },
+  {
+   "slug": "its-dorothy",
+   "reason": "Common Sense Media recommends the film for ages 13 and up."
+  },
+  {
+   "slug": "jason-nash-is-married",
+   "reason": "Common Sense Media recommends the film for ages 16 and up."
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",
