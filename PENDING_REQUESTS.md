@@ -2035,7 +2035,7 @@ Waiting for Wikipedia (CSM gives only a US or home-release date, a DVD runtime t
 
 Skipped as compilations, not single films: Peanuts Emmy Honored Collection, Pixar Short Films Collection Volume 1 and Pocoyo: Pocoyo Fiesta.
 
-Pooh's Heffalump Halloween Movie (1775) links to Pooh's Heffalump Movie (328) as its sequel. Rudolph's Shiny New Year uses Rankin/Bass to match the other Rankin/Bass specials.
+Pooh's Heffalump Halloween Movie (1767) links to Pooh's Heffalump Movie (328) as its sequel. Rudolph's Shiny New Year uses Rankin/Bass to match the other Rankin/Bass specials.
 
 Requests: none new (all from the batch 2 screen). No posters.
 
