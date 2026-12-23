@@ -235,4 +235,5 @@ const MOVIE_PREREQUISITES = Object.freeze({
   1604: 14, // DreamWorks Dragons: Gift of the Night Fury (2011) <- How to Train Your Dragon (2010)
   1635: 903, // Ghostbusters: Afterlife (2021) <- Ghostbusters II (1989)
   1710: 517, // Megamind vs. The Doom Syndicate (2024) <- Megamind (2010)
+  1767: 328, // Pooh's Heffalump Halloween Movie (2005) <- Pooh's Heffalump Movie (2005)
 });

@@ -1981,3 +1981,117 @@ The backlog has 582 unchecked candidates.
 Checks: see the PR.
 
 Co-authored with Claude.
+
+2026-12-23 (Claude catalog batch 3 of the 250-entry run) — Added 35 titles, nums 1758–1792.
+
+Continues the 250-entry screen from batch 2, covering the next 58 possible films in queue order (Peanuts Emmy Honored Collection through Saving Christmas). Applied in runs of 15, 15 and 5 on one branch.
+
+- 1758 Pee-wee's Playhouse Christmas Special (1988), CSM 6+, 48 min, MGM.
+- 1759 Pegasus: Pony with a Broken Wing (2019), CSM 7+, 87 min, Lionsgate.
+- 1760 Peppa Celebrates Chinese New Year (2019), CSM 3+, 81 min, STX Entertainment.
+- 1761 Perpetual Planet: Heroes of the Ocean (2021), CSM 7+, 52 min, BBC.
+- 1762 Pet Investigators (2025), CSM 8+, 89 min, Shout! Studios.
+- 1763 Pets (2025), CSM 8+, 79 min, Disney.
+- 1764 Pick of the Litter (2018), CSM 6+, 81 min, Sundance Selects.
+- 1765 Planet of the Apes (1968), CSM 12+, 112 min, 20th Century Fox.
+- 1766 Pooh's Grand Adventure: The Search for Christopher Robin (1997), CSM 3+, 70 min, Disney.
+- 1767 Pooh's Heffalump Halloween Movie (2005), CSM 3+, 67 min, Disney.
+- 1768 Powder Pup (2024), CSM 6+, 89 min, Lionsgate.
+- 1769 Pride & Prejudice (2005), CSM 10+, 127 min, Focus Features.
+- 1770 Puppy Party (2009), CSM 2+, 70 min, NCircle Entertainment.
+- 1771 Rab Ne Bana Di Jodi (2008), CSM 10+, 167 min, Yash Raj Films.
+- 1772 Race (2016), CSM 12+, 134 min, Focus Features.
+- 1773 Rafa Márquez: El Capitán (2024), CSM 10+, 82 min, Netflix.
+- 1774 Raiders!: The Story of the Greatest Fan Film Ever Made (2016), CSM 12+, 95 min, Drafthouse Films.
+- 1775 Raising the Bar: The Alma Richards Story (2025), CSM 10+, 103 min, Samuel Goldwyn Films.
+- 1776 Rally Caps (2024), CSM 8+, 96 min, Bridgestone Multimedia.
+- 1777 RBG (2018), CSM 10+, 107 min, Magnolia Pictures.
+- 1778 Rebuilding (2025), CSM 10+, 95 min, Bleecker Street.
+- 1779 Red Heaven (2021), CSM 10+, 83 min, Utopia Films.
+- 1780 Rise (2022), CSM 10+, 111 min, Disney.
+- 1781 Rise Again: Tulsa and the Red Summer (2021), CSM 10+, 90 min, National Geographic.
+- 1782 Robin Roberts Presents: Mahalia (2021), CSM 10+, 106 min, Lifetime.
+- 1783 Rock Dog 3: Battle the Beat (2023), CSM 6+, 87 min, Lionsgate.
+- 1784 Roving Mars (2006), CSM 8+, 40 min, Disney.
+- 1785 Ruby Bridges (1998), CSM 10+, 96 min, Disney.
+- 1786 Ruby's Studio: The Siblings Show (2015), CSM 4+, 40 min, The Mother Company.
+- 1787 Rudolph's Shiny New Year (1976), CSM 3+, 50 min, Rankin/Bass.
+- 1788 Run, Tiger, Run! (2022), CSM 7+, 90 min, Vision Films.
+- 1789 Sacred Soil: The Piney Woods School Story (2024), CSM 10+, 105 min, Hulu.
+- 1790 Santa's Apprentice (2010), CSM 6+, 80 min, The Weinstein Company.
+- 1791 Santa's Magic Toy Bag (2014), CSM 3+, 30 min, Imagicom.
+- 1792 Saving Christmas (2024), CSM 7+, 101 min, Vision Films.
+
+Held for Tony:
+
+- **Polite Society.** CSM 12+, PG-13, violence, sex and language all scored 4.
+- **Project Hail Mary.** CSM 12+, PG-13, violence scored 4.
+- **Radio Days.** CSM 12+, violence, sex and drinking scored 4. CSM lists no studio.
+- **Ready Player One.** CSM 12+, PG-13, violence scored 4.
+- **Renaissance: A Film by Beyoncé.** CSM 11+, language scored 4.
+- **Saint Judy.** CSM 11+, PG-13, language scored 4.
+
+Waiting for Wikipedia (CSM gives only a US or home-release date, a DVD runtime that includes extra episodes, or no studio): Peter and the Wolf, Petite Maman, Phantom Boy, Phineas and Ferb: Mission Marvel, Phineas and Ferb: Star Wars, Portrait of an Artist: Stephen Curry, Poupelle of Chimney Town, Pressure Cooker, Rabbit School: Guardians of the Golden Egg, Red Dog, Red Shoes and the Seven Dwarfs, Riverdance: The Animated Adventure and Robot Dreams.
+
+Skipped as compilations, not single films: Peanuts Emmy Honored Collection, Pixar Short Films Collection Volume 1 and Pocoyo: Pocoyo Fiesta.
+
+Pooh's Heffalump Halloween Movie (1767) links to Pooh's Heffalump Movie (328) as its sequel. Rudolph's Shiny New Year uses Rankin/Bass to match the other Rankin/Bass specials.
+
+Requests: none new (all from the batch 2 screen). No posters.
+
+Co-authored with Claude.
+
+2026-12-23 (Claude catalog batch 4 of the 250-entry run) — Added 32 titles, nums 1793–1824.
+
+Finishes the 250-entry screen from batch 2, covering the last 50 possible films in queue order (School of Magical Animals through Sully). Applied in runs of 15, 15 and 2 on one branch.
+
+- 1793 Scooby-Doo: Camp Scare (2010), CSM 6+, 75 min, Warner Bros. Animation.
+- 1794 Scooby-Doo! Music of the Vampire (2012), CSM 8+, 79 min, Warner Bros. Animation.
+- 1795 Sea Lions of the Galapagos (2025), CSM 5+, 83 min, Disney.
+- 1796 Second Chances (2010), CSM 8+, 107 min, Bridgestone Multimedia.
+- 1797 Secrets of the Neanderthals (2024), CSM 10+, 80 min, Netflix.
+- 1798 Sense and Sensibility (1995), CSM 10+, 136 min, Sony Pictures.
+- 1799 Sesame Street Presents: Follow That Bird (1985), CSM 4+, 88 min, Warner Bros..
+- 1800 Shane (1953), CSM 10+, 118 min, Paramount Pictures.
+- 1801 She Rises Up (2024), CSM 10+, 91 min, Abramorama.
+- 1802 She's the Man (2006), CSM 12+, 105 min, DreamWorks.
+- 1803 Shorts (2009), CSM 7+, 89 min, Warner Bros..
+- 1804 Sing, Dance, Act: Kabuki Featuring Toma Ikuta (2022), CSM 8+, 87 min, Netflix.
+- 1805 Sing: Thriller (2024), CSM 5+, 11 min, Universal Pictures.
+- 1806 Sky Captain and the World of Tomorrow (2004), CSM 8+, 106 min, Paramount Pictures.
+- 1807 Sneakerella (2022), CSM 8+, 111 min, Disney.
+- 1808 Snoopy Presents: It's the Small Things, Charlie Brown (2022), CSM 5+, 38 min, Apple Original Films.
+- 1809 Snow 2: Brain Freeze (2009), CSM 5+, 86 min, ABC Family.
+- 1810 Snow Buddies (2008), CSM 5+, 70 min, Disney.
+- 1811 Something to Stand for with Mike Rowe (2024), CSM 8+, 96 min, Fathom Entertainment.
+- 1812 Somewhere in Time (1980), CSM 12+, 104 min, Universal Pictures.
+- 1813 Soul on Fire (2025), CSM 8+, 111 min, Affirm Films.
+- 1814 Spelling the Dream (2020), CSM 8+, 82 min, Netflix.
+- 1815 Stan Lee's Mighty 7: Beginnings (2014), CSM 8+, 90 min, Gaiam.
+- 1816 Stan & Ollie (2018), CSM 10+, 97 min, Sony Pictures Classics.
+- 1817 Standout: The Ben Kjar Story (2026), CSM 10+, 99 min, Angel Studios.
+- 1818 Star Trek IV: The Voyage Home (1986), CSM 10+, 119 min, Paramount Pictures.
+- 1819 Star Trek: The Motion Picture (1979), CSM 8+, 143 min, Paramount Pictures.
+- 1820 Star Wars Rebels: Spark of Rebellion (2014), CSM 8+, 43 min, Lucasfilm.
+- 1821 Starbeam: Halloween Hero (2020), CSM 4+, 33 min, Netflix.
+- 1822 Stargirl (2020), CSM 10+, 104 min, Disney.
+- 1823 Storks (2016), CSM 6+, 100 min, Warner Bros..
+- 1824 Sully (2016), CSM 12+, 96 min, Warner Bros..
+
+Held for Tony:
+
+- **Scrapper.** CSM 11+, violence scored 4.
+- **Star Trek Into Darkness.** CSM 12+, PG-13, violence scored 4.
+- **Stray Kids: The dominATE Experience.** CSM 11+, language scored 4.
+
+Waiting for Wikipedia (CSM gives only a US or home-release date, a DVD runtime that includes extra episodes, or no usable studio): School of Magical Animals, Sesame Street: Elmo's Playdate, Sesame Street Kids' Guide to Life: Big Bird Gets Lost (CSM review details need a manual check), Sesame Street's 50th Anniversary Celebration, Shaolin Soccer, Shipwrecked, Sirocco and the Kingdom of Winds, Snow, Sofia the First: Once Upon a Princess, Sofia the First: The Curse of Princess Ivy, Stagecoach and Strictly Ballroom (CSM lists the home-video label, not the film's distributor).
+
+Skipped as compilations, not single films: Schoolhouse Rock, Sesame Street: Be a Good Sport and Sesame Street: P Is for Princess.
+
+Sing: Thriller uses Universal Pictures to match Sing 2. Star Wars Rebels: Spark of Rebellion uses Lucasfilm to match the other Star Wars entries. Something to Stand for with Mike Rowe uses Fathom Entertainment, the name already in the catalog. The two Star Trek films are not linked as a series, since the films between them are not in the catalog.
+
+Requests: none new (all from the batch 2 screen). No posters.
+
+Checks: see the PR.
+
+Co-authored with Claude.
