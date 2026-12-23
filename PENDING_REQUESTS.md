@@ -1850,3 +1850,67 @@ The catalog bundle build, data version stamp, catalog validator, guidance valida
 PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/329) and [flags](https://github.com/tokim25/movie-app-repo/pull/330).
 
 Co-authored with ChatGPT.
+
+2026-12-23 (Claude catalog batch 1 of the 250-entry run) — Added 40 titles, nums 1675–1714.
+
+Tony asked for the next 250 backlog entries to be screened and added in batches of up to 50. This batch covers queue entries 155 to 254 (index 154 onward after batch 29). The batch tools cap a run at 15, so the titles were applied in three runs of 15, 15 and 10 on one branch.
+
+- 1675 Jiro Dreams of Sushi (2011), CSM 11+, 81 min, Magnolia Pictures. Poster verified.
+- 1676 Jonas Brothers: The 3D Concert Experience (2009), CSM 7+, 76 min, Disney.
+- 1677 Journey to Space (2015), CSM 8+, 45 min, Shout! Factory.
+- 1678 Journey to the Christmas Star (2012), CSM 7+, 80 min, Vertical Entertainment.
+- 1679 Jungle Cry (2022), CSM 8+, 117 min, Jungle Cry LLC.
+- 1680 Jurassic Tale (2022), CSM 6+, 82 min, Lionsgate.
+- 1681 Justin Bieber: Our World (2021), CSM 10+, 94 min, Amazon Studios.
+- 1682 Justin Bieber's Believe (2013), CSM 7+, 92 min, Open Road Films.
+- 1683 Justin Morgan Had a Horse (1972), CSM 6+, 91 min, Disney.
+- 1684 K-POPS! (2026), CSM 10+, 116 min, Aura Entertainment.
+- 1685 Kabhi Khushi Kabhie Gham... (2001), CSM 10+, 210 min, Yash Raj Films.
+- 1686 Karate Kid: Legends (2025), CSM 10+, 94 min, Sony Pictures.
+- 1687 Karen Kingsbury's The Christmas Ring (2025), CSM 10+, 103 min, Fathom Entertainment.
+- 1688 Katy Perry: Part of Me (2012), CSM 10+, 97 min, Insurge Pictures.
+- 1689 Kindness Is Contagious (2015), CSM 9+, 75 min, Docurama.
+- 1690 Knock Down the House (2019), CSM 12+, 86 min, Netflix.
+- 1691 La Leyenda de la Llorona (2011), CSM 8+, 74 min, Anima Estudios.
+- 1692 La Leyenda del Chupacabras (2016), CSM 8+, 81 min, Pantelion Films.
+- 1693 Ladies First (2017), CSM 10+, 39 min, Netflix.
+- 1694 Lagaan: Once Upon a Time in India (2001), CSM 11+, 224 min, Sony Pictures Classics.
+- 1695 Like Mike (2002), CSM 7+, 100 min, 20th Century Fox.
+- 1696 Like Mike 2: Streetball (2006), CSM 8+, 95 min, 20th Century Fox.
+- 1697 Lili (1953), CSM 6+, 83 min, Warner Bros.
+- 1698 Lilo & Stitch (2025), CSM 6+, 108 min, Disney.
+- 1699 Linsanity (2014), CSM 9+, 88 min, Ketchup Entertainment.
+- 1700 Little Darlings: The Movie (2022), CSM 8+, 105 min, Sky Cinema.
+- 1701 Lost in Starlight (2025), CSM 10+, 98 min, Netflix.
+- 1702 Lost on a Mountain in Maine (2024), CSM 10+, 98 min, Blue Fox Entertainment.
+- 1703 Lyle, Lyle, Crocodile (2022), CSM 6+, 106 min, Sony Pictures.
+- 1704 Madly Madagascar (2013), CSM 5+, 22 min, DreamWorks.
+- 1705 Magic Camp (2020), CSM 8+, 100 min, Disney.
+- 1706 Magnetosphere (2024), CSM 10+, 89 min, Freestyle Digital Media.
+- 1707 Maid in Manhattan (2002), CSM 11+, 104 min, Sony Pictures.
+- 1708 Maleficent: Mistress of Evil (2019), CSM 10+, 118 min, Disney.
+- 1709 Max (2015), CSM 11+, 111 min, Warner Bros.
+- 1710 Megamind vs. The Doom Syndicate (2024), CSM 6+, 86 min, DreamWorks.
+- 1711 Menashe (2017), CSM 10+, 82 min, A24.
+- 1712 Merry Madagascar (2009), CSM 6+, 30 min, DreamWorks.
+- 1713 Michael Jackson's This Is It (2009), CSM 10+, 112 min, Sony Pictures.
+- 1714 Mickey Mouse Clubhouse: Road Rally (2010), CSM 3+, 70 min, Disney.
+
+Held for Tony:
+
+- **Men in Black** and **Men in Black: International.** CSM 12+, PG-13, violence scored 4.
+- **Look Back.** CSM 11+, PG-13, violence scored 4. Anime about grief after a violent death.
+- **Kaathal - The Core.** CSM 10+, all four content scores at 3. An Indian drama about a wife divorcing her gay husband; CSM calls the topics mature, so the family audience is unclear.
+- **Little Amélie or the Character of Rain.** CSM 9+, violence scored 4. A young child appears to attempt suicide, and the film leaves it unclear whether she slipped.
+
+Waiting for Wikipedia (CSM gives only a home-release date or no runtime, so the original year or runtime is unconfirmed): Kuch Kuch Hota Hai, Leap!, Lego Star Wars: The Empire Strikes Out, Long Way North, Lost and Found, Lotte from Gadgetville, Maya the Bee Movie, Meet Me Next Christmas, Mia and the Migoo, and King: Man of Peace in a Time of War (CSM lists no studio). They stay unchecked in the queue.
+
+Skipped as not standalone films: Mickey Mouse Clubhouse: Mickey's Monster Musical (DVD of three episodes) and March On! The Day My Brother Martin Changed the World (DVD of four storybook readings).
+
+Requests: 100 CSM review pages, 3 Wikipedia API lookups and 3 Wikipedia or Wikimedia page requests. Wikipedia returned HTTP 429 on the third page request, which blocked the rate guard for the rest of the UTC day. Years, runtimes and studios for 39 titles therefore come from the CSM reviews (runtime source `commonsensemedia:<slug>`), and only Jiro Dreams of Sushi has a poster. Linsanity's year comes from CSM's home-release date and should be checked against Wikipedia in the poster backfill.
+
+The backlog has 758 unchecked candidates.
+
+Checks: the catalog bundle build, data version stamp, catalog validator, guidance validator and all 21 unit tests passed. Playwright passed 326 of 327. The one failure ("renders without console errors and shows the full catalog") also fails on a clean master checkout here because the sandbox network blocks the Sentry and poster hosts.
+
+Co-authored with Claude.
