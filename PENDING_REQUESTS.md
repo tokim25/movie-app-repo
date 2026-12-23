@@ -1981,3 +1981,62 @@ The backlog has 582 unchecked candidates.
 Checks: see the PR.
 
 Co-authored with Claude.
+
+2026-12-23 (Claude catalog batch 3 of the 250-entry run) — Added 35 titles, nums 1758–1792.
+
+Continues the 250-entry screen from batch 2, covering the next 58 possible films in queue order (Peanuts Emmy Honored Collection through Saving Christmas). Applied in runs of 15, 15 and 5 on one branch.
+
+- 1758 Pee-wee's Playhouse Christmas Special (1988), CSM 6+, 48 min, MGM.
+- 1759 Pegasus: Pony with a Broken Wing (2019), CSM 7+, 87 min, Lionsgate.
+- 1760 Peppa Celebrates Chinese New Year (2019), CSM 3+, 81 min, STX Entertainment.
+- 1761 Perpetual Planet: Heroes of the Ocean (2021), CSM 7+, 52 min, BBC.
+- 1762 Pet Investigators (2025), CSM 8+, 89 min, Shout! Studios.
+- 1763 Pets (2025), CSM 8+, 79 min, Disney.
+- 1764 Pick of the Litter (2018), CSM 6+, 81 min, Sundance Selects.
+- 1765 Planet of the Apes (1968), CSM 12+, 112 min, 20th Century Fox.
+- 1766 Pooh's Grand Adventure: The Search for Christopher Robin (1997), CSM 3+, 70 min, Disney.
+- 1767 Pooh's Heffalump Halloween Movie (2005), CSM 3+, 67 min, Disney.
+- 1768 Powder Pup (2024), CSM 6+, 89 min, Lionsgate.
+- 1769 Pride & Prejudice (2005), CSM 10+, 127 min, Focus Features.
+- 1770 Puppy Party (2009), CSM 2+, 70 min, NCircle Entertainment.
+- 1771 Rab Ne Bana Di Jodi (2008), CSM 10+, 167 min, Yash Raj Films.
+- 1772 Race (2016), CSM 12+, 134 min, Focus Features.
+- 1773 Rafa Márquez: El Capitán (2024), CSM 10+, 82 min, Netflix.
+- 1774 Raiders!: The Story of the Greatest Fan Film Ever Made (2016), CSM 12+, 95 min, Drafthouse Films.
+- 1775 Raising the Bar: The Alma Richards Story (2025), CSM 10+, 103 min, Samuel Goldwyn Films.
+- 1776 Rally Caps (2024), CSM 8+, 96 min, Bridgestone Multimedia.
+- 1777 RBG (2018), CSM 10+, 107 min, Magnolia Pictures.
+- 1778 Rebuilding (2025), CSM 10+, 95 min, Bleecker Street.
+- 1779 Red Heaven (2021), CSM 10+, 83 min, Utopia Films.
+- 1780 Rise (2022), CSM 10+, 111 min, Disney.
+- 1781 Rise Again: Tulsa and the Red Summer (2021), CSM 10+, 90 min, National Geographic.
+- 1782 Robin Roberts Presents: Mahalia (2021), CSM 10+, 106 min, Lifetime.
+- 1783 Rock Dog 3: Battle the Beat (2023), CSM 6+, 87 min, Lionsgate.
+- 1784 Roving Mars (2006), CSM 8+, 40 min, Disney.
+- 1785 Ruby Bridges (1998), CSM 10+, 96 min, Disney.
+- 1786 Ruby's Studio: The Siblings Show (2015), CSM 4+, 40 min, The Mother Company.
+- 1787 Rudolph's Shiny New Year (1976), CSM 3+, 50 min, Rankin/Bass.
+- 1788 Run, Tiger, Run! (2022), CSM 7+, 90 min, Vision Films.
+- 1789 Sacred Soil: The Piney Woods School Story (2024), CSM 10+, 105 min, Hulu.
+- 1790 Santa's Apprentice (2010), CSM 6+, 80 min, The Weinstein Company.
+- 1791 Santa's Magic Toy Bag (2014), CSM 3+, 30 min, Imagicom.
+- 1792 Saving Christmas (2024), CSM 7+, 101 min, Vision Films.
+
+Held for Tony:
+
+- **Polite Society.** CSM 12+, PG-13, violence, sex and language all scored 4.
+- **Project Hail Mary.** CSM 12+, PG-13, violence scored 4.
+- **Radio Days.** CSM 12+, violence, sex and drinking scored 4. CSM lists no studio.
+- **Ready Player One.** CSM 12+, PG-13, violence scored 4.
+- **Renaissance: A Film by Beyoncé.** CSM 11+, language scored 4.
+- **Saint Judy.** CSM 11+, PG-13, language scored 4.
+
+Waiting for Wikipedia (CSM gives only a US or home-release date, a DVD runtime that includes extra episodes, or no studio): Peter and the Wolf, Petite Maman, Phantom Boy, Phineas and Ferb: Mission Marvel, Phineas and Ferb: Star Wars, Portrait of an Artist: Stephen Curry, Poupelle of Chimney Town, Pressure Cooker, Rabbit School: Guardians of the Golden Egg, Red Dog, Red Shoes and the Seven Dwarfs, Riverdance: The Animated Adventure and Robot Dreams.
+
+Skipped as compilations, not single films: Peanuts Emmy Honored Collection, Pixar Short Films Collection Volume 1 and Pocoyo: Pocoyo Fiesta.
+
+Pooh's Heffalump Halloween Movie (1775) links to Pooh's Heffalump Movie (328) as its sequel. Rudolph's Shiny New Year uses Rankin/Bass to match the other Rankin/Bass specials.
+
+Requests: none new (all from the batch 2 screen). No posters.
+
+Co-authored with Claude.
