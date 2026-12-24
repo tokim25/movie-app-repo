@@ -1711,6 +1711,14 @@ const MOVIE_POSTERS = Object.freeze({
   1837: {"u":"https://upload.wikimedia.org/wikipedia/en/5/5e/Babysitters_club_film.jpg","w":258,"h":384,"p":"The Baby-Sitters Club (film)"},
   1838: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/er0Gth3Tr279hFq1xeKdYxhcleO.jpg","w":500,"h":750,"id":1046032}},
   1839: {"u":"https://upload.wikimedia.org/wikipedia/en/5/51/Black_stallion_poster.jpg","w":266,"h":375,"p":"The Black Stallion (film)"},
+  1571: {"u":"https://upload.wikimedia.org/wikipedia/en/f/f7/Children_of_heaven.jpg","w":260,"h":383,"p":"Children of Heaven (1997 film)"},
+  1574: {"u":"https://upload.wikimedia.org/wikipedia/en/e/e9/Ciao_Alberto_poster.png","w":283,"h":351,"p":"Ciao Alberto"},
+  1579: {"u":"https://upload.wikimedia.org/wikipedia/en/7/75/Contact_ver2.jpg","w":259,"h":385,"p":"Contact (1997 American film)"},
+  1580: {"u":"https://upload.wikimedia.org/wikipedia/en/5/54/CuriousGeorge2-FollowThatMonkey.PNG","w":264,"h":377,"p":"Curious George 2: Follow That Monkey!"},
+  1581: {"u":"https://upload.wikimedia.org/wikipedia/en/2/24/Dads_poster.jpg","w":258,"h":387,"p":"Dads (film)"},
+  1583: {"u":"https://upload.wikimedia.org/wikipedia/en/9/99/Dangal_Poster.jpg","w":262,"h":379,"p":"Dangal (2016 film)"},
+  1585: {"u":"https://upload.wikimedia.org/wikipedia/commons/1/16/Darby_o_gill_and_the_little_people.jpg","w":493,"h":755,"p":"Darby O'Gill and the Little People"},
+  1586: {"u":"https://upload.wikimedia.org/wikipedia/en/8/80/Dave_poster.jpg","w":259,"h":385,"p":"Dave (film)"},
 });
 // MOVIE_GUIDANCE: per-movie content guidance for "Check a worry" and the
 // Pre-Show card on Tonight's pick, keyed by movie `num` (as a string).
