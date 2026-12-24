@@ -2095,3 +2095,70 @@ Requests: none new (all from the batch 2 screen). No posters.
 Checks: see the PR.
 
 Co-authored with Claude.
+
+2026-12-24 (Codex catalog batch) — Added 15 titles, nums 1825–1839.
+
+- 1825 Summerland (2020), CSM 10+, 99 min, IFC Films. Poster unavailable.
+- 1826 Super Buddies (2013), CSM 5+, 81 min, Disney. Poster verified.
+- 1827 Super Monsters and the Wish Star (2018), CSM 4+, 27 min, Netflix. Poster verified with TMDB fallback.
+- 1828 Surviving Paradise: A Family Tale (2022), CSM 10+, 79 min, Netflix. Poster verified with TMDB fallback.
+- 1829 Tale of the Forest Unicorn (2025), CSM 8+, 82 min, Prime Video. Poster verified with TMDB fallback.
+- 1830 Tall Girl (2019), CSM 12+, 102 min, Netflix. Poster verified.
+- 1831 Taylor Swift: Reputation Stadium Tour (2018), CSM 10+, 125 min, Netflix. Poster verified with TMDB fallback.
+- 1832 Taylor Swift: The 1989 World Tour Live (2015), CSM 10+, 132 min, Apple Music. Poster verified with TMDB fallback.
+- 1833 Teacher's Pet (2004), CSM 5+, 74 min, Disney. Poster verified.
+- 1834 Team Hot Wheels: Origin of Awesome (2014), CSM 6+, 78 min, Mattel Playground Productions. Poster unavailable.
+- 1835 Teen Titans Go! vs. Teen Titans (2019), CSM 8+, 77 min, Warner Bros. Animation. Poster verified.
+- 1836 The Archies (2023), CSM 10+, 144 min, Netflix. Poster verified.
+- 1837 The Baby-Sitters Club (1995), CSM 9+, 94 min, Sony Pictures. Poster verified.
+- 1838 The Bad Guys: A Very Bad Holiday (2023), CSM 6+, 25 min, DreamWorks. Poster verified with TMDB fallback.
+- 1839 The Black Stallion (1979), CSM 8+, 118 min, MGM. Poster verified.
+
+- **Summer of the Colt.** CSM gives a 1991 theatrical date and a later 2007 home release, but the available review does not establish the original release of this Argentine ranch film or distinguish its Phase 4 credit from the later home-video edition. Hold until the original edition and studio are verified.
+- **Superman: Last Son of Krypton.** The CSM review calls this the opening installment of the animated series and gives a 64-minute edition. Hold until the original standalone special broadcast and its runtime can be distinguished from a compilation of the pilot episodes.
+- **Super/Man: The Christopher Reeve Story.** CSM 11+, with language scored 4. The documentary includes repeated strong profanity, footage and discussion of Reeve's near-fatal riding accident, and references to suicide and death. Hold for family audience judgment.
+- **Swades.** CSM confirms its 2004 theatrical release and 210-minute runtime, but the studio field is empty. CSM also scores drinking, drugs, and smoking at 4 for recurring cigarette smoking and a scene with hookah. Hold for studio verification and family audience judgment.
+- **Take the Money and Run.** CSM 11+. This comedy follows a career criminal and includes offscreen killing, sexual blackmail, implied nudity and sex, gunfire, and ethnic stereotypes used as jokes. Hold for family audience judgment.
+- **Tall Tales from the Magical Garden of Antoon Krings.** CSM reviews an 88-minute English-language release and lists a January 2019 streaming date. The original theatrical year and the relationship between the French and English editions still need verification.
+- **Tekken: The Motion Picture.** CSM 8+, with violence and language both scored 3. The flashback shows a father trying to kill his young son by throwing him from a cliff. The son grows up seeking to kill him in return, and the martial-arts fights include visible spurts of blood. Hold for family audience judgment.
+- **That Sugar Film.** CSM 10+. The documentary shows a teenager's painful dental surgery in graphic detail, with blood and all of his teeth being removed. The program also discusses nicotine and cocaine. Hold for family audience judgment.
+- **The 39 Steps.** The CSM review confirms the 1935 Hitchcock film, and the listed studio is Criterion Collection, the home-video label associated with its 2012 release. The original production or theatrical distribution credit still needs verification.
+- **The 5th Quarter.** CSM 11+. A car crash kills a 15-year-old and leaves other teenagers visibly injured and bleeding. The film spends much of its first half on the family's grief, and the older brother repeatedly turns to drinking. Hold for family audience judgment.
+- **The Adventures of Tintin.** CSM 9+, with drinking scored 4. Captain Haddock drinks and acts drunk through much of the film, and the sustained action includes a fatal shooting with visible blood. Hold for family audience judgment.
+- **The Ballad of Wallis Island.** CSM recommends ages 12 and up and scores both language and drinking, drugs, and smoking at 4. The PG-13 film includes profanity, a character returning to cigarette smoking, and alcohol use. Grief and a deceptive reunion between former partners are central to the story.
+- **The Basket.** CSM lists a May 2000 theatrical date and an unusually long 150-minute runtime. The original release date and running time need an independent check before adding this film. The review also describes wartime flashbacks with civilian deaths, grief, and prejudice.
+- **The Big Wish.** CSM recommends ages 9 and up but scores violence at 4, with brawls using broken bottles, giants wielding axes, and attacks by lost souls. CSM gives only a February 2020 release date for the reviewed edition, so the original release year also needs confirmation.
+- **Sunset Boulevard.** Common Sense Media recommends the film for ages 13 and up.
+- **Superboys of Malegaon.** Common Sense Media recommends the film for ages 13 and up.
+- **Sylvie's Love.** Common Sense Media recommends the film for ages 13 and up.
+- **Tapawingo.** Common Sense Media recommends the film for ages 13 and up.
+- **Teen Spirit.** CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/teen-spirit
+- **Teen Wolf (1985).** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/teen-wolf-1985
+- **Terry McMillan Presents: Forever.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/terry-mcmillan-presents-forever
+- **Terry McMillan Presents: Tempted by Love.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/terry-mcmillan-presents-tempted-by-love
+- **The 11th Hour.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/the-11th-hour
+- **The Adventures of Batman and Robin: The Penguin.** Compilation of two separate television episodes, Birds of a Feather and The Mechanic, rather than a standalone film.
+- **The Alpinist.** CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/the-alpinist
+- **The Amazing Adventures of Mary-Kate and Ashley.** A home-video anthology of three separate television episodes, rather than a standalone film.
+- **The Amazing Digital Circus: The Last Act.** The CSM review identifies the theatrical presentation as the final two episodes of the YouTube series shown together. It is an episode compilation.
+- **The Ballad of Lefty Brown.** The film is rated R and CSM recommends it for ages 15 and up.
+- **The Banker.** Common Sense Media recommends the film for ages 13 and up.
+- **The Banshees of Inisherin.** The film is rated R and CSM recommends it for ages 15 and up.
+- **The Beast.** Common Sense Media recommends the film for ages 14 and up.
+- **The Birds.** Common Sense Media recommends the film for ages 13 and up.
+
+The backlog has 476 unchecked candidates.
+
+This batch reviewed backlog positions 216–262. It used 47 live Common Sense Media review pages and reused 0 saved reviews.
+
+After the 350-position screen recorded in #333, the next unchecked entry on current master was Summer of the Colt. This run screened 50 positions with 50 live Common Sense Media review requests. The selected batch ends with The Black Stallion. Three later reviews are saved for the next run.
+
+Eight Wikipedia page requests and eight Wikimedia image requests produced seven verified portrait posters. Twenty TMDB requests produced six additional exact title-and-year matches with verified image responses and visually checked posters. Summerland and Team Hot Wheels: Origin of Awesome use the in-app poster placeholder. The shared source guard recorded no stops.
+
+Catalog preflight rejected proposed automatic violence adjustments for the age-10 and age-12 films Surviving Paradise: A Family Tale and Tall Girl. Both films stay on the rule's automatic-flags hold. Their detailed guidance was retained, and the draft adjustments were removed before applying the catalog data.
+
+The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 327 Playwright tests all passed locally. The flags dry run and apply completed. The catalog bundle build, data version stamp, catalog validator, guidance validator, 21 unit tests and 327 Playwright tests all passed locally.
+
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/334) and [flags](https://github.com/tokim25/movie-app-repo/pull/335).
+
+Co-authored with ChatGPT.
