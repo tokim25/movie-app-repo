@@ -8963,7 +8963,120 @@
   "the-archies",
   "the-baby-sitters-club",
   "the-bad-guys-a-very-bad-holiday",
-  "the-black-stallion"
+  "the-black-stallion",
+  "the-black-stallion-returns",
+  "the-bloody-hundredth",
+  "the-boxtrolls",
+  "the-boy-who-could-fly",
+  "the-brave-little-toaster-goes-to-mars",
+  "the-caine-mutiny",
+  "the-care-bears-big-wish-movie",
+  "the-carpenter",
+  "the-chosen",
+  "the-christmas-project",
+  "the-christmas-toy",
+  "the-crimson-pirate",
+  "the-dam-busters",
+  "the-day-the-earth-blew-up-a-looney-tunes-movie",
+  "the-diary-of-anne-frank",
+  "the-diary-of-anne-frank-2009",
+  "the-dog-who-saved-christmas",
+  "the-elephant-whisperers",
+  "the-endless-summer",
+  "the-express",
+  "the-farmer-and-the-belle-saving-santaland",
+  "the-farthest-voyager-in-space",
+  "the-gabby-douglas-story",
+  "the-general-1927",
+  "the-gold-rush",
+  "the-great-dictator",
+  "the-great-turkey-town-miracle",
+  "the-history-of-future-folk",
+  "the-hound-of-the-baskervilles-1939",
+  "the-hundred-foot-journey",
+  "the-journey-of-henry-box-brown",
+  "the-kings-daughter",
+  "the-lamp",
+  "the-last-man-on-the-moon",
+  "the-last-of-the-sea-women",
+  "the-last-starfighter",
+  "the-life-and-death-of-colonel-blimp",
+  "the-lion-guard-return-of-the-roar",
+  "the-little-penguin-pororos-dinosaur-island-adventure",
+  "the-little-vampire",
+  "the-longshots",
+  "the-magic-snowflake",
+  "the-magicians-elephant",
+  "the-man-in-the-white-suit",
+  "the-man-who-invented-christmas",
+  "the-mars-generation",
+  "the-martha-mitchell-effect",
+  "the-most-dangerous-year",
+  "the-nativity-story",
+  "the-nutty-professor-1963",
+  "the-oogieloves-in-the-big-balloon-adventure",
+  "the-painting",
+  "the-passion-live",
+  "the-perfect-candidate",
+  "the-perfect-game",
+  "the-pink-panther",
+  "the-pride-of-the-yankees",
+  "the-princess-switch-switched-again",
+  "the-princess-twins-of-legendale",
+  "the-pursuit-of-happyness",
+  "the-quiet-man",
+  "the-race-to-save-the-world",
+  "the-real-right-stuff",
+  "the-reason-i-jump",
+  "the-reluctant-dragon",
+  "the-remains-of-the-day",
+  "the-sandlot-3-heading-home",
+  "the-simone-biles-story-courage-to-soar",
+  "the-space-race",
+  "the-spiderwick-chronicles",
+  "the-swan-princess-kingdom-of-music",
+  "the-tale-of-silyan",
+  "the-ten-commandments-2007",
+  "the-tigers-apprentice",
+  "the-truman-show",
+  "the-voyages-of-young-doctor-dolittle",
+  "the-wiz-live",
+  "the-wonderful-story-of-henry-sugar",
+  "the-yearling",
+  "the-young-black-stallion",
+  "the-youth-governor",
+  "thomas-and-the-magic-railroad",
+  "thomas-friends-big-world-big-adventures-the-movie",
+  "thomas-friends-tale-of-the-brave",
+  "those-magnificent-men-in-their-flying-machines",
+  "thunder-and-the-house-of-magic",
+  "thunder-soul",
+  "tiger",
+  "time-for-ilhan",
+  "time-hoppers-the-silk-road",
+  "time-to-choose",
+  "tinsel-town",
+  "tiny-shoulders-rethinking-barbie",
+  "tom-and-jerry-a-nutcracker-tale",
+  "tom-and-jerry-back-to-oz",
+  "tom-and-jerry-the-lost-dragon",
+  "tom-and-jerry-the-wizard-of-oz",
+  "tom-and-jerrys-giant-adventure",
+  "tom-jerry-blast-off-to-mars",
+  "tom-jerry-cowboy-up",
+  "tomorrow",
+  "top-secret",
+  "touch-the-wall",
+  "transformers-rise-of-the-beasts",
+  "trolls-holiday",
+  "twelve-0",
+  "unbroken-2023",
+  "undefeated",
+  "usa-94-brazils-return-to-glory",
+  "usain-bolt-the-fastest-man-alive",
+  "veer-zaara",
+  "veggietales-celery-night-fever",
+  "veggietales-madame-blueberry"
  ],
  "skipped": [
   {
@@ -10925,6 +11038,306 @@
   {
    "slug": "the-birds",
    "reason": "Common Sense Media recommends the film for ages 13 and up."
+  },
+  {
+   "slug": "the-bobs-burgers-movie",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-bobs-burgers-movie"
+  },
+  {
+   "slug": "the-boys-in-the-boat",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-boys-in-the-boat"
+  },
+  {
+   "slug": "the-command",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-command"
+  },
+  {
+   "slug": "the-cowboys",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-cowboys"
+  },
+  {
+   "slug": "the-cuban",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-cuban"
+  },
+  {
+   "slug": "the-curse-of-la-llorona",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/the-curse-of-la-llorona"
+  },
+  {
+   "slug": "the-eyes-of-tammy-faye",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-eyes-of-tammy-faye"
+  },
+  {
+   "slug": "the-fabelmans",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-fabelmans"
+  },
+  {
+   "slug": "the-fire-inside",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-fire-inside"
+  },
+  {
+   "slug": "the-girl-on-the-train",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/the-girl-on-the-train"
+  },
+  {
+   "slug": "the-good-the-bad-and-the-ugly",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/the-good-the-bad-and-the-ugly"
+  },
+  {
+   "slug": "the-gray-man",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-gray-man"
+  },
+  {
+   "slug": "the-great-debaters",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-great-debaters"
+  },
+  {
+   "slug": "the-half-of-it",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-half-of-it"
+  },
+  {
+   "slug": "the-hate-u-give",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-hate-u-give"
+  },
+  {
+   "slug": "the-high-note",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-high-note"
+  },
+  {
+   "slug": "the-holiday",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-holiday"
+  },
+  {
+   "slug": "the-hunting-ground",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-hunting-ground"
+  },
+  {
+   "slug": "the-juggler",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-juggler"
+  },
+  {
+   "slug": "the-killing-of-kenneth-chamberlain",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-killing-of-kenneth-chamberlain"
+  },
+  {
+   "slug": "the-killing-of-two-lovers",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/the-killing-of-two-lovers"
+  },
+  {
+   "slug": "the-kissing-booth",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-kissing-booth"
+  },
+  {
+   "slug": "the-last-days",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-last-days"
+  },
+  {
+   "slug": "the-last-samurai",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/the-last-samurai"
+  },
+  {
+   "slug": "the-lesson",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/the-lesson"
+  },
+  {
+   "slug": "the-living-daylights",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-living-daylights"
+  },
+  {
+   "slug": "the-long-way-home",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-long-way-home"
+  },
+  {
+   "slug": "the-lost-bus",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/the-lost-bus"
+  },
+  {
+   "slug": "the-madness-of-king-george",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-madness-of-king-george"
+  },
+  {
+   "slug": "the-magnificent-seven-1960",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-magnificent-seven-1960"
+  },
+  {
+   "slug": "the-man-with-the-golden-gun",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-man-with-the-golden-gun"
+  },
+  {
+   "slug": "the-map-of-tiny-perfect-things",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-map-of-tiny-perfect-things"
+  },
+  {
+   "slug": "the-midnight-sky",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-midnight-sky"
+  },
+  {
+   "slug": "the-miracle-club",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-miracle-club"
+  },
+  {
+   "slug": "the-odyssey",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/the-odyssey"
+  },
+  {
+   "slug": "the-optimist",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-optimist"
+  },
+  {
+   "slug": "the-penguin-lessons",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-penguin-lessons"
+  },
+  {
+   "slug": "the-perfect-neighbor",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/the-perfect-neighbor"
+  },
+  {
+   "slug": "the-phantom-of-the-open",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-phantom-of-the-open"
+  },
+  {
+   "slug": "the-photograph",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-photograph"
+  },
+  {
+   "slug": "the-pianist",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/the-pianist"
+  },
+  {
+   "slug": "the-post",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-post"
+  },
+  {
+   "slug": "the-rebellious-life-of-mrs-rosa-parks",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-rebellious-life-of-mrs-rosa-parks"
+  },
+  {
+   "slug": "the-road-dance",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-road-dance"
+  },
+  {
+   "slug": "the-roughnecks",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-roughnecks"
+  },
+  {
+   "slug": "the-royal-hotel",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/the-royal-hotel"
+  },
+  {
+   "slug": "the-shallows",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-shallows"
+  },
+  {
+   "slug": "the-shape-of-water",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/the-shape-of-water"
+  },
+  {
+   "slug": "the-six-triple-eight",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-six-triple-eight"
+  },
+  {
+   "slug": "the-smashing-machine",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/the-smashing-machine"
+  },
+  {
+   "slug": "the-social-network",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-social-network"
+  },
+  {
+   "slug": "the-soloist",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-soloist"
+  },
+  {
+   "slug": "the-spy-who-loved-me",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-spy-who-loved-me"
+  },
+  {
+   "slug": "the-swimmers",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-swimmers"
+  },
+  {
+   "slug": "the-twilight-saga-breaking-dawn-part-1",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-twilight-saga-breaking-dawn-part-1"
+  },
+  {
+   "slug": "the-twilight-saga-breaking-dawn-part-2",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-twilight-saga-breaking-dawn-part-2"
+  },
+  {
+   "slug": "the-twilight-saga-eclipse",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-twilight-saga-eclipse"
+  },
+  {
+   "slug": "the-twilight-saga-new-moon",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-twilight-saga-new-moon"
+  },
+  {
+   "slug": "the-two-popes",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-two-popes"
+  },
+  {
+   "slug": "the-way-way-back",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-way-way-back"
+  },
+  {
+   "slug": "the-woman-king",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-woman-king"
+  },
+  {
+   "slug": "the-zone-of-interest",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/the-zone-of-interest"
+  },
+  {
+   "slug": "thelma-and-louise",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/thelma-and-louise"
+  },
+  {
+   "slug": "tiktok-star-murders",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/tiktok-star-murders"
+  },
+  {
+   "slug": "time",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/time"
+  },
+  {
+   "slug": "to-all-the-boys-ps-i-still-love-you",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/to-all-the-boys-ps-i-still-love-you"
+  },
+  {
+   "slug": "to-catch-a-thief",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/to-catch-a-thief"
+  },
+  {
+   "slug": "to-sir-with-love",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/to-sir-with-love"
+  },
+  {
+   "slug": "touchback",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/touchback"
+  },
+  {
+   "slug": "train-dreams",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/train-dreams"
+  },
+  {
+   "slug": "trollhunter",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/trollhunter"
+  },
+  {
+   "slug": "turtles-all-the-way-down",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/turtles-all-the-way-down"
+  },
+  {
+   "slug": "uproar",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/uproar"
+  },
+  {
+   "slug": "vampires-vs-the-bronx",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/vampires-vs-the-bronx"
+  },
+  {
+   "slug": "van-helsing",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/van-helsing"
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",

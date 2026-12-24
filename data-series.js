@@ -236,4 +236,9 @@ const MOVIE_PREREQUISITES = Object.freeze({
   1635: 903, // Ghostbusters: Afterlife (2021) <- Ghostbusters II (1989)
   1710: 517, // Megamind vs. The Doom Syndicate (2024) <- Megamind (2010)
   1767: 328, // Pooh's Heffalump Halloween Movie (2005) <- Pooh's Heffalump Movie (2005)
+  1840: 1839, // The Black Stallion Returns (1983) <- The Black Stallion (1979)
+  1844: 620, // The Brave Little Toaster Goes to Mars (1998) <- The Brave Little Toaster (1987)
+  1881: 1790, // The Magic Snowflake (2013) <- Santa's Apprentice (2010)
+  1934: 1936, // Tom and Jerry: Back to Oz (2016) <- Tom and Jerry & The Wizard of Oz (2011)
+  1944: 529, // Trolls Holiday (2017) <- Trolls (2016)
 });
