@@ -2162,3 +2162,9 @@ The catalog bundle build, data version stamp, catalog validator, guidance valida
 PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/334) and [flags](https://github.com/tokim25/movie-app-repo/pull/335).
 
 Co-authored with ChatGPT.
+
+12/24/2026 (Claude poster backfill, weekly run) — After three days the Wikimedia throttle had cleared. At one request every 15 seconds, all 8 pending image checks passed. Added posters for Children of Heaven (#1571), Ciao Alberto (#1574), Contact (#1579), Curious George 2: Follow That Monkey! (#1580), Dads (#1581), Dangal (#1583), Darby O'Gill and the Little People (#1585) and Dave (#1586). Of the 7 titles not yet fetched, David Attenborough: A Life on Our Planet and David Holmes: The Boy Who Lived matched pages whose infobox did not confirm the film, so they need review. Wikipedia then returned HTTP 429 on Dear Dumb Diary and the guard stopped. Dear Dumb Diary, Dilwale Dulhania Le Jayenge, Dog Gone, Dogtanian and Dr. No are left.
+
+Wikipedia gives Children of Heaven as 1997, Dads as 2019 and Dangal as 2016. The catalog uses CSM's U.S. dates (1999, 2020 and 2017) and is unchanged here.
+
+Co-authored with Claude.
