@@ -8948,7 +8948,22 @@
   "starbeam-halloween-hero",
   "stargirl",
   "storks",
-  "sully"
+  "sully",
+  "summerland",
+  "super-buddies",
+  "super-monsters-and-the-wish-star",
+  "surviving-paradise-a-family-tale",
+  "tale-of-the-forest-unicorn",
+  "tall-girl",
+  "taylor-swift-reputation-stadium-tour",
+  "taylor-swift-the-1989-world-tour-live",
+  "teachers-pet",
+  "team-hot-wheels-origin-of-awesome",
+  "teen-titans-go-vs-teen-titans",
+  "the-archies",
+  "the-baby-sitters-club",
+  "the-bad-guys-a-very-bad-holiday",
+  "the-black-stallion"
  ],
  "skipped": [
   {
@@ -10838,6 +10853,78 @@
   {
    "slug": "sesame-street-p-is-for-princess",
    "reason": "CSM reviews a DVD of Sesame Street segments, not a standalone film."
+  },
+  {
+   "slug": "sunset-boulevard",
+   "reason": "Common Sense Media recommends the film for ages 13 and up."
+  },
+  {
+   "slug": "superboys-of-malegaon",
+   "reason": "Common Sense Media recommends the film for ages 13 and up."
+  },
+  {
+   "slug": "sylvies-love",
+   "reason": "Common Sense Media recommends the film for ages 13 and up."
+  },
+  {
+   "slug": "tapawingo",
+   "reason": "Common Sense Media recommends the film for ages 13 and up."
+  },
+  {
+   "slug": "teen-spirit",
+   "reason": "CSM age above 12. CSM 14+. Source: https://www.commonsensemedia.org/movie-reviews/teen-spirit"
+  },
+  {
+   "slug": "teen-wolf-1985",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/teen-wolf-1985"
+  },
+  {
+   "slug": "terry-mcmillan-presents-forever",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/terry-mcmillan-presents-forever"
+  },
+  {
+   "slug": "terry-mcmillan-presents-tempted-by-love",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/terry-mcmillan-presents-tempted-by-love"
+  },
+  {
+   "slug": "the-11th-hour",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/the-11th-hour"
+  },
+  {
+   "slug": "the-adventures-of-batman-and-robin-the-penguin",
+   "reason": "Compilation of two separate television episodes, Birds of a Feather and The Mechanic, rather than a standalone film."
+  },
+  {
+   "slug": "the-alpinist",
+   "reason": "CSM age above 12. CSM 13+. Source: https://www.commonsensemedia.org/movie-reviews/the-alpinist"
+  },
+  {
+   "slug": "the-amazing-adventures-of-mary-kate-and-ashley",
+   "reason": "A home-video anthology of three separate television episodes, rather than a standalone film."
+  },
+  {
+   "slug": "the-amazing-digital-circus-the-last-act",
+   "reason": "The CSM review identifies the theatrical presentation as the final two episodes of the YouTube series shown together. It is an episode compilation."
+  },
+  {
+   "slug": "the-ballad-of-lefty-brown",
+   "reason": "The film is rated R and CSM recommends it for ages 15 and up."
+  },
+  {
+   "slug": "the-banker",
+   "reason": "Common Sense Media recommends the film for ages 13 and up."
+  },
+  {
+   "slug": "the-banshees-of-inisherin",
+   "reason": "The film is rated R and CSM recommends it for ages 15 and up."
+  },
+  {
+   "slug": "the-beast-0",
+   "reason": "Common Sense Media recommends the film for ages 14 and up."
+  },
+  {
+   "slug": "the-birds",
+   "reason": "Common Sense Media recommends the film for ages 13 and up."
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",
