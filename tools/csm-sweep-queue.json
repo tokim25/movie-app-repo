@@ -9083,7 +9083,105 @@
   "the-flight-of-dragons",
   "the-miracle-maker-the-story-of-jesus",
   "top-spin",
-  "veggietales-dave-and-the-giant-pickle"
+  "veggietales-dave-and-the-giant-pickle",
+  "dear-dracula",
+  "meet-the-small-potatoes",
+  "the-snowy-day",
+  "wallace-gromit-vengeance-most-fowl",
+  "a-shine-of-rainbows",
+  "barbie-fairytopia-mermaidia",
+  "belle-and-sebastian",
+  "bill-ted-face-the-music",
+  "dr-dolittle-3",
+  "hes-a-bully-charlie-brown",
+  "if-you-give-a-mouse-a-christmas-cookie",
+  "story-pictures-by",
+  "the-life-and-times-of-hank-greenberg",
+  "veggietales-lyle-the-kindly-viking",
+  "3-ninjas-knuckle-up",
+  "an-alpine-holiday",
+  "anne-of-green-gables-the-good-stars",
+  "antarctica-a-year-on-ice",
+  "beethoven-lives-upstairs",
+  "blues-big-musical-movie",
+  "dinosaur-train-dinosaur-big-city",
+  "food-chains",
+  "from-mao-to-mozart-isaac-stern-in-china",
+  "hachi-a-dogs-tale",
+  "heaven-sent",
+  "her-best-move",
+  "high-noon",
+  "holiday-in-santa-fe",
+  "horse-crazy",
+  "impys-island",
+  "jasper-journey-to-the-end-of-the-world",
+  "king-man-of-peace-in-a-time-of-war",
+  "kuch-kuch-hota-hai",
+  "leap",
+  "lego-star-wars-the-empire-strikes-out",
+  "long-way-north",
+  "lost-and-found",
+  "lotte-from-gadgetville",
+  "maya-the-bee-movie",
+  "meet-me-next-christmas",
+  "mia-and-the-migoo",
+  "monster-hunt",
+  "national-treasure",
+  "okkos-inn",
+  "panda-go-panda",
+  "peter-and-the-wolf",
+  "petite-maman",
+  "phantom-boy",
+  "phineas-and-ferb-mission-marvel",
+  "phineas-and-ferb-star-wars",
+  "portrait-of-an-artist-stephen-curry",
+  "poupelle-of-chimney-town",
+  "pressure-cooker",
+  "rabbit-school-guardians-of-the-golden-egg",
+  "red-dog",
+  "red-shoes-and-the-seven-dwarfs",
+  "riverdance-the-animated-adventure",
+  "robot-dreams",
+  "school-of-magical-animals",
+  "sesame-street-elmos-playdate",
+  "sesame-streets-50th-anniversary-celebration",
+  "shaolin-soccer",
+  "shipwrecked",
+  "sirocco-and-the-kingdom-of-winds",
+  "snow",
+  "sofia-the-first-once-upon-a-princess",
+  "sofia-the-first-the-curse-of-princess-ivy",
+  "stagecoach",
+  "strictly-ballroom",
+  "summer-of-the-colt",
+  "superman-last-son-of-krypton",
+  "tall-tales-from-the-magical-garden-of-antoon-krings",
+  "the-39-steps",
+  "the-basket",
+  "veggietales-twas-the-night-before-easter",
+  "venus-and-serena",
+  "victoria-and-abdul",
+  "waking-ned-devine",
+  "we-dare-to-dream",
+  "we-grown-now",
+  "western-stars",
+  "whale-rider",
+  "what-a-girl-wants",
+  "what-about-bob",
+  "when-calls-the-heart",
+  "while-you-were-sleeping",
+  "white-lion",
+  "white-mane",
+  "wilderness-love",
+  "willie",
+  "witness-for-the-prosecution",
+  "wolfgang",
+  "woman-in-gold",
+  "woodlawn",
+  "worlds-best",
+  "yes-virginia",
+  "young-abraham",
+  "young-woman-and-the-sea"
  ],
  "skipped": [
   {
@@ -11345,6 +11443,578 @@
   {
    "slug": "van-helsing",
    "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/van-helsing"
+  },
+  {
+   "slug": "gandhi",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ and violence scored 4, including a massacre and an assassination. Source: https://www.commonsensemedia.org/movie-reviews/gandhi"
+  },
+  {
+   "slug": "star-trek",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, violence and language scored 4. Source: https://www.commonsensemedia.org/movie-reviews/star-trek"
+  },
+  {
+   "slug": "the-bride-of-frankenstein",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). The horror and depicted violence need closer review. Source: https://www.commonsensemedia.org/movie-reviews/the-bride-of-frankenstein"
+  },
+  {
+   "slug": "the-league",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). The historical footage includes descriptions and images of racist violence. Source: https://www.commonsensemedia.org/movie-reviews/the-league"
+  },
+  {
+   "slug": "what-rhymes-with-reason",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). The film depicts injuries and discusses suicidal thoughts. Source: https://www.commonsensemedia.org/movie-reviews/what-rhymes-with-reason"
+  },
+  {
+   "slug": "13-going-on-30",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+ with recurring sexual references and an underage drinking storyline. Source: https://www.commonsensemedia.org/movie-reviews/13-going-on-30"
+  },
+  {
+   "slug": "a-call-to-spy",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with both violence and substance use scored 4. Source: https://www.commonsensemedia.org/movie-reviews/a-call-to-spy"
+  },
+  {
+   "slug": "betty-coretta",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). The review describes a depicted assassination with blood, police beatings, and a fatal house fire. Source: https://www.commonsensemedia.org/movie-reviews/betty-coretta"
+  },
+  {
+   "slug": "breakthrough",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM’s violence and scariness score is 4. The film depicts a frightening near drowning and sustained distress about a child’s survival. Source: https://www.commonsensemedia.org/movie-reviews/breakthrough"
+  },
+  {
+   "slug": "casablanca",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). Multiple depicted killings and implied sexual coercion warrant an editorial decision for the family catalog. Source: https://www.commonsensemedia.org/movie-reviews/casablanca"
+  },
+  {
+   "slug": "catherine-called-birdy",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM rated violence and romance 4, including stillbirth, corporal punishment, and a bloody sword wound. Source: https://www.commonsensemedia.org/movie-reviews/catherine-called-birdy"
+  },
+  {
+   "slug": "chris-martina-the-final-set",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM age 12, language 4, and extended footage of cancer treatment and discussion of a death from cancer. Source: https://www.commonsensemedia.org/movie-reviews/chris-martina-the-final-set"
+  },
+  {
+   "slug": "dancing-in-jaffa",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). The CSM 12+ review describes military police grappling with protesters, sustained regional tension, and children and adults discussing the deaths of relatives. Source: https://www.commonsensemedia.org/movie-reviews/dancing-in-jaffa"
+  },
+  {
+   "slug": "dolores",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+, with actual footage of police clubbing protesters and the bloody aftermath of a fatal shooting. Source: https://www.commonsensemedia.org/movie-reviews/dolores"
+  },
+  {
+   "slug": "exodus",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). Sustained wartime violence includes a hanging, a young woman dying in a massacre and Holocaust torture recounting. The CSM review also emphasizes the film’s one-sided framing. CSM lists 208 minutes versus AFI’s 212-minute original print. Source: https://www.commonsensemedia.org/movie-reviews/exodus"
+  },
+  {
+   "slug": "fire-of-love",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 10+. Documentary footage includes a bloody burn, actual bodies covered in ash, dead animals, and a human arm in rubble. Source: https://www.commonsensemedia.org/movie-reviews/fire-of-love"
+  },
+  {
+   "slug": "first-man",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, a child’s funeral and a dramatized fatal cabin fire with cries for help. Source: https://www.commonsensemedia.org/movie-reviews/first-man"
+  },
+  {
+   "slug": "florence-foster-jenkins",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with sex, language and drinking all at 3. The film depicts extramarital intimacy and severe drunkenness and discusses Florence’s chronic illness. Source: https://www.commonsensemedia.org/movie-reviews/florence-foster-jenkins"
+  },
+  {
+   "slug": "free-solo",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+ with language at 4. The climb creates sustained life-or-death tension, and the film depicts falls, injury, and discusses multiple climbers’ deaths. Source: https://www.commonsensemedia.org/movie-reviews/free-solo"
+  },
+  {
+   "slug": "golda",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ and both violence and substance use at 4. The film includes reports of torture, dead bodies, cancer treatment with bloody vomiting, and nearly constant smoking. Source: https://www.commonsensemedia.org/movie-reviews/golda"
+  },
+  {
+   "slug": "guillermo-del-toros-pinocchio",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+ with violence at 4. Bombs kill a child and adults, a parent orders his son to shoot his friend, and bereavement runs through the story. Verify the precise release runtime if revisiting. Source: https://www.commonsensemedia.org/movie-reviews/guillermo-del-toros-pinocchio"
+  },
+  {
+   "slug": "hell-of-a-cruise",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). The documentary shows workers recovering a dead body and recounts deaths by suicide and serious illness. Peacock rates the film TV-14. Source: https://www.commonsensemedia.org/movie-reviews/hell-of-a-cruise"
+  },
+  {
+   "slug": "jodhaa-akbar",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+, violence 4, explicit image of a severed limb during a battle, and an off-screen beheading. Source: https://www.commonsensemedia.org/movie-reviews/jodhaa-akbar"
+  },
+  {
+   "slug": "limmensita",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with violence, language, and drinking scores of 4. The film includes domestic violence and sexual assault. Source: https://www.commonsensemedia.org/movie-reviews/limmensita"
+  },
+  {
+   "slug": "miracle-the-boys-of-80",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+ hockey documentary includes archival war footage, hard hockey collisions and injuries, grief over parents who died, and extensive strong profanity. Source: https://www.commonsensemedia.org/movie-reviews/miracle-the-boys-of-80"
+  },
+  {
+   "slug": "mr-blake-at-your-service",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). The 2023 film is a grown-up romance and grief comedy. Rifle threats, an unconscious character hospitalized after a fall, references to miscarriage and bereavement, and occasional strong language make its family audience unclear. Source: https://www.commonsensemedia.org/movie-reviews/mr-blake-at-your-service"
+  },
+  {
+   "slug": "my-life-as-a-zucchini",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+ stop-motion feature deals directly with parental death, alcoholism, bullying and rough treatment by an adult. A child describes her father killing her mother and himself. Source: https://www.commonsensemedia.org/movie-reviews/my-life-as-a-zucchini"
+  },
+  {
+   "slug": "one-life",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+ Holocaust rescue drama includes forced family separation, children forcibly removed from a train by Nazis, accounts of beatings and likely deaths, and a reference to suicide. Source: https://www.commonsensemedia.org/movie-reviews/one-life"
+  },
+  {
+   "slug": "operation-mincemeat",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with scores of 4 in all four categories. Includes visible corpses and an autopsy, gunfire and deaths, on-screen sexual touching, strong language, and heavy smoking and drinking. Source: https://www.commonsensemedia.org/movie-reviews/operation-mincemeat"
+  },
+  {
+   "slug": "perfect-days",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with scores of 4 for nudity and drinking, plus adult-centered themes. The film shows partial nudity in public baths and a drunk person stumbling. Source: https://www.commonsensemedia.org/movie-reviews/perfect-days"
+  },
+  {
+   "slug": "rear-window",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). Borderline for the family catalog despite CSM 10+. The review describes an attempted sexual assault, a strangled dog shown on screen, and speculation about a murdered woman being dismembered. Source: https://www.commonsensemedia.org/movie-reviews/rear-window"
+  },
+  {
+   "slug": "runner",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). Borderline for the family catalog despite CSM 11+. This documentary shows real dead bodies in wartime footage and includes firsthand accounts of child abuse, captivity, and years of separation from parents. CSM scores violence 4. Source: https://www.commonsensemedia.org/movie-reviews/runner"
+  },
+  {
+   "slug": "samson-and-delilah",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). Borderline for the family catalog despite CSM 11+. This 1949 biblical epic shows bloody fighting, prisoners being whipped and attacked, and an extended scene with a real lion in which Samson kills it. CSM scores violence 4. Source: https://www.commonsensemedia.org/movie-reviews/samson-and-delilah"
+  },
+  {
+   "slug": "school-ties",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). Borderline CSM 12+. The film includes frequent antisemitic slurs, a bloody bigoted brawl, references to suicide, nudity in a group shower, and underage drinking. Source: https://www.commonsensemedia.org/movie-reviews/school-ties"
+  },
+  {
+   "slug": "star-trek-beyond",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with violence at 4. The PG-13 film includes torture, a character impaled by metal, a wound cauterized with heated metal, and sustained combat with deaths. Source: https://www.commonsensemedia.org/movie-reviews/star-trek-beyond"
+  },
+  {
+   "slug": "star-trek-ii-the-wrath-of-khan",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). The PG film shows two men tortured with parasites forced into their ears, corpses after a massacre, and the death of a central character. The 116-minute CSM listing also should be matched to a release cut, because Paramount distributes a distinct director's cut. Source: https://www.commonsensemedia.org/movie-reviews/star-trek-ii-the-wrath-of-khan"
+  },
+  {
+   "slug": "star-trek-iii-the-search-for-spock",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). The saved CSM review gives 116 minutes. Verify the exact home-release cut against the shorter Paramount theatrical master, and review the scene where a son is killed with a knife and a crew grieves the death of a friend. Source: https://www.commonsensemedia.org/movie-reviews/star-trek-iii-the-search-for-spock"
+  },
+  {
+   "slug": "steel-magnolias",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 10+, with violence, romance and language at 3. The film shows a mother watching her daughter die after life support is removed, a severe diabetic episode, male rear nudity, and men waving a firearm while drinking and driving. Source: https://www.commonsensemedia.org/movie-reviews/steel-magnolias"
+  },
+  {
+   "slug": "the-bridge-on-the-river-kwai",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+. Wartime violence includes close-range stabbings, repeated fatal shootings and many casualties. An officer kills his own men to keep them from being captured, and the review notes an anti-Japanese slur. Source: https://www.commonsensemedia.org/movie-reviews/the-bridge-on-the-river-kwai"
+  },
+  {
+   "slug": "the-dad-quest",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+, language 4. A boy's mother is killed in a traffic accident, the child grieves while his father questions his paternity, and the film includes strong profanity, a lizard injured in a fall, and an adult grabbed by the genitals. Source: https://www.commonsensemedia.org/movie-reviews/the-dad-quest"
+  },
+  {
+   "slug": "the-first-slam-dunk",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 10+, PG-13. A group beats a teenager until he is bloodied. There is an off-screen motorcycle crash with suggested intentional self-injury, a teenager is missing and presumed dead, and strong language is frequent. Source: https://www.commonsensemedia.org/movie-reviews/the-first-slam-dunk"
+  },
+  {
+   "slug": "the-martian",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ and language 4. The PG-13 film shows an astronaut pulling out a metal fragment and stapling the bloody wound, marked weight loss and long periods of life-threatening peril. Source: https://www.commonsensemedia.org/movie-reviews/the-martian"
+  },
+  {
+   "slug": "the-mummy-1932",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 9+ vintage adult horror with a resurrected mummy, killings, people impaled on spears and a person buried alive. Source: https://www.commonsensemedia.org/movie-reviews/the-mummy-1932"
+  },
+  {
+   "slug": "the-sisterhood-of-the-traveling-pants",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+. A mother’s death by suicide, a seriously ill child hospitalized with leukemia, and implied sex between a teen and an older soccer coach make this youth drama borderline for a family catalog. Source: https://www.commonsensemedia.org/movie-reviews/the-sisterhood-of-the-traveling-pants"
+  },
+  {
+   "slug": "the-young-lions",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with violence and drinking/smoking at 4. This adult WWII drama depicts battle deaths, fields of corpses, an assault and antisemitic violence, and discusses killings in a concentration camp. Source: https://www.commonsensemedia.org/movie-reviews/the-young-lions"
+  },
+  {
+   "slug": "thirteen-lives",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+ with violence at 4. The rescue drama depicts children in intense sustained peril, a drowning on camera, bloody injuries and children being anesthetized for the rescue. Source: https://www.commonsensemedia.org/movie-reviews/thirteen-lives"
+  },
+  {
+   "slug": "three-minutes-a-lengthening",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+ with violence at 4. The historical documentary recounts the murder of Jewish residents in the Holocaust and includes detailed descriptions of beatings, shootings, death camps and implied sexual assault. Source: https://www.commonsensemedia.org/movie-reviews/three-minutes-a-lengthening"
+  },
+  {
+   "slug": "three-of-us",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 10+. This adult relationship drama follows a middle-aged woman’s early-onset dementia and painful recollections, including a narrated account of parental alcoholism and domestic violence. Source: https://www.commonsensemedia.org/movie-reviews/three-of-us"
+  },
+  {
+   "slug": "thunderpants",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). The intended audience includes children, but the CSM 8+ comedy combines bodily-function jokes with abusive bullying and adults striking children, an on-screen accidental death, and a blindfolded character put in front of a firing squad. Source: https://www.commonsensemedia.org/movie-reviews/thunderpants"
+  },
+  {
+   "slug": "wake-up-sid",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 10+, but the official US Netflix release is TV-14. The adult coming-of-age romance depicts drinking at multiple parties, a brief cigar scene, strong language and a woman in lingerie. Source: https://www.commonsensemedia.org/movie-reviews/wake-up-sid"
+  },
+  {
+   "slug": "wendell-wild",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). Borderline for the family catalog despite CSM 11+. The film repeatedly shows a crash and parental drowning, including a child's grief, and includes murder, dead bodies, bloody injury, and frightening demons. CSM scores violence 4. Source: https://www.commonsensemedia.org/movie-reviews/wendell-wild"
+  },
+  {
+   "slug": "white-bird",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). Borderline for the family catalog despite CSM 11+. Nazi forces round up Jewish children, a resistance leader is executed, a beloved character is killed, and a wolf attack kills another character. The film also discusses murder in concentration camps. CSM scores violence 4. Source: https://www.commonsensemedia.org/movie-reviews/white-bird"
+  },
+  {
+   "slug": "13-ghosts-1960",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). Borderline CSM 12+. Even with dated effects, the children are threatened by ghosts including a hanging woman, a headless animal trainer, and the victims of a murder with a meat cleaver. The story centers on who will die and become the next ghost. Source: https://www.commonsensemedia.org/movie-reviews/13-ghosts-1960"
+  },
+  {
+   "slug": "a-girl-like-her",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+. The film dramatizes a teenager’s suicide attempt, shows her in a coma while her parents grieve, and includes sustained bullying, threats, slurs and strong profanity. Source: https://www.commonsensemedia.org/movie-reviews/a-girl-like-her"
+  },
+  {
+   "slug": "a-monster-calls",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, PG-13. The story centers on a child facing his mother’s death from illness. A terrifying monster tells tales with a bloody killing and children who die, and the boy retaliates violently after sustained bullying. Source: https://www.commonsensemedia.org/movie-reviews/a-monster-calls"
+  },
+  {
+   "slug": "a-quiet-passion",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+. The adult Emily Dickinson biopic features intense family arguments, photographs of Civil War casualties and multiple deaths followed by grief. Source: https://www.commonsensemedia.org/movie-reviews/a-quiet-passion"
+  },
+  {
+   "slug": "a-room-with-a-view",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+ with sex and nudity at 4. The adult romance includes a nude swimming scene, passionate kissing and a brief fatal stabbing with some blood. Source: https://www.commonsensemedia.org/movie-reviews/a-room-with-a-view"
+  },
+  {
+   "slug": "a-space-in-time",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+. The family documentary discusses a fatal childhood disease, expected causes of death and a parent feeling suicidal. It also includes upsetting conversations with the children about their prognosis and some nonsexual nudity. Source: https://www.commonsensemedia.org/movie-reviews/a-space-in-time"
+  },
+  {
+   "slug": "aaja-nachle",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). Borderline for the family catalog despite CSM 11+. A child is caned until blood is visible, a chained person has stones thrown at them, and people fight and set property on fire. Characters also cope with a mentor's death. CSM scores violence 4. Source: https://www.commonsensemedia.org/movie-reviews/aaja-nachle"
+  },
+  {
+   "slug": "afghan-dreamers",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). Borderline for the family catalog despite CSM 11+. The documentary shows the bloody aftermath of several real bombings and bodies being carried away. A teenage girl mourns her father, who died in an attack. CSM scores violence 4. Source: https://www.commonsensemedia.org/movie-reviews/afghan-dreamers"
+  },
+  {
+   "slug": "after-earth",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). Borderline CSM 12+. A father operates on his broken leg with blood visible, human victims are shown impaled on tree branches, and the story includes crushed baby eagles and a boy witnessing his sister's death. The review describes nearly constant peril. Source: https://www.commonsensemedia.org/movie-reviews/after-earth"
+  },
+  {
+   "slug": "aisha-0",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). Borderline for the family catalog despite CSM 11+. Characters smoke marijuana and are shown high, someone drinks enough to vomit, and the story includes repeated make-outs, strong insults, pepper spray, and a punch. CSM scores drinking, drugs, and smoking 4. Source: https://www.commonsensemedia.org/movie-reviews/aisha-0"
+  },
+  {
+   "slug": "all-the-kings-men-1949",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+. The adult political drama centers on corruption, blackmail and affairs, and shows two people being shot and killed. CSM also notes that children are unlikely to find it engaging. Source: https://www.commonsensemedia.org/movie-reviews/all-the-kings-men-1949"
+  },
+  {
+   "slug": "an-affair-to-remember",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ and explicitly describes an adult story. The central romance hinges on the aftermath of a severe injury, Terry’s shame and her decision to conceal it from Nickie. The source also lists a 119-minute edition while AFI records 114–115 minutes for the original theatrical release. Source: https://www.commonsensemedia.org/movie-reviews/an-affair-to-remember"
+  },
+  {
+   "slug": "anne-frank-remembered",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 9+ with brutal descriptions of Holocaust violence and archival images of starved, unclothed victims' bodies piled together. The US distributor lists 122 minutes and CSM lists 117 minutes. Source: https://www.commonsensemedia.org/movie-reviews/anne-frank-remembered"
+  },
+  {
+   "slug": "bad-counselors",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+ and PG-13, with drinking scored 4. Frat party scenes show shots and beer pong, and alcohol-related blackouts are implied. The audience for this faith-based college comedy remains an editorial judgment. Source: https://www.commonsensemedia.org/movie-reviews/bad-counselors"
+  },
+  {
+   "slug": "barry-lyndon",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with violence, sex, and drinking each at 4. This adult period drama shows bloody duels and war deaths, a child dying after a riding accident, nudity, and drinking to the point of passing out. Source: https://www.commonsensemedia.org/movie-reviews/barry-lyndon"
+  },
+  {
+   "slug": "billie-eilish-hit-me-hard-and-soft-the-tour-live-in-3d",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+, PG-13, language 4. The concert film's lyrics include strong profanity, sexual references and mentions of suicidal thoughts. There is apparent alcohol use and a vape pen. Source: https://www.commonsensemedia.org/movie-reviews/billie-eilish-hit-me-hard-and-soft-the-tour-live-in-3d"
+  },
+  {
+   "slug": "bite-size",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 10+. The documentary follows four children in weight-loss programs and includes weight-based bullying, a father's heart attack, and an adult recalling depression and repeated suicide attempts as a teen. Source: https://www.commonsensemedia.org/movie-reviews/bite-size"
+  },
+  {
+   "slug": "book-of-joshua-walls-of-jericho",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 9+ with violence at 4. Shown violence includes bloody whippings, multiple fatal stabbings, and wounds from axes and spears. Source: https://www.commonsensemedia.org/movie-reviews/book-of-joshua-walls-of-jericho"
+  },
+  {
+   "slug": "boonie-bears-time-twist",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 9+ with violence at 4. The animated finale includes gunfire and explosions, a shot to a character's cheek, and a city being destroyed while possessed people and animals rampage. The film also includes bullying and depression. Source: https://www.commonsensemedia.org/movie-reviews/boonie-bears-time-twist"
+  },
+  {
+   "slug": "charade",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with violence 4 and drinking 4. Heavy content for a 12+ title; hold for family audience judgment. Source: https://www.commonsensemedia.org/movie-reviews/charade"
+  },
+  {
+   "slug": "crossfire",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with violence 4 and drinking 4. A 1947 crime drama about an antisemitic murder; hold for family audience judgment. Source: https://www.commonsensemedia.org/movie-reviews/crossfire"
+  },
+  {
+   "slug": "dungeons-dragons-honor-among-thieves",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, with violence scored 4. This game adaptation includes frequent life-or-death fights, a wizard killing people with magic, the poisoning death of a parent in flashbacks, and serious injury to a lead character. Source: https://www.commonsensemedia.org/movie-reviews/dungeons-dragons-honor-among-thieves"
+  },
+  {
+   "slug": "eloises-rawther-unusual-halloween",
+   "reason": "A two-part episode of the Eloise TV series, not a standalone special (tokim25, 2026-12-24). Source: https://www.commonsensemedia.org/movie-reviews/eloises-rawther-unusual-halloween"
+  },
+  {
+   "slug": "enders-game",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM age 12+. An academy trains children for combat. Two fights severely injure boys and leave their survival uncertain, and the movie depicts the destruction of a planet and mass killing of its inhabitants. Source: https://www.commonsensemedia.org/movie-reviews/enders-game"
+  },
+  {
+   "slug": "f1-the-movie",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with language at 4 and both sex and drinking at 3. The review describes frequent strong profanity, implied sex, drinking and smoking, and a crash followed by visible burns and rehabilitation. Source: https://www.commonsensemedia.org/movie-reviews/f1-the-movie"
+  },
+  {
+   "slug": "family-pack",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with violence at 4. The fantasy adventure includes bloody aftermath from executions, wolf attacks, stabbings, people tied to a pyre and the death of a young character. Source: https://www.commonsensemedia.org/movie-reviews/family-pack"
+  },
+  {
+   "slug": "fantastic-beasts-the-secrets-of-dumbledore",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with violence at 4. The film shows a wizard killing a baby animal with a knife, deadly torture curses and frightening prison creatures that kill people. Its direct predecessor is The Crimes of Grindelwald (#862). Source: https://www.commonsensemedia.org/movie-reviews/fantastic-beasts-the-secrets-of-dumbledore"
+  },
+  {
+   "slug": "ferris-buellers-day-off",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, with language scored 4. Frequent strong profanity accompanies sexual references, scenes of dangerous driving and a dog that appears to die after being poisoned. A passing line refers to suicidal thoughts. Source: https://www.commonsensemedia.org/movie-reviews/ferris-buellers-day-off"
+  },
+  {
+   "slug": "fly-me-to-the-moon-0",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). The CSM 12+ Apollo 11 romantic comedy includes strong profanity, frequent cigarette smoking and drinking, and references and flashbacks to the fatal Apollo 1 fire. Source: https://www.commonsensemedia.org/movie-reviews/fly-me-to-the-moon-0"
+  },
+  {
+   "slug": "forgiveness-girl",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 9+, violence score 4. The story shows the immediate aftermath of a teen suicide attempt following cyberbullying, including her collapse and hospitalization. Repeated disability-related bullying and the limited portrayal of recovery also warrant a family-audience decision. Source: https://www.commonsensemedia.org/movie-reviews/forgiveness-girl"
+  },
+  {
+   "slug": "from-russia-with-love",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, violence 4 and sexual content 3. The review lists strangling, gun battles and fistfights, plus frequent sexual innuendo. If approved later, the direct predecessor is Dr. No (#1598). Source: https://www.commonsensemedia.org/movie-reviews/from-russia-with-love"
+  },
+  {
+   "slug": "gender-revolution",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+. The documentary includes frank discussion of reproductive biology, brief genital surgery footage with visible fluids, accounts of hate-crime victimization and discussion of suicide. These specific scenes and discussions warrant a family audience decision. Source: https://www.commonsensemedia.org/movie-reviews/gender-revolution"
+  },
+  {
+   "slug": "gentlemans-agreement",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, language 4 and drugs 4. The film depicts antisemitism using explicit antisemitic and racist slurs, includes a child crying after being targeted, and has frequent adult smoking and drinking. Source: https://www.commonsensemedia.org/movie-reviews/gentlemans-agreement"
+  },
+  {
+   "slug": "get-smart",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ and PG-13. The 2008 film has gunfire with sudden deaths, sustained weapon and explosion peril, strong swearing and sexual jokes. Source: https://www.commonsensemedia.org/movie-reviews/get-smart"
+  },
+  {
+   "slug": "godzilla-minus-one",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+ and PG-13, with violence scored 4. A monster bites people in half, and its atomic blast devastates a city. The review also describes bloody injuries and bodies. Source: https://www.commonsensemedia.org/movie-reviews/godzilla-minus-one"
+  },
+  {
+   "slug": "grease",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+, with sexual content scored 4. A teen forces kisses on his girlfriend until she pushes him away, and the story treats this and other harassment as normal. It also includes a pregnancy scare, sexual jokes and swearing, frequent smoking, and teens drinking while driving. Source: https://www.commonsensemedia.org/movie-reviews/grease"
+  },
+  {
+   "slug": "groundhog-day",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+. The repeated day includes multiple depicted attempts at suicide and the death of an unhoused man whom Phil cannot save. Sexual jokes, seduction tactics and drunk driving add to the intensity. Source: https://www.commonsensemedia.org/movie-reviews/groundhog-day"
+  },
+  {
+   "slug": "harriet",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, violence 4 and language 3. Characters are beaten bloody, a close-up depicts a killing, and the dialogue includes frequent racist slurs and references to rape. Source: https://www.commonsensemedia.org/movie-reviews/harriet"
+  },
+  {
+   "slug": "harry-styles-one-night-in-manchester",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+, sexual content 4 and drinking/drugs 3. Repeated sexual lyrics and some suggestive moves accompany lyrics about heavy drinking and brief smoking and drug references. Source: https://www.commonsensemedia.org/movie-reviews/harry-styles-one-night-in-manchester"
+  },
+  {
+   "slug": "hester-street",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+, sexual content 4, violence 3, language 3 and drinking 3. Adult sexuality includes a visit to a sex worker with partial nudity. Domestic violence includes a child being struck and a man pulling his wife by the hair. A live bird has feathers plucked. Source: https://www.commonsensemedia.org/movie-reviews/hester-street"
+  },
+  {
+   "slug": "high-anxiety",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, with on-screen bondage and spanking played for laughs, adult sexual jokes, a gunshot wound, strong language, and a scene that makes a joke of psychiatric illness. Source: https://www.commonsensemedia.org/movie-reviews/high-anxiety"
+  },
+  {
+   "slug": "honor-flight",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, with violence scored 3. The documentary includes graphic wartime bombing and field surgery footage, a recurring image of a starved concentration camp prisoner, and scenes of terminally ill veterans. The saved review also lists the 2014 home release without verifying the original feature release. Source: https://www.commonsensemedia.org/movie-reviews/honor-flight"
+  },
+  {
+   "slug": "how-to-steal-a-million",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+, with the drinking and smoking category scored 4. Frequent onscreen drinking and smoking accompany an accidental shooting and a heist carried out through theft, blackmail, and deception. Source: https://www.commonsensemedia.org/movie-reviews/how-to-steal-a-million"
+  },
+  {
+   "slug": "hud",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, with violence and drinking both scored 4. An intoxicated man sexually assaults a woman, and the film includes animal cruelty, the killing of a cattle herd, and grief after a fatal crash. Source: https://www.commonsensemedia.org/movie-reviews/hud"
+  },
+  {
+   "slug": "i-pastafari-a-flying-spaghetti-monster-story",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+, with violence scored 4. Archival and news footage includes violent acts carried out in the name of religion, weapons firing during World War I, and a close view of a man who may be dead. The film also mentions sexual abuse in the Catholic Church. Source: https://www.commonsensemedia.org/movie-reviews/i-pastafari-a-flying-spaghetti-monster-story"
+  },
+  {
+   "slug": "ice-castles",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+, with violence, language, and drinking each scored 3. The original 1978 film includes a fall that leaves a teenage skater nearly blind, visible underage drinking, considerable swearing and homophobic insults, and implied teen sex. Source: https://www.commonsensemedia.org/movie-reviews/ice-castles"
+  },
+  {
+   "slug": "ikiru",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+, with drinking and smoking scored 4. A terminal cancer diagnosis, a mugging, heavy drinking as a response to distress, and a strip club scene make this an audience hold. The saved CSM review lists the 1956 release and HBO Max, so the original release and production credit also need verification. Source: https://www.commonsensemedia.org/movie-reviews/ikiru"
+  },
+  {
+   "slug": "independence-day",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, PG-13, and violence scored 4. The film shows mass civilian and military deaths as cities are destroyed, a grotesque alien autopsy, and extended combat peril. The review also cites strong language and a strip club scene. Source: https://www.commonsensemedia.org/movie-reviews/independence-day"
+  },
+  {
+   "slug": "jaws",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ and violence 4, with graphic fatal shark attacks, a child killed, severed body parts and sustained terror. The review also notes heavy drinking and strong language. Source: https://www.commonsensemedia.org/movie-reviews/jaws"
+  },
+  {
+   "slug": "kaathal-the-core",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 10+, all four content scores at 3. An Indian drama about a wife divorcing her gay husband; CSM calls the topics mature, so the family audience is unclear. Source: https://www.commonsensemedia.org/movie-reviews/kaathal-the-core"
+  },
+  {
+   "slug": "look-back",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+, PG-13, violence scored 4. Anime about grief after a violent death. Source: https://www.commonsensemedia.org/movie-reviews/look-back"
+  },
+  {
+   "slug": "men-in-black",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, PG-13, violence scored 4. Source: https://www.commonsensemedia.org/movie-reviews/men-in-black"
+  },
+  {
+   "slug": "men-in-black-international",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, PG-13, violence scored 4. Source: https://www.commonsensemedia.org/movie-reviews/men-in-black-international"
+  },
+  {
+   "slug": "mrs-miniver",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, violence and drinking both scored 4 (World War II bombing and deaths). Source: https://www.commonsensemedia.org/movie-reviews/mrs-miniver"
+  },
+  {
+   "slug": "mumfies-quest-the-movie",
+   "reason": "Thirteen TV episodes edited into one video (tokim25, 2026-12-24). Source: https://www.commonsensemedia.org/movie-reviews/mumfies-quest-the-movie"
+  },
+  {
+   "slug": "my-hero-academia-youre-next",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, PG-13, violence scored 4. Source: https://www.commonsensemedia.org/movie-reviews/my-hero-academia-youre-next"
+  },
+  {
+   "slug": "nandor-fodor-and-the-talking-mongoose",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, PG-13, language and drinking both scored 4. Source: https://www.commonsensemedia.org/movie-reviews/nandor-fodor-and-the-talking-mongoose"
+  },
+  {
+   "slug": "polite-society",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, PG-13, violence, sex and language all scored 4. Source: https://www.commonsensemedia.org/movie-reviews/polite-society"
+  },
+  {
+   "slug": "project-hail-mary",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, PG-13, violence scored 4. Source: https://www.commonsensemedia.org/movie-reviews/project-hail-mary"
+  },
+  {
+   "slug": "radio-days",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, violence, sex and drinking scored 4. CSM lists no studio. Source: https://www.commonsensemedia.org/movie-reviews/radio-days"
+  },
+  {
+   "slug": "ready-player-one",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, PG-13, violence scored 4. Source: https://www.commonsensemedia.org/movie-reviews/ready-player-one"
+  },
+  {
+   "slug": "renaissance-a-film-by-beyonce",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+, language scored 4. Source: https://www.commonsensemedia.org/movie-reviews/renaissance-a-film-by-beyonce"
+  },
+  {
+   "slug": "saint-judy",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+, PG-13, language scored 4. Source: https://www.commonsensemedia.org/movie-reviews/saint-judy"
+  },
+  {
+   "slug": "scrapper",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+, violence scored 4. Source: https://www.commonsensemedia.org/movie-reviews/scrapper"
+  },
+  {
+   "slug": "star-trek-into-darkness",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+, PG-13, violence scored 4. Source: https://www.commonsensemedia.org/movie-reviews/star-trek-into-darkness"
+  },
+  {
+   "slug": "stray-kids-the-dominate-experience",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+, language scored 4. Source: https://www.commonsensemedia.org/movie-reviews/stray-kids-the-dominate-experience"
+  },
+  {
+   "slug": "superman-the-christopher-reeve-story",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+, with language scored 4. The documentary includes repeated strong profanity, footage and discussion of Reeve's near-fatal riding accident, and references to suicide and death. Source: https://www.commonsensemedia.org/movie-reviews/superman-the-christopher-reeve-story"
+  },
+  {
+   "slug": "swades",
+   "reason": "CSM scores drinking and smoking 4 for frequent smoking and a hookah scene (tokim25, 2026-12-24). Source: https://www.commonsensemedia.org/movie-reviews/swades"
+  },
+  {
+   "slug": "take-the-money-and-run",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+. This comedy follows a career criminal and includes offscreen killing, sexual blackmail, implied nudity and sex, gunfire, and ethnic stereotypes used as jokes. Source: https://www.commonsensemedia.org/movie-reviews/take-the-money-and-run"
+  },
+  {
+   "slug": "tekken-the-motion-picture",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 8+, with violence and language both scored 3. The flashback shows a father trying to kill his young son by throwing him from a cliff. The son grows up seeking to kill him in return, and the martial-arts fights include visible spurts of blood. Source: https://www.commonsensemedia.org/movie-reviews/tekken-the-motion-picture"
+  },
+  {
+   "slug": "that-sugar-film",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 10+. The documentary shows a teenager's painful dental surgery in graphic detail, with blood and all of his teeth being removed. The program also discusses nicotine and cocaine. Source: https://www.commonsensemedia.org/movie-reviews/that-sugar-film"
+  },
+  {
+   "slug": "the-5th-quarter",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+. A car crash kills a 15-year-old and leaves other teenagers visibly injured and bleeding. The film spends much of its first half on the family's grief, and the older brother repeatedly turns to drinking. Source: https://www.commonsensemedia.org/movie-reviews/the-5th-quarter"
+  },
+  {
+   "slug": "the-ballad-of-wallis-island",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM recommends ages 12 and up and scores both language and drinking, drugs, and smoking at 4. The PG-13 film includes profanity, a character returning to cigarette smoking, and alcohol use. Grief and a deceptive reunion between former partners are central to the story. Source: https://www.commonsensemedia.org/movie-reviews/the-ballad-of-wallis-island"
+  },
+  {
+   "slug": "the-big-wish",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM recommends ages 9 and up but scores violence at 4, with brawls using broken bottles, giants wielding axes, and attacks by lost souls. CSM gives only a February 2020 release date for the reviewed edition, so the original release year also needs confirmation. Source: https://www.commonsensemedia.org/movie-reviews/the-big-wish"
+  },
+  {
+   "slug": "the-creator",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with violence 4 and language 4. Heavy content for a 12+ title; hold for family audience judgment. Source: https://www.commonsensemedia.org/movie-reviews/the-creator"
+  },
+  {
+   "slug": "the-dresser",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with language 4 and drinking and smoking 4. Heavy content for a 12+ title; hold for family audience judgment. Source: https://www.commonsensemedia.org/movie-reviews/the-dresser"
+  },
+  {
+   "slug": "the-duellists",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 11+ with violence 4, including bloody sword duels. Source: https://www.commonsensemedia.org/movie-reviews/the-duellists"
+  },
+  {
+   "slug": "the-longest-day",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with violence 4. Heavy content for a 12+ title; hold for family audience judgment. Source: https://www.commonsensemedia.org/movie-reviews/the-longest-day"
+  },
+  {
+   "slug": "the-lost-king",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with language 4. Heavy content for a 12+ title; hold for family audience judgment. Source: https://www.commonsensemedia.org/movie-reviews/the-lost-king"
+  },
+  {
+   "slug": "the-lunchbox",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with violence 4 and drinking and smoking 4. Heavy content for a 12+ title; hold for family audience judgment. Source: https://www.commonsensemedia.org/movie-reviews/the-lunchbox"
+  },
+  {
+   "slug": "the-quiet-girl",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with language 4 and drinking and smoking 4. Heavy content for a 12+ title; hold for family audience judgment. Source: https://www.commonsensemedia.org/movie-reviews/the-quiet-girl"
+  },
+  {
+   "slug": "the-sons-of-katie-elder",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with violence 4 and drinking and smoking 4. Heavy content for a 12+ title; hold for family audience judgment. Source: https://www.commonsensemedia.org/movie-reviews/the-sons-of-katie-elder"
+  },
+  {
+   "slug": "the-thursday-murder-club",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with violence 4 and language 4. Heavy content for a 12+ title; hold for family audience judgment. Source: https://www.commonsensemedia.org/movie-reviews/the-thursday-murder-club"
+  },
+  {
+   "slug": "top-gun-maverick",
+   "reason": "Skipped after review of heavy-content holds (tokim25, 2026-12-24). CSM 12+ with violence 4 and language 4. Heavy content for a 12+ title; hold for family audience judgment. Source: https://www.commonsensemedia.org/movie-reviews/top-gun-maverick"
+  },
+  {
+   "slug": "vertigo",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/vertigo"
+  },
+  {
+   "slug": "war-for-the-planet-of-the-apes",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/war-for-the-planet-of-the-apes"
+  },
+  {
+   "slug": "wham",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/wham"
+  },
+  {
+   "slug": "what-maisie-knew",
+   "reason": "R or NC-17 rating. Source: https://www.commonsensemedia.org/movie-reviews/what-maisie-knew"
+  },
+  {
+   "slug": "who-will-write-our-history",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/who-will-write-our-history"
+  },
+  {
+   "slug": "will-penny",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/will-penny"
+  },
+  {
+   "slug": "words-on-bathroom-walls",
+   "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/words-on-bathroom-walls"
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",
