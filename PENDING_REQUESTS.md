@@ -2168,3 +2168,256 @@ Co-authored with ChatGPT.
 Wikipedia gives Children of Heaven as 1997, Dads as 2019 and Dangal as 2016. The catalog uses CSM's U.S. dates (1999, 2020 and 2017) and is unchanged here.
 
 Co-authored with Claude.
+
+12/24/2026 (Claude, final backlog batch) — Added 218 titles, nums 1840–2057, and finished checking the original backlog.
+
+- 1840 The Black Stallion Returns (1983), CSM 8+, 103 min, MGM. Poster unavailable.
+- 1841 The Bloody Hundredth (2024), CSM 10+, 62 min, Apple Original Films. Poster unavailable.
+- 1842 The Boxtrolls (2014), CSM 9+, 96 min, Laika. Poster unavailable.
+- 1843 The Boy Who Could Fly (1986), CSM 8+, 114 min, Warner Bros. Poster unavailable.
+- 1844 The Brave Little Toaster Goes to Mars (1998), CSM 4+, 72 min, Disney. Poster unavailable.
+- 1845 The Caine Mutiny (1954), CSM 12+, 125 min, Sony Pictures. Poster unavailable.
+- 1846 The Care Bears Big Wish Movie (2005), CSM 3+, 75 min, Lionsgate. Poster unavailable.
+- 1847 The Carpenter (2024), CSM 10+, 112 min, Purdie Distribution. Poster unavailable.
+- 1848 The Chosen (1982), CSM 10+, 108 min, 20th Century Fox. Poster unavailable.
+- 1849 The Christmas Project (2016), CSM 8+, 92 min, Covenant Communications. Poster unavailable.
+- 1850 The Christmas Toy (1986), CSM 4+, 50 min, The Jim Henson Company. Poster unavailable.
+- 1851 The Crimson Pirate (1952), CSM 7+, 106 min, Warner Bros. Poster unavailable.
+- 1852 The Dam Busters (1955), CSM 10+, 124 min, Warner Bros. Poster unavailable.
+- 1853 The Day the Earth Blew Up: A Looney Tunes Movie (2025), CSM 7+, 91 min, Ketchup Entertainment. Poster unavailable.
+- 1854 The Diary of Anne Frank (1959), CSM 12+, 180 min, 20th Century Fox. Poster unavailable.
+- 1855 The Diary of Anne Frank (2009), CSM 11+, 150 min, BBC. Poster unavailable.
+- 1856 The Dog Who Saved Christmas (2009), CSM 6+, 90 min, Anchor Bay Entertainment. Poster unavailable.
+- 1857 The Elephant Whisperers (2022), CSM 8+, 41 min, Netflix. Poster unavailable.
+- 1858 The Endless Summer (1966), CSM 11+, 95 min, Bruce Brown Films. Poster unavailable.
+- 1859 The Express (2008), CSM 12+, 121 min, Universal Pictures. Poster unavailable.
+- 1860 The Farmer and the Belle: Saving Santaland (2020), CSM 8+, 91 min, Vision Films. Poster unavailable.
+- 1861 The Farthest: Voyager in Space (2017), CSM 9+, 96 min, Crossing the Line Productions. Poster unavailable.
+- 1862 The Gabby Douglas Story (2014), CSM 12+, 86 min, Sony Pictures. Poster unavailable.
+- 1863 The General (1927), CSM 8+, 77 min, MGM. Poster unavailable.
+- 1864 The Gold Rush (1925), CSM 8+, 85 min, MGM. Poster unavailable.
+- 1865 The Great Dictator (1940), CSM 10+, 126 min, MGM. Poster unavailable.
+- 1866 The Great Turkey Town Miracle (2023), CSM 8+, 89 min, LAMA Entertainment. Poster unavailable.
+- 1867 The History of Future Folk (2013), CSM 11+, 84 min, FilmBuff. Poster unavailable.
+- 1868 The Hound of the Baskervilles (1939), CSM 10+, 80 min, 20th Century Fox. Poster unavailable.
+- 1869 The Hundred-Foot Journey (2014), CSM 12+, 122 min, Disney. Poster unavailable.
+- 1870 The Journey of Henry Box Brown (2005), CSM 5+, 28 min, Sweet Blackberry. Poster unavailable.
+- 1871 The King's Daughter (2022), CSM 10+, 90 min, Gravitas Ventures. Poster unavailable.
+- 1872 The Lamp (2011), CSM 8+, 92 min, Trost Moving Pictures. Poster unavailable.
+- 1873 The Last Man on the Moon (2014), CSM 10+, 95 min, Gravitas Ventures. Poster unavailable.
+- 1874 The Last of the Sea Women (2024), CSM 10+, 89 min, Apple Original Films. Poster unavailable.
+- 1875 The Last Starfighter (1984), CSM 9+, 101 min, Universal Pictures. Poster unavailable.
+- 1876 The Life and Death of Colonel Blimp (1945), CSM 10+, 163 min, MGM. Poster unavailable.
+- 1877 The Lion Guard: Return of the Roar (2016), CSM 5+, 44 min, Disney. Poster unavailable.
+- 1878 The Little Penguin Pororo's Dinosaur Island Adventure (2017), CSM 5+, 79 min, Lionsgate. Poster unavailable.
+- 1879 The Little Vampire (2000), CSM 8+, 95 min, Warner Bros. Poster unavailable.
+- 1880 The Longshots (2008), CSM 7+, 94 min, The Weinstein Company. Poster unavailable.
+- 1881 The Magic Snowflake (2013), CSM 6+, 82 min, Gaumont. Poster unavailable.
+- 1882 The Magician's Elephant (2023), CSM 8+, 103 min, Netflix. Poster unavailable.
+- 1883 The Man in the White Suit (1952), CSM 9+, 85 min, Ealing Studios. Poster unavailable.
+- 1884 The Man Who Invented Christmas (2017), CSM 8+, 104 min, Bleecker Street. Poster unavailable.
+- 1885 The Mars Generation (2017), CSM 10+, 97 min, Netflix. Poster unavailable.
+- 1886 The Martha Mitchell Effect (2022), CSM 10+, 40 min, Netflix. Poster unavailable.
+- 1887 The Most Dangerous Year (2019), CSM 12+, 90 min, Passion River. Poster unavailable.
+- 1888 The Nativity Story (2006), CSM 10+, 102 min, New Line Cinema. Poster unavailable.
+- 1889 The Nutty Professor (1963), CSM 8+, 107 min, Paramount Pictures. Poster unavailable.
+- 1890 The Oogieloves in the Big Balloon Adventure (2012), CSM 2+, 83 min, Kenn Viselman Presents. Poster unavailable.
+- 1891 The Painting (2013), CSM 9+, 76 min, GKIDS. Poster unavailable.
+- 1892 The Passion Live (2016), CSM 9+, 120 min, Fox. Poster unavailable.
+- 1893 The Perfect Candidate (2021), CSM 10+, 104 min, Music Box Films. Poster unavailable.
+- 1894 The Perfect Game (2010), CSM 8+, 118 min, Slowhand Releasing. Poster unavailable.
+- 1895 The Pink Panther (1964), CSM 10+, 113 min, MGM. Poster unavailable.
+- 1896 The Pride of the Yankees (1942), CSM 8+, 121 min, RKO Radio Pictures. Poster unavailable.
+- 1897 The Princess Switch: Switched Again (2020), CSM 8+, 96 min, Netflix. Poster unavailable.
+- 1898 The Princess Twins of Legendale (2013), CSM 5+, 74 min, Lionsgate. Poster unavailable.
+- 1899 The Pursuit of Happyness (2006), CSM 12+, 117 min, Sony Pictures. Poster unavailable.
+- 1900 The Quiet Man (1952), CSM 9+, 129 min, Republic Pictures. Poster unavailable.
+- 1901 The Race to Save the World (2021), CSM 10+, 102 min, CrushedPlanet Films. Poster unavailable.
+- 1902 The Real Right Stuff (2020), CSM 10+, 90 min, Disney. Poster unavailable.
+- 1903 The Reason I Jump (2021), CSM 10+, 82 min, Kino Lorber. Poster unavailable.
+- 1904 The Reluctant Dragon (1941), CSM 6+, 73 min, Disney. Poster unavailable.
+- 1905 The Remains of the Day (1993), CSM 10+, 134 min, Sony Pictures. Poster unavailable.
+- 1906 The Sandlot 3: Heading Home (2007), CSM 8+, 96 min, 20th Century Fox. Poster unavailable.
+- 1907 The Simone Biles Story: Courage to Soar (2018), CSM 9+, 86 min, Lifetime. Poster unavailable.
+- 1908 The Space Race (2024), CSM 11+, 90 min, National Geographic. Poster unavailable.
+- 1909 The Spiderwick Chronicles (2008), CSM 8+, 97 min, Paramount Pictures. Poster unavailable.
+- 1910 The Swan Princess: Kingdom of Music (2019), CSM 5+, 82 min, Sony Pictures. Poster unavailable.
+- 1911 The Tale of Silyan (2026), CSM 10+, 80 min, National Geographic. Poster unavailable.
+- 1912 The Ten Commandments (2007), CSM 8+, 88 min, Genius Products. Poster unavailable.
+- 1913 The Tiger's Apprentice (2024), CSM 8+, 99 min, Paramount+. Poster unavailable.
+- 1914 The Truman Show (1998), CSM 10+, 103 min, Paramount Pictures. Poster unavailable.
+- 1915 The Voyages of Young Doctor Dolittle (2011), CSM 4+, 79 min, Phase 4 Films. Poster unavailable.
+- 1916 The Wiz Live! (2015), CSM 6+, 121 min, Universal Pictures. Poster unavailable.
+- 1917 The Wonderful Story of Henry Sugar (2023), CSM 8+, 40 min, Netflix. Poster unavailable.
+- 1918 The Yearling (1946), CSM 8+, 128 min, MGM. Poster unavailable.
+- 1919 The Young Black Stallion (2003), CSM 7+, 51 min, Disney. Poster unavailable.
+- 1920 The Youth Governor (2022), CSM 10+, 86 min, Greenwich Entertainment. Poster unavailable.
+- 1921 Thomas and the Magic Railroad (2000), CSM 4+, 85 min, Sony Pictures. Poster unavailable.
+- 1922 Thomas & Friends: Big World! Big Adventures! The Movie (2018), CSM 4+, 85 min, Mattel. Poster unavailable.
+- 1923 Thomas & Friends: Tale of the Brave (2014), CSM 4+, 62 min, HIT Entertainment. Poster unavailable.
+- 1924 Those Magnificent Men in Their Flying Machines (1965), CSM 7+, 138 min, 20th Century Fox. Poster unavailable.
+- 1925 Thunder and the House of Magic (2014), CSM 5+, 85 min, Shout! Factory. Poster unavailable.
+- 1926 Thunder Soul (2011), CSM 9+, 83 min, Roadside Attractions. Poster unavailable.
+- 1927 Tiger (2024), CSM 6+, 89 min, Disneynature. Poster unavailable.
+- 1928 Time for Ilhan (2019), CSM 12+, 89 min, The Film Sales Company. Poster unavailable.
+- 1929 Time Hoppers: The Silk Road (2026), CSM 8+, 80 min, Fathom Entertainment. Poster unavailable.
+- 1930 Time to Choose (2016), CSM 10+, 97 min, Abramorama. Poster unavailable.
+- 1931 Tinsel Town (2025), CSM 11+, 95 min, Brainstorm Media. Poster unavailable.
+- 1932 Tiny Shoulders: Rethinking Barbie (2018), CSM 10+, 92 min, Rare Bird Films. Poster unavailable.
+- 1933 Tom and Jerry: A Nutcracker Tale (2007), CSM 5+, 49 min, Warner Bros. Animation. Poster unavailable.
+- 1934 Tom and Jerry: Back to Oz (2016), CSM 5+, 81 min, Warner Bros. Animation. Poster unavailable.
+- 1935 Tom and Jerry: The Lost Dragon (2014), CSM 6+, 57 min, Warner Bros. Animation. Poster unavailable.
+- 1936 Tom and Jerry & The Wizard of Oz (2011), CSM 5+, 59 min, Warner Bros. Animation. Poster unavailable.
+- 1937 Tom and Jerry's Giant Adventure (2013), CSM 5+, 57 min, Warner Bros. Animation. Poster unavailable.
+- 1938 Tom & Jerry: Blast Off to Mars (2005), CSM 5+, 75 min, Warner Bros. Animation. Poster unavailable.
+- 1939 Tom & Jerry: Cowboy Up! (2022), CSM 5+, 75 min, Warner Bros. Animation. Poster unavailable.
+- 1940 Tomorrow (2017), CSM 10+, 120 min, Mars Films. Poster unavailable.
+- 1941 Top Secret! (1984), CSM 12+, 90 min, Paramount Pictures. Poster unavailable.
+- 1942 Touch the Wall (2014), CSM 10+, 101 min, mTuckman Media. Poster unavailable.
+- 1943 Transformers: Rise of the Beasts (2023), CSM 11+, 117 min, Paramount Pictures. Poster unavailable.
+- 1944 Trolls Holiday (2017), CSM 6+, 26 min, DreamWorks. Poster unavailable.
+- 1945 Twelve (2019), CSM 8+, 92 min, Hannover House. Poster unavailable.
+- 1946 UnBroken (2023), CSM 11+, 97 min, Netflix. Poster unavailable.
+- 1947 Undefeated (2012), CSM 11+, 113 min, The Weinstein Company. Poster unavailable.
+- 1948 USA 94: Brazil's Return to Glory (2026), CSM 11+, 86 min, Netflix. Poster unavailable.
+- 1949 Usain Bolt: The Fastest Man Alive (2012), CSM 8+, 59 min, Leiblang Productions. Poster unavailable.
+- 1950 Veer-Zaara (2004), CSM 11+, 192 min, Yash Raj Films. Poster unavailable.
+- 1951 VeggieTales: Celery Night Fever (2014), CSM 4+, 45 min, Big Idea. Poster unavailable.
+- 1952 VeggieTales: Madame Blueberry (1998), CSM 4+, 37 min, Big Idea. Poster unavailable.
+- 1953 Citizen Ashe (2021), CSM 10+, 94 min, Magnolia Pictures. Poster unavailable.
+- 1954 City Lights (1931), CSM 8+, 87 min, MGM. Poster unavailable.
+- 1955 Deep Blue (2003), CSM 6+, 91 min, Miramax. Poster unavailable.
+- 1956 The Flight of Dragons (1982), CSM 6+, 98 min, Warner Bros. Poster unavailable.
+- 1957 The Miracle Maker: The Story of Jesus (2000), CSM 10+, 91 min, Icon Film Distribution. Poster unavailable.
+- 1958 Top Spin (2014), CSM 11+, 80 min, First Run Features. Poster unavailable.
+- 1959 VeggieTales: Dave and the Giant Pickle (1996), CSM 4+, 27 min, Big Idea. Poster unavailable.
+- 1960 Dear Dracula (2012), CSM 5+, 43 min, Kickstart Productions. Poster unavailable.
+- 1961 Meet the Small Potatoes (2013), CSM 3+, 72 min, Little Airplane Productions. Poster unavailable.
+- 1962 The Snowy Day (2016), CSM 4+, 38 min, Amazon Studios. Poster unavailable.
+- 1963 Wallace & Gromit: Vengeance Most Fowl (2024), CSM 7+, 79 min, Netflix. Poster unavailable.
+- 1964 A Shine of Rainbows (2009), CSM 10+, 101 min, Freestyle Releasing. Poster unavailable.
+- 1965 Barbie Fairytopia: Mermaidia (2006), CSM 4+, 75 min, Mattel. Poster unavailable.
+- 1966 Belle and Sebastian (2013), CSM 10+, 104 min, Film Movement. Poster unavailable.
+- 1967 Bill & Ted Face the Music (2020), CSM 10+, 91 min, Orion Pictures. Poster unavailable.
+- 1968 Dr. Dolittle 3 (2006), CSM 8+, 94 min, 20th Century Fox. Poster unavailable.
+- 1969 He's a Bully, Charlie Brown (2006), CSM 4+, 22 min, ABC. Poster unavailable.
+- 1970 If You Give a Mouse a Christmas Cookie (2016), CSM 4+, 44 min, Amazon Studios. Poster unavailable.
+- 1971 Story & Pictures By (2023), CSM 10+, 84 min, Roco Films. Poster unavailable.
+- 1972 The Life and Times of Hank Greenberg (1998), CSM 8+, 90 min, Cowboy Pictures. Poster unavailable.
+- 1973 VeggieTales: Lyle, the Kindly Viking (2001), CSM 4+, 30 min, Big Idea. Poster unavailable.
+- 1974 3 Ninjas: Knuckle Up (1995), CSM 9+, 85 min, Sony Pictures. Poster unavailable.
+- 1975 An Alpine Holiday (2025), CSM 10+, 84 min, Hallmark. Poster unavailable.
+- 1976 Anne of Green Gables: The Good Stars (2017), CSM 7+, 90 min, Breakthrough Entertainment. Poster unavailable.
+- 1977 Antarctica: A Year on Ice (2013), CSM 9+, 91 min, Music Box Films. Poster unavailable.
+- 1978 Beethoven Lives Upstairs (1992), CSM 5+, 51 min, HBO. Poster unavailable.
+- 1979 Blue's Big Musical Movie (2000), CSM 3+, 78 min, Paramount Pictures. Poster unavailable.
+- 1980 Dinosaur Train: Dinosaur Big City (2011), CSM 3+, 60 min, PBS. Poster unavailable.
+- 1981 Food Chains (2014), CSM 12+, 83 min, Screen Media Films. Poster unavailable.
+- 1982 From Mao to Mozart: Isaac Stern in China (1980), CSM 9+, 84 min, Hopewell Foundation. Poster unavailable.
+- 1983 Hachi: A Dog's Tale (2009), CSM 10+, 93 min, Sony Pictures. Poster unavailable.
+- 1984 Heaven Sent (2016), CSM 10+, 90 min, Lifetime. Poster unavailable.
+- 1985 Her Best Move (2007), CSM 7+, 102 min, Summertime Films. Poster unavailable.
+- 1986 High Noon (1952), CSM 11+, 85 min, MGM. Poster unavailable.
+- 1987 Holiday in Santa Fe (2021), CSM 8+, 85 min, Lifetime. Poster unavailable.
+- 1988 Horse Crazy (2001), CSM 6+, 90 min, Allumination. Poster unavailable.
+- 1989 Impy's Island (2006), CSM 5+, 85 min, Image Entertainment. Poster unavailable.
+- 1990 Jasper: Journey to the End of the World (2008), CSM 5+, 80 min, Shout! Factory. Poster unavailable.
+- 1991 King: Man of Peace in a Time of War (2007), CSM 8+, 60 min, Passport Video. Poster unavailable.
+- 1992 Kuch Kuch Hota Hai (1998), CSM 9+, 177 min, Yash Raj Films. Poster unavailable.
+- 1993 Leap! (2016), CSM 6+, 89 min, The Weinstein Company. Poster unavailable.
+- 1994 Lego Star Wars: The Empire Strikes Out (2012), CSM 6+, 22 min, Lucasfilm. Poster unavailable.
+- 1995 Long Way North (2015), CSM 8+, 81 min, Shout! Factory. Poster unavailable.
+- 1996 Lost and Found (2008), CSM 3+, 24 min, Studio AKA. Poster unavailable.
+- 1997 Lotte from Gadgetville (2006), CSM 4+, 78 min, Eesti Joonisfilm. Poster unavailable.
+- 1998 Maya the Bee Movie (2014), CSM 4+, 87 min, Shout! Factory. Poster unavailable.
+- 1999 Meet Me Next Christmas (2024), CSM 10+, 106 min, Netflix. Poster unavailable.
+- 2000 Mia and the Migoo (2008), CSM 6+, 92 min, GKIDS. Poster unavailable.
+- 2001 Monster Hunt (2015), CSM 9+, 117 min, FilmRise. Poster unavailable.
+- 2002 National Treasure (2004), CSM 9+, 131 min, Disney. Poster unavailable.
+- 2003 Okko's Inn (2018), CSM 9+, 94 min, GKIDS. Poster unavailable.
+- 2004 Panda! Go Panda! (1972), CSM 8+, 72 min, GKIDS. Poster unavailable.
+- 2005 Peter & the Wolf (2006), CSM 8+, 34 min, BreakThru Films. Poster unavailable.
+- 2006 Petite Maman (2021), CSM 10+, 72 min, Neon. Poster unavailable.
+- 2007 Phantom Boy (2015), CSM 10+, 84 min, GKIDS. Poster unavailable.
+- 2008 Phineas and Ferb: Mission Marvel (2013), CSM 5+, 45 min, Disney. Poster unavailable.
+- 2009 Phineas and Ferb: Star Wars (2014), CSM 7+, 53 min, Disney. Poster unavailable.
+- 2010 Portrait of an Artist: Stephen Curry (2026), CSM 11+, 74 min, ESPN Films. Poster unavailable.
+- 2011 Poupelle of Chimney Town (2020), CSM 9+, 100 min, Eleven Arts. Poster unavailable.
+- 2012 Pressure Cooker (2008), CSM 10+, 100 min, First Run Features. Poster unavailable.
+- 2013 Rabbit School: Guardians of the Golden Egg (2017), CSM 8+, 76 min, Viva Pictures. Poster unavailable.
+- 2014 Red Dog (2011), CSM 10+, 92 min, ARC Entertainment. Poster unavailable.
+- 2015 Red Shoes and the Seven Dwarfs (2019), CSM 7+, 92 min, Lionsgate. Poster unavailable.
+- 2016 Riverdance: The Animated Adventure (2021), CSM 8+, 87 min, Netflix. Poster unavailable.
+- 2017 Robot Dreams (2023), CSM 8+, 102 min, Neon. Poster unavailable.
+- 2018 School of Magical Animals (2021), CSM 6+, 93 min, Blue Fox Entertainment. Poster unavailable.
+- 2019 Sesame Street: Elmo's Playdate (2020), CSM 3+, 25 min, HBO. Poster unavailable.
+- 2020 Sesame Street's 50th Anniversary Celebration (2019), CSM 4+, 49 min, HBO. Poster unavailable.
+- 2021 Shaolin Soccer (2001), CSM 10+, 111 min, Miramax. Poster unavailable.
+- 2022 Shipwrecked (1990), CSM 6+, 92 min, Disney. Poster unavailable.
+- 2023 Sirocco and the Kingdom of Winds (2023), CSM 8+, 74 min, GKIDS. Poster unavailable.
+- 2024 Snow (2004), CSM 5+, 90 min, ABC Family. Poster unavailable.
+- 2025 Sofia the First: Once Upon a Princess (2012), CSM 3+, 48 min, Disney. Poster unavailable.
+- 2026 Sofia the First: The Curse of Princess Ivy (2014), CSM 3+, 46 min, Disney. Poster unavailable.
+- 2027 Stagecoach (1939), CSM 11+, 96 min, MGM. Poster unavailable.
+- 2028 Strictly Ballroom (1992), CSM 10+, 94 min, Miramax. Poster unavailable.
+- 2029 Summer of the Colt (1989), CSM 8+, 95 min, Les Productions La Fête. Poster unavailable.
+- 2030 Superman: Last Son of Krypton (1996), CSM 6+, 64 min, Warner Bros. Animation. Poster unavailable.
+- 2031 Tall Tales from the Magical Garden of Antoon Krings (2017), CSM 7+, 88 min, PGS Entertainment. Poster unavailable.
+- 2032 The 39 Steps (1935), CSM 11+, 86 min, Gaumont British. Poster unavailable.
+- 2033 The Basket (1999), CSM 10+, 105 min, North by Northwest Entertainment. Poster unavailable.
+- 2034 VeggieTales: 'Twas the Night Before Easter (2011), CSM 4+, 47 min, Big Idea. Poster unavailable.
+- 2035 Venus and Serena (2012), CSM 11+, 99 min, Magnolia Pictures. Poster unavailable.
+- 2036 Victoria & Abdul (2017), CSM 11+, 112 min, Focus Features. Poster unavailable.
+- 2037 Waking Ned Devine (1998), CSM 11+, 91 min, 20th Century Fox. Poster unavailable.
+- 2038 We Dare to Dream (2023), CSM 10+, 98 min, Peacock. Poster unavailable.
+- 2039 We Grown Now (2024), CSM 10+, 93 min, Participant Media. Poster unavailable.
+- 2040 Western Stars (2019), CSM 10+, 83 min, Warner Bros. Poster unavailable.
+- 2041 Whale Rider (2002), CSM 10+, 105 min, Newmarket Films. Poster unavailable.
+- 2042 What a Girl Wants (2003), CSM 10+, 100 min, Warner Bros. Poster unavailable.
+- 2043 What About Bob? (1991), CSM 12+, 99 min, Disney. Poster unavailable.
+- 2044 When Calls the Heart (2013), CSM 7+, 89 min, Hallmark. Poster unavailable.
+- 2045 While You Were Sleeping (1995), CSM 11+, 103 min, Hollywood Pictures. Poster unavailable.
+- 2046 White Lion (2010), CSM 10+, 88 min, Peru Productions. Poster unavailable.
+- 2047 White Mane (1953), CSM 7+, 40 min, Janus Films. Poster unavailable.
+- 2048 Wilderness Love (2000), CSM 11+, 96 min, CBS. Poster unavailable.
+- 2049 Willie (2019), CSM 11+, 89 min, Don Kee Productions. Poster unavailable.
+- 2050 Witness for the Prosecution (1957), CSM 11+, 116 min, MGM. Poster unavailable.
+- 2051 Wolfgang (2021), CSM 8+, 78 min, Disney. Poster unavailable.
+- 2052 Woman in Gold (2015), CSM 12+, 110 min, The Weinstein Company. Poster unavailable.
+- 2053 Woodlawn (2015), CSM 10+, 123 min, Pure Flix Entertainment. Poster unavailable.
+- 2054 World's Best (2023), CSM 10+, 101 min, Disney. Poster unavailable.
+- 2055 Yes, Virginia (2009), CSM 4+, 22 min, CBS. Poster unavailable.
+- 2056 Young Abraham (2011), CSM 8+, 49 min, Big Bang Digital Studios. Poster unavailable.
+- 2057 Young Woman and the Sea (2024), CSM 10+, 129 min, Disney. Poster unavailable.
+
+Held:
+
+- **The Lord of the Rings: The Two Towers.** CSM 11+ with violence 4. The first film, The Fellowship of the Ring, is already held, so decide on the trilogy together.
+- **The Pistol: The Birth of a Legend.** CSM 10+. CSM's only date is the 2008 home-video release, and the original year is not confirmed yet.
+- **The Wiggles: Furry Tales.** A song-video DVD, a collection of separate songs rather than a standalone film or special. Hold for a decision on compilations.
+- **The Wiggles: Getting Strong.** A song-video DVD, a collection of separate songs rather than a standalone film or special. Hold for a decision on compilations.
+- **The Wiggles: Wiggle House.** A song-video DVD, a collection of separate songs rather than a standalone film or special. Hold for a decision on compilations.
+- **VeggieTales: Sumo of the Opera.** CSM describes a collection of three short stories, and its only date is a 2012 re-release. Hold for a decision on compilations.
+- **Little Amélie or the Character of Rain.** CSM 9+ with violence 4. A toddler appears to try to end her life, and the film leaves it unclear. Hold for family audience judgment.
+- **My Life as a Dog.** CSM 11+. The year (1985) is confirmed, but the review describes brief glimpses of a 12-year-old girl undressed. Hold for family audience judgment.
+- **Scholastic Video Collection: Danny and the Dinosaur.** A compilation of five separate book adaptations. Hold for a decision on compilations.
+- **Wallace & Gromit.** A compilation of three separate shorts. Hold for a decision on compilations.
+- **Where Hope Grows.** CSM 12+. The drama includes an attempted rape, a deadly drunk-driving crash and an alcoholic lead character.
+- **Where Is Anne Frank.** CSM 9+ with violence and drinking/drugs at 4. Prisoners are taken to their deaths, and a cannabis cafe is shown. Hold for family audience judgment.
+- **Winnie the Pooh: A Valentine for You.** A DVD pairing two separate Valentine specials. Hold for a decision on compilations.
+- **Writing with Fire.** CSM 11+ with violence 4. Women journalists in India describe rapes, murders and other violence in detail.
+- **You're Not Elected, Charlie Brown.** The review also covers a second special on the same DVD, so its scores can't be assigned to this one alone.
+- **Yusuf Hawkins: Storm Over Brooklyn.** CSM 12+ with language 4. A documentary about a racist murder, with repeated slurs and strong profanity.
+- **Zulu.** CSM 12+ with violence, nudity and language all at 4. Heavy content for a 12+ title.
+
+Skipped: 75 ineligible entries from the first pass, 7 from the last 39, 133 heavy-content holds that tokim25 chose to skip for good, and 3 others (Eloise's Rawther Unusual Halloween, Mumfie's Quest: The Movie and Swades). Each reason is in `tools/csm-sweep-queue.json`. Eight heavy-content holds stay open for a closer look: Simon Birch, The Adventures of Tintin, North by Northwest, Hunt for the Wilderpeople, Interstellar and the three Lord of the Rings films.
+
+The queue has 40 entries left, all on hold.
+
+Used 323 live Common Sense Media requests for this batch (335 for the day). tokim25 approved going past the 220-a-day limit for this run only. There were no blocks. Missing years, studios and runtimes were confirmed with web searches, and the PR lists each one. No poster requests were made because Wikimedia was still rate-limiting.
+
+Checks: data validation, guidance validation, 21 unit tests and 3 evidence-tool tests pass. 326 of 327 browser tests pass locally. The one failure, `catalog.spec.js:4`, needs Sentry's script, which this sandbox blocks; it normally passes in CI.
+
+PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/337) and [flags](https://github.com/tokim25/movie-app-repo/pull/338).
+
+Co-authored with Claude.
