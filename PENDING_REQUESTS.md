@@ -2421,3 +2421,20 @@ Checks: data validation, guidance validation, 21 unit tests and 3 evidence-tool 
 PRs: [Titles](https://github.com/tokim25/movie-app-repo/pull/337) and [flags](https://github.com/tokim25/movie-app-repo/pull/338).
 
 Co-authored with Claude.
+
+12/24/2026 (Claude, new releases) — tokim25 asked for Ray Gunn and any other new movies from the last few weeks. Added 6 titles, nums 2058–2063, all with `addedVia: "discovery"`:
+
+- 2058 Ray Gunn (2026), CSM 11+, 119 min, Netflix. Poster verified. Requested by name.
+- 2059 The Angry Birds Movie 3 (2026), CSM 6+, 96 min, Paramount Pictures. Poster verified.
+- 2060 All for Christmas (2026), CSM 8+, 87 min, Netflix. No poster yet.
+- 2061 Jumanji: Open World (2026), CSM 10+, 126 min, Sony Pictures. Poster verified. Opens December 25.
+- 2062 The 12 Dates of Christmas (2026), CSM 12+, 95 min, Hulu. No poster yet.
+- 2063 Holiday Ever After: A Disney World Wish Come True (2026), CSM 7+, 85 min, Hallmark Channel. No poster yet.
+
+Held: **Ebenezer (2026).** CSM 12+ with violence 4, PG-13. A horror-leaning Christmas Carol with jump scares, ghost children and a man buried alive. Flavia: Girl Detective and Hershey (both 10+) are still waiting on tokim25.
+
+Not added: A Merry Christmas Wish (a 2022 TV romance, skipped before) and Fraggle Rock: A Holiday Gift (CSM reviews it as a TV title, and the batch builder only takes movie reviews).
+
+Nine Common Sense Media requests and six Wikipedia and Wikimedia requests. tokim25 approved going past the day's limit again for this run. Wikipedia and Wikimedia answered normally, so poster backfill can resume.
+
+Co-authored with Claude.
