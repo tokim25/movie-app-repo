@@ -56,7 +56,7 @@ const batch=entries.map((entry,index)=>{
   assert(source.origin==='https://www.commonsensemedia.org'&&sourceSlug,`Missing exact CSM review for ${t}`);
   assert(!sourceSlugs.has(slug)&&!sourceSlugs.has(sourceSlug)&&!titleKeys.has(titleKey({t,y})),`Already cataloged: ${t}`);
   assert(typeof t==='string'&&t.trim()&&/^\d{4}$/.test(y)&&Array.isArray(genre)&&typeof studio==='string'&&studio.trim());
-  assert(Number.isInteger(runtimeMinutes)&&runtimeMinutes>0&&/^(?:wikipedia|commonsensemedia):.+$/.test(runtimeSourceId));
+  assert(Number.isInteger(runtimeMinutes)&&runtimeMinutes>0&&/^(?:wikipedia|commonsensemedia|imdb|allmovie|thetvdb|distributor):.+$/.test(runtimeSourceId));
   assert(Number.isInteger(csm.age)&&csm.age>=1&&csm.age<=12&&datePattern.test(reviewDate));
   assert(typeof rating==='string'&&!/^(R|NC[-– ]?17)$/i.test(rating.trim()),`Ineligible rating for ${t}`);
   for (const key of ['v','s','l','d']) assert(Number.isInteger(csm[key])&&csm[key]>=0&&csm[key]<=5);

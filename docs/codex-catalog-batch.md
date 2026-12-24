@@ -89,7 +89,7 @@ Every new title touches these files. Missing any one of them is a failed run.
 - `num`: the next number after the highest `num` across every `data-*.js` file. Number your batch in order.
 - `y` is a string. `la` and `ca` are both the CSM age, such as `"8+"`.
 - `addedAt` is today's date. It is what puts the title on the What's new tab.
-- `runtimeMinutes` comes from Wikipedia's infobox (`runtimeSourceId: "wikipedia:<Page title>"`) or, if Wikipedia has none, from the CSM page (`"commonsensemedia:<slug>"`). If neither has a runtime, skip the title and record why in `skipped`.
+- `runtimeMinutes` comes from Wikipedia's infobox (`runtimeSourceId: "wikipedia:<Page title>"`) or, if Wikipedia has none, from the CSM page (`"commonsensemedia:<slug>"`). If neither has a runtime, or the CSM runtime is clearly wrong (for example, it counts DVD extras), a clear figure from IMDb, AllMovie, TheTVDB or the film's distributor is fine (tokim25, 2026-12-24): `"imdb:<tt id>"`, `"allmovie:<id>"`, `"thetvdb:<slug>"` or `"distributor:<name>"`. List those titles in the PR. If the sources still disagree on which version was reviewed, hold the title.
 - `genre` uses only the closed list in SKILL.md and always includes `Animation` or `Live-Action`. `studio` uses SKILL.md's canonical names (for example `Disney`, not `Walt Disney Pictures`). For a franchise already in the catalog, match the studio its existing entries use (the Peanuts TV specials all use `CBS`), so the badge stays consistent.
 - Do not add `flags`, `csmRecheckedAt` or `csmRecheckVersion` here. The flags PR adds them.
 
