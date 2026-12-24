@@ -245,4 +245,6 @@ const MOVIE_PREREQUISITES = Object.freeze({
   1934: 1936, // Tom and Jerry: Back to Oz (2016) <- Tom and Jerry & The Wizard of Oz (2011)
   1944: 529, // Trolls Holiday (2017) <- Trolls (2016)
   2026: 2025, // Sofia the First: The Curse of Princess Ivy (2014) <- Sofia the First: Once Upon a Princess (2012)
+  2059: 1006, // The Angry Birds Movie 3 (2026) <- The Angry Birds Movie 2 (2019)
+  2061: 1008, // Jumanji: Open World (2026) <- Jumanji: The Next Level (2019)
 });

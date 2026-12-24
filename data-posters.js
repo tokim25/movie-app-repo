@@ -1539,4 +1539,7 @@ const MOVIE_POSTERS = Object.freeze({
   1583: {"u":"https://upload.wikimedia.org/wikipedia/en/9/99/Dangal_Poster.jpg","w":262,"h":379,"p":"Dangal (2016 film)"},
   1585: {"u":"https://upload.wikimedia.org/wikipedia/commons/1/16/Darby_o_gill_and_the_little_people.jpg","w":493,"h":755,"p":"Darby O'Gill and the Little People"},
   1586: {"u":"https://upload.wikimedia.org/wikipedia/en/8/80/Dave_poster.jpg","w":259,"h":385,"p":"Dave (film)"},
+  2058: {"u":"https://upload.wikimedia.org/wikipedia/en/1/14/Ray_Gunn_poster.jpg","w":259,"h":383,"p":"Ray Gunn"},
+  2059: {"u":"https://upload.wikimedia.org/wikipedia/en/0/08/The_Angry_Birds_Movie_3_teaser_poster.jpg","w":260,"h":381,"p":"The Angry Birds Movie 3"},
+  2061: {"u":"https://upload.wikimedia.org/wikipedia/en/1/1d/Jumanji_Open_World_poster.jpg","w":260,"h":385,"p":"Jumanji: Open World"},
 });
