@@ -2495,3 +2495,11 @@ Not settled, so left as they were: the year for 1631 Garrett's Gift and 1666 Imm
 Sources were TMDB's API and web search results quoting Wikipedia, Box Office Mojo, AllMovie, AFI and distributors. No Common Sense Media or Wikipedia requests were made.
 
 Co-authored with Claude.
+
+2026-12-25: Title cards for titles without a poster.
+
+A title with no mapped artwork now shows a small colored card with its short name, instead of the plain placeholder. A poster that fails to load still falls back to the placeholder. Compact rows and Tonight's pick look the same as before.
+
+Eleven titles use the card today. Wikipedia refused a lookup for them (HTTP 429), so the pause is back on. A web search found Wikipedia articles for 1281 Unleashing Hope and 2056 Young Abraham, and those two will be checked after midnight UTC. Apple's artwork was ruled out because its developer documentation asks for a store badge beside it.
+
+Co-authored with Claude.

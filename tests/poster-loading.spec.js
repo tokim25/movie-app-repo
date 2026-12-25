@@ -24,7 +24,7 @@ test('visible poster images are requested eagerly', async ({ page }) => {
   await expect.poll(() => posterRequests).toBeGreaterThan(0);
 });
 
-test('movies without mapped artwork show a decorative placeholder beside the title and year', async ({ page }) => {
+test('movies without mapped artwork show a decorative title card beside the title and year', async ({ page }) => {
   await omitMappedPosters(page, [182]); // Jett Jackson
   await page.goto('/');
   await switchToFlatView(page);
@@ -34,6 +34,8 @@ test('movies without mapped artwork show a decorative placeholder beside the tit
   await expect(row.locator('.title')).toHaveText('Jett Jackson: The Movie (2001)');
   await expect(row.locator('.posterFallback')).toBeVisible();
   await expect(row.locator('.posterFallback')).toBeEmpty();
+  await expect(row.locator('.posterFallback')).toHaveAttribute('aria-hidden', 'true');
+  await expect(row.locator('.posterFallback')).toHaveAttribute('data-title', 'Jett Jackson');
 });
 
 test('a failed remote poster request keeps the poster slot and shows the fallback', async ({ page }) => {
@@ -45,6 +47,7 @@ test('a failed remote poster request keeps the poster slot and shows the fallbac
   const row = rows(page).filter({ hasText: 'Toy Story (1995)' });
   await expect(row.locator('.title')).toHaveText('Toy Story (1995)');
   await expect(row.locator('.posterFallback')).toBeVisible();
+  await expect(row.locator('.posterFallback')).not.toHaveAttribute('data-title');
   await expect(row.locator('.posterZoom')).toHaveCount(0);
 });
 

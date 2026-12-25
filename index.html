@@ -782,6 +782,26 @@ function reportError(err){
       repeating-linear-gradient(currentColor 0 2px, transparent 2px 5px) left 3px center / 2px 17px no-repeat,
       repeating-linear-gradient(currentColor 0 2px, transparent 2px 5px) right 3px center / 2px 17px no-repeat;
   }
+  /* Title card: the short name on a color, for titles with no mapped artwork.
+     Compact rows are too narrow for text, so they keep the film-frame mark. */
+  .posterFallback[data-title]{
+    container-type:inline-size;
+    background:var(--card-color, var(--icon-sky));
+    color:#1D1D1F;
+  }
+  @container (min-width: 40px){
+    .posterFallback[data-title]::before{ display:none; }
+    .posterFallback[data-title]::after{
+      content:attr(data-title);
+      padding:0 1px;
+      font-size:8.5px;
+      font-weight:700;
+      line-height:1.25;
+      letter-spacing:-0.01em;
+      text-align:center;
+      overflow-wrap:anywhere;
+    }
+  }
   .poster.safeBetPoster{
     width:48px;
   }
@@ -5252,6 +5272,8 @@ function loadPosterImage(img, poster, onUnavailable){
   show(poster.u ? poster : poster.tmdb);
 }
 
+const TITLE_CARD_COLORS = ['sky', 'gold', 'rose', 'sage', 'violet', 'aqua'];
+
 function createPoster(m, className, isNew){
   const poster = moviePoster(m);
 
@@ -5282,6 +5304,10 @@ function createPoster(m, className, isNew){
     zoom.appendChild(img);
     wrap.appendChild(zoom);
     loadPosterImage(img, poster, () => zoom.remove());
+  }else{
+    // No mapped artwork: a title card, minus any subtitle so it stays short.
+    fallback.dataset.title = m.t.split(':')[0];
+    fallback.style.setProperty('--card-color', `var(--icon-${TITLE_CARD_COLORS[m.num % TITLE_CARD_COLORS.length]})`);
   }
 
   if(isNew){
