@@ -1,4 +1,41 @@
 {
+ "1056": {
+  "csm": {
+   "v": 3,
+   "s": 1,
+   "l": 3,
+   "d": 1,
+   "age": 10,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1058": {
+  "csm": {
+   "v": 3,
+   "s": 1,
+   "l": 2,
+   "d": 1,
+   "age": 8,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1059": {
+  "csm": {
+   "v": 3,
+   "s": 0,
+   "l": 2,
+   "d": 1,
+   "age": 7,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
  "1060": {
   "csm": {
    "v": 3,
@@ -8,6 +45,370 @@
    "age": 6,
    "src": "page",
    "on": "2026-12-03"
+  },
+  "rule": 1
+ },
+ "1062": {
+  "csm": {
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "age": 7,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1065": {
+  "csm": {
+   "v": 1,
+   "s": 2,
+   "l": 0,
+   "d": 0,
+   "age": 8,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1066": {
+  "csm": {
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "age": 7,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "face a genuinely creepy Dr. Jekyll/Mr. Hyde transformation sequence",
+    "why": "CSM scores 2 but describes near-constant peril, a scary hound, a dragon and the Hyde transformation on screen."
+   }
+  }
+ },
+ "1067": {
+  "csm": {
+   "v": 1,
+   "s": 1,
+   "l": 3,
+   "d": 2,
+   "age": 8,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1068": {
+  "csm": {
+   "v": 2,
+   "s": 1,
+   "l": 3,
+   "d": 0,
+   "age": 10,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1069": {
+  "csm": {
+   "v": 1,
+   "s": 1,
+   "l": 1,
+   "d": 2,
+   "age": 7,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1,
+  "adj": {
+   "drinking": {
+    "kind": "depicted",
+    "quote": "one main child character's father is shown as a heavy drinker, passed out drunk at a bar",
+    "why": "CSM scores 2 but its text shows a child's father passed out drunk at a bar."
+   }
+  }
+ },
+ "1070": {
+  "csm": {
+   "v": 3,
+   "s": 1,
+   "l": 1,
+   "d": 1,
+   "age": 7,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1071": {
+  "csm": {
+   "v": 2,
+   "s": 1,
+   "l": 1,
+   "d": 0,
+   "age": 6,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1072": {
+  "csm": {
+   "v": 3,
+   "s": 3,
+   "l": 2,
+   "d": 1,
+   "age": 7,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1074": {
+  "csm": {
+   "v": 3,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "age": 7,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1,
+  "adj": {
+   "language": {
+    "kind": "depicted",
+    "quote": "a couple of mildly naughty words, and brief",
+    "why": "CSM scores 0 but its text notes a couple of mildly naughty words."
+   },
+   "romance": {
+    "kind": "depicted",
+    "quote": "romance beyond light kissing bits",
+    "why": "CSM scores 0 but its text notes mild references to kissing, shown as gags."
+   }
+  }
+ },
+ "1075": {
+  "csm": {
+   "v": 3,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "age": 8,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1077": {
+  "csm": {
+   "v": 3,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "age": 6,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1079": {
+  "csm": {
+   "v": 1,
+   "s": 1,
+   "l": 1,
+   "d": 0,
+   "age": 7,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1080": {
+  "csm": {
+   "v": 1,
+   "s": 1,
+   "l": 2,
+   "d": 1,
+   "age": 7,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1081": {
+  "csm": {
+   "v": 3,
+   "s": 3,
+   "l": 3,
+   "d": 3,
+   "age": 9,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1082": {
+  "csm": {
+   "v": 3,
+   "s": 0,
+   "l": 1,
+   "d": 3,
+   "age": 6,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1083": {
+  "csm": {
+   "v": 3,
+   "s": 0,
+   "l": 3,
+   "d": 0,
+   "age": 8,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1084": {
+  "csm": {
+   "v": 1,
+   "s": 0,
+   "l": 0,
+   "d": 1,
+   "age": 8,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1085": {
+  "csm": {
+   "v": 0,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "age": 7,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "An early, intense scene shows the horse break her leg mid-race",
+    "why": "CSM scores 0 but its text describes the fall and frightening riding shots."
+   },
+   "language": {
+    "kind": "depicted",
+    "quote": "Mild language (\"damn,\" \"hell\"), brief",
+    "why": "CSM scores 0 but its text lists damn and hell."
+   },
+   "drinking": {
+    "kind": "depicted",
+    "quote": "brief wine drinking at an adult gathering",
+    "why": "CSM scores 0 but its text notes adults drinking wine on screen."
+   }
+  }
+ },
+ "1086": {
+  "csm": {
+   "v": 2,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "age": 6,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1088": {
+  "csm": {
+   "v": 1,
+   "s": 1,
+   "l": 1,
+   "d": 3,
+   "age": 8,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1089": {
+  "csm": {
+   "v": 2,
+   "s": 1,
+   "l": 1,
+   "d": 1,
+   "age": 5,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1090": {
+  "csm": {
+   "v": 3,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "age": 7,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1,
+  "adj": {
+   "romance": {
+    "kind": "depicted",
+    "quote": "a passing grown-up conversation about what counts as \"sexy\"",
+    "why": "CSM scores 0 but its text describes that talk and provocative outfits on screen."
+   }
+  }
+ },
+ "1091": {
+  "csm": {
+   "v": 3,
+   "s": 1,
+   "l": 2,
+   "d": 0,
+   "age": 10,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "1093": {
+  "csm": {
+   "v": 3,
+   "s": 2,
+   "l": 3,
+   "d": 1,
+   "age": 8,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1095": {
+  "csm": {
+   "v": 2,
+   "s": 0,
+   "l": 2,
+   "d": 0,
+   "age": 8,
+   "src": "page",
+   "on": "2026-12-25"
   },
   "rule": 1
  },
@@ -32,6 +433,30 @@
    "age": 8,
    "src": "page",
    "on": "2026-12-03"
+  },
+  "rule": 1
+ },
+ "1098": {
+  "csm": {
+   "v": 3,
+   "s": 0,
+   "l": 0,
+   "d": 0,
+   "age": 8,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
+ "1099": {
+  "csm": {
+   "v": 3,
+   "s": 0,
+   "l": 1,
+   "d": 0,
+   "age": 8,
+   "src": "page",
+   "on": "2026-12-25"
   },
   "rule": 1
  },
@@ -12324,5 +12749,109 @@
    "on": "2026-12-24"
   },
   "rule": 1
+ },
+ "2064": {
+  "csm": {
+   "age": 10,
+   "v": 2,
+   "s": 2,
+   "l": 2,
+   "d": 2,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "2065": {
+  "csm": {
+   "age": 11,
+   "v": 4,
+   "s": 1,
+   "l": 0,
+   "d": 3,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "2066": {
+  "csm": {
+   "age": 11,
+   "v": 4,
+   "s": 1,
+   "l": 0,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-24"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "2067": {
+  "csm": {
+   "age": 11,
+   "v": 4,
+   "s": 1,
+   "l": 0,
+   "d": 3,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "2068": {
+  "csm": {
+   "age": 12,
+   "v": 3,
+   "s": 0,
+   "l": 3,
+   "d": 1,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "2069": {
+  "csm": {
+   "age": 11,
+   "v": 4,
+   "s": 1,
+   "l": 3,
+   "d": 0,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "2070": {
+  "csm": {
+   "age": 11,
+   "v": 3,
+   "s": 2,
+   "l": 2,
+   "d": 4,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1,
+  "held": true
+ },
+ "2071": {
+  "csm": {
+   "age": 9,
+   "v": 3,
+   "s": 0,
+   "l": 1,
+   "d": 4,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1,
+  "held": true
  }
 }
