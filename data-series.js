@@ -247,4 +247,6 @@ const MOVIE_PREREQUISITES = Object.freeze({
   2026: 2025, // Sofia the First: The Curse of Princess Ivy (2014) <- Sofia the First: Once Upon a Princess (2012)
   2059: 1006, // The Angry Birds Movie 3 (2026) <- The Angry Birds Movie 2 (2019)
   2061: 1008, // Jumanji: Open World (2026) <- Jumanji: The Next Level (2019)
+  2066: 2065, // The Lord of the Rings: The Two Towers (2002) <- The Lord of the Rings: The Fellowship of the Ring (2001)
+  2067: 2066, // The Lord of the Rings: The Return of the King (2003) <- The Lord of the Rings: The Two Towers (2002)
 });
