@@ -2438,3 +2438,11 @@ Not added: A Merry Christmas Wish (a 2022 TV romance, skipped before) and Fraggl
 Nine Common Sense Media requests and six Wikipedia and Wikimedia requests. tokim25 approved going past the day's limit again for this run. Wikipedia and Wikimedia answered normally, so poster backfill can resume.
 
 Co-authored with Claude.
+
+**2026-12-25: poster backfill from TMDB.** Added 496 posters, taking the catalog from 1,535 to 2,031 of 2,044. Titles were matched through TMDB's official API using title, year and runtime. Every image was downloaded at the address the app uses and looked at before it was added.
+
+Still without a poster (13): 1251 Lindsey Vonn: In the Moment, 1281 Unleashing Hope, 1364 Inventors, 1367 JoJo Siwa D.R.E.A.M., 1485 Amazing Antoine, 1537 Barney: Celebrating Around the World, 1620 F(l)ag Football, 1665 Imba Means Sing, 1673 Jedi Junior High, 1748 One Big Ocean, 1796 Second Chances, 1946 UnBroken, 2056 Young Abraham.
+
+Six posters show another title for the same film: 1538 (A Little Inside), 1618 (Dragon Rider), 1925 (The House of Magic), 1993 (Ballerina), 2031 (Tall Tales), 2048 (Personally Yours).
+
+Co-authored with Claude.
