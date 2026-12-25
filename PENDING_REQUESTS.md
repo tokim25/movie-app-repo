@@ -2503,3 +2503,9 @@ A title with no mapped artwork now shows a small colored card with its short nam
 Eleven titles use the card today. Wikipedia refused a lookup for them (HTTP 429), so the pause is back on. A web search found Wikipedia articles for 1281 Unleashing Hope and 2056 Young Abraham, and those two will be checked after midnight UTC. Apple's artwork was ruled out because its developer documentation asks for a store badge beside it.
 
 Co-authored with Claude.
+
+2026-12-25: Added the poster for 2056 Young Abraham from Wikipedia, which makes 2,042 of 2,052.
+
+tokim25 approved clearing the pause for this lookup. It took three requests with no blocks. The article for 1281 Unleashing Hope has no poster, and no article turned up for the other nine titles, so those ten keep their title cards.
+
+Co-authored with Claude.

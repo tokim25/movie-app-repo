@@ -2048,4 +2048,5 @@ const MOVIE_POSTERS = Object.freeze({
   2071: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/fQZ3sLR1Fi63NMsNRbjm9q5qODJ.jpg","w":500,"h":750,"id":17578}},
   1796: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/giA61wWIJvafQtwdHOjiFh0EE7b.jpg","w":500,"h":750,"id":63872}},
   1946: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/y4NN0tnhWXPiRynnsqFcp9efyBk.jpg","w":500,"h":750,"id":1100775}},
+  2056: {"u":"https://upload.wikimedia.org/wikipedia/en/e/e8/Young_Abraham.jpg","w":263,"h":377,"p":"Young Abraham"},
 });
