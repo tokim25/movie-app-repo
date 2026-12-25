@@ -378,7 +378,7 @@ const MOVIE_LISTS = Object.freeze([
     name: 'Ages 5 to 6',
     copy: 'Big stories for new big kids.',
     blurb: 'Twenty-five picks rated ages 5 to 6 by Common Sense Media. Totoro, Simba and Moana are here, along with a few you may have missed.',
-    pins: [1, 282, 109, 655, 4, 22, 107, 303, 10, 943, 2, 104, 38, 120, 485, 1204, 11, 12, 1764, 30, 300, 1086, 19, 28, 1716]
+    pins: [1, 282, 109, 655, 4, 22, 865, 303, 10, 943, 2, 104, 38, 120, 485, 1204, 11, 12, 1764, 30, 300, 1086, 19, 28, 1716]
   },
   {
     id: 'ages-7-to-8',

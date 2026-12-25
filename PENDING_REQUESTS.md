@@ -2526,3 +2526,16 @@ The holds for the eight titles added earlier today (2064 to 2071) are now record
 32 Common Sense Media page requests. One returned page not found and paused the run, because a script asked for the movie address of 1062, whose review is in the TV section. The catalog link was correct. tokim25 approved clearing that pause.
 
 Co-authored with Claude.
+
+2026-12-25: Age check, batch 1. Rereading Common Sense Media pages for the 666 titles rated 8 and under that had not been read directly since November, youngest first.
+
+188 read, with no blocks and no missing pages. 14 ages were wrong:
+
+- Raised: 67 Willy Wonka & the Chocolate Factory (6 to 8), 244 Freaky Friday (2018) (6 to 8), 107 The Red Balloon (5 to 7), 40 Felix and the Hidden Treasure (6 to 7), 229 Good Luck Charlie, It's Christmas! (6 to 7), 101 Beauty and the Beast (5 to 6), 108 Snow White and the Seven Dwarfs (5 to 6), 643 An American Tail: The Mystery of the Night Monster (5 to 6) and 1043 Saving Bikini Bottom (5 to 6).
+- Lowered: 2 Finding Nemo, 3 A Bug's Life, 4 Toy Story, 19 Mary Poppins and 242 Tangled: Before Ever After (all 6 to 5).
+
+The Red Balloon no longer fits the Ages 5 to 6 list, so 865 The Great Muppet Caper takes its place. The notes for 67 and 244 quoted the old age and were updated.
+
+Two older flag sets sit one level below what the page scores would give today: 643 (violence and romance) and 863 A Charlie Brown Christmas (violence and romance). Both are legacy flags, so they were left alone.
+
+Co-authored with Claude.
