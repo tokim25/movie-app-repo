@@ -2555,3 +2555,7 @@ Lists: 14 How to Train Your Dragon, 70 The Princess Bride and 116 The Iron Giant
 tokim25 approved going past the 220-request day for this run.
 
 Co-authored with Claude.
+
+2026-12-25: 139 Under Wraps (1997). tokim25 approved removing its older content flags, which were milder than its Common Sense Media page (violence 4, romance 2, language 3, drinking 1, age 11). It is now recorded as held. The parent note and card were rewritten from the page, and it left the Spooky but not too scary list.
+
+Co-authored with Claude.
