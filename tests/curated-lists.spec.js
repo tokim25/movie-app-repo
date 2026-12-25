@@ -494,10 +494,10 @@ test('Passover centers its only poster and shows decorative placeholders beside 
 
   const rows = page.locator('#openListRows > li.row');
   await expect(rows.locator('.title')).toHaveText([
-    "Passover at Bubbe's (1998)", 'The Prince of Egypt (1998)', 'The Ten Commandments (1956)',
+    "Passover at Bubbe's (1998)", 'The Prince of Egypt (1998)', 'The Ten Commandments (1956)', 'The Ten Commandments (2007)',
   ]);
   const placeholders = rows.locator('.posterFallback');
-  await expect(placeholders).toHaveCount(2);
+  await expect(placeholders).toHaveCount(3);
   for (const placeholder of await placeholders.all()) {
     await expect(placeholder).toBeVisible();
     await expect(placeholder).toBeEmpty();
@@ -522,7 +522,7 @@ test('Passover uses TMDB for unmapped and failed Wikimedia artwork in the fan, r
   for (const poster of await fan.all()) await expect(poster).toHaveAttribute('src', tmdb);
 
   const rows = page.locator('#openListRows > li.row');
-  await expect(rows.locator('.posterZoom:enabled img')).toHaveCount(3);
+  await expect(rows.locator('.posterZoom:enabled img')).toHaveCount(4);
   await expect(rows.locator('.posterFallback')).toHaveCount(0);
   const princePoster = rows.filter({ hasText: 'The Prince of Egypt' }).locator('.posterZoom');
   const src = await princePoster.locator('img').getAttribute('src');

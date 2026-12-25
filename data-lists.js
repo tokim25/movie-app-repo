@@ -48,10 +48,10 @@ const MOVIE_LISTS = Object.freeze([
     short: 'Passover',
     name: 'Passover movies',
     copy: 'Moses, matzah and a puppet seder.',
-    blurb: 'The Exodus story for different ages, from a puppet seder to two big retellings.',
+    blurb: 'The Exodus story for different ages, from a puppet seder to three big retellings.',
     dates: [['2027-04-14', '2027-04-29'], ['2028-04-03', '2028-04-18'], ['2029-03-23', '2029-04-07'], ['2030-04-10', '2030-04-25']],
     minFit: 2,
-    pins: [1170, 500, 1171]
+    pins: [1170, 500, 1171, 1912]
   },
   {
     // Easter (Western date) moves too: two weeks before through Easter
@@ -362,6 +362,45 @@ const MOVIE_LISTS = Object.freeze([
     blurb: 'Big, hummable songs the whole family ends up singing, from Disney favorites to the classic stage musicals.',
     pins: [270, 101, 103, 300, 286, 19, 29, 30, 282, 279, 303, 11, 67, 612, 28, 615, 299, 285, 353, 1001, 1037, 385, 1201, 1206, 1215, 1216, 1229, 1242, 1246, 1268, 1271, 1278, 1303, 1344, 1351, 1368, 1369, 1383, 1404, 1420, 1441, 1443, 1462, 1475, 1495, 1525, 1527, 1528, 1532, 1545, 1568, 1627, 1630, 1638, 1648, 1650, 1653, 1676, 1685, 1697, 1703, 1713, 1728, 1771, 1782, 1783, 1794, 1805, 1807, 1831, 1832, 1916, 1944, 1952, 1979, 2020, 2054]
   },
+  // The age lists are the one exception to "never which families they suit"
+  // (tokim25, 2026-12-25). Each has 25 picks inside one CSM age range: mostly
+  // titles audiences rate highest on TMDB, plus eight lesser-known ones.
+  // They are hand-picked, so don't append new titles to them by default.
+  {
+    id: 'ages-2-to-4',
+    name: 'Ages 2 to 4',
+    copy: 'Gentle first favorites.',
+    blurb: 'Twenty-five picks rated ages 2 to 4 by Common Sense Media, from Winnie the Pooh to the Gruffalo, with a few that are easy to miss.',
+    pins: [273, 1274, 271, 1996, 1429, 264, 1229, 1131, 570, 1979, 329, 1525, 1280, 1766, 1234, 1135, 263, 1288, 2025, 332, 1136, 1190, 1278, 967, 1997]
+  },
+  {
+    id: 'ages-5-to-6',
+    name: 'Ages 5 to 6',
+    copy: 'Big stories for new big kids.',
+    blurb: 'Twenty-five picks rated ages 5 to 6 by Common Sense Media. Totoro, Simba and Moana are here, along with a few you may have missed.',
+    pins: [1, 282, 109, 655, 4, 22, 107, 303, 10, 943, 2, 104, 38, 120, 485, 1204, 11, 12, 1764, 30, 300, 1086, 19, 28, 1716]
+  },
+  {
+    id: 'ages-7-to-8',
+    name: 'Ages 7 to 8',
+    copy: 'Bigger adventures, braver heroes.',
+    blurb: 'Twenty-five picks rated ages 7 to 8 by Common Sense Media. Dragons, robots and Luke Skywalker, plus a few lesser-known films worth finding.',
+    pins: [542, 111, 14, 1050, 116, 123, 1995, 13, 829, 58, 53, 70, 2017, 489, 657, 618, 537, 113, 1277, 49, 990, 1230, 838, 54, 1223]
+  },
+  {
+    id: 'ages-9-to-10',
+    name: 'Ages 9 to 10',
+    copy: 'Big ideas and bigger laughs.',
+    blurb: 'Twenty-five picks rated ages 9 to 10 by Common Sense Media. Time machines, true stories and a baseball team in a sandlot, with a few lesser-known finds.',
+    pins: [88, 121, 133, 80, 98, 71, 2057, 465, 93, 1387, 985, 69, 1463, 114, 1207, 1196, 650, 406, 1662, 1914, 94, 1425, 1150, 1983, 1384]
+  },
+  {
+    id: 'ages-11-to-12',
+    name: 'Ages 11 to 12',
+    copy: 'For kids ready for more.',
+    blurb: 'Twenty-five picks rated ages 11 to 12 by Common Sense Media. These run longer and more intense, so check the watch notes before you press play.',
+    pins: [2065, 130, 2069, 1159, 881, 78, 1130, 413, 1164, 1351, 1222, 1020, 1694, 741, 973, 1373, 2068, 1583, 1515, 1899, 826, 1947, 472, 2070, 1675]
+  },
   {
     id: 'my-first-movie',
     name: 'My first movie',
@@ -541,6 +580,7 @@ const MOVIE_LISTS = Object.freeze([
 // so they don't belong on a shelf. Every year-round list must be on exactly
 // one shelf (validate-data.mjs checks).
 const MOVIE_LIST_SHELVES = Object.freeze([
+  { id: 'by-age', name: 'Movies by age', aside: 'Top-rated picks and hidden gems', lists: ['ages-2-to-4', 'ages-5-to-6', 'ages-7-to-8', 'ages-9-to-10', 'ages-11-to-12'] },
   { id: 'movie-night-picks', name: 'Movie night picks', aside: 'Pick the kind of night you want', lists: ['under-90-minutes', 'overlooked-favorites', 'big-screen-night', 'big-feelings', 'mystery-night'] },
   { id: 'family-movie-shortcuts', name: 'Family movie shortcuts', aside: 'When you know what will work tonight', lists: ['my-first-movie', 'under-an-hour', 'almost-no-talking', 'start-a-movie-series'] },
   { id: 'story-time', name: 'Story time', aside: 'Books, puppets and songs', lists: ['read-the-book-first', 'studio-ghibli', 'made-by-hand', 'sing-along-musicals'] },
@@ -555,6 +595,11 @@ const MOVIE_LIST_SHELVES = Object.freeze([
 // One small two-tone icon per list (32x32, currentColor plus var(--icon-tint)),
 // drawn for this app. Shown on the Shelf tile and the Tonight season card.
 const LIST_ICONS = Object.freeze({
+  'ages-2-to-4': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="16" width="12" height="12" rx="2" fill="var(--icon-1)" stroke="currentColor"/><rect x="16" y="16" width="12" height="12" rx="2" fill="var(--icon-2)" stroke="currentColor"/><rect x="10" y="4" width="12" height="12" rx="2" fill="var(--icon-3)" stroke="currentColor"/></g></svg>',
+  'ages-5-to-6': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3.5c5 0 8.5 3.8 8.5 8.6 0 5-4.3 9.4-8.5 9.4s-8.5-4.4-8.5-9.4c0-4.8 3.5-8.6 8.5-8.6z" fill="var(--icon-1)" stroke="currentColor"/><path d="m14 24.5 2-3 2 3z" fill="var(--icon-2)" stroke="currentColor"/><path d="M16 24.5c0 2-2.5 2-2.5 4" fill="none" stroke="currentColor"/></g></svg>',
+  'ages-7-to-8': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3.5 27 12 15.5 23.5 8 12z" fill="var(--icon-1)" stroke="currentColor"/><path d="M17 3.5 15.5 23.5M8 12h19" fill="none" stroke="currentColor"/><path d="M15.5 23.5c-3 0-3 3-6 3s-3 2-5 2" fill="none" stroke="currentColor"/></g></svg>',
+  'ages-9-to-10': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="21" r="5" fill="var(--icon-1)" stroke="currentColor"/><circle cx="23.5" cy="21" r="5" fill="var(--icon-1)" stroke="currentColor"/><path d="M8.5 21 13 12h8l2.5 9M13 12l3.5 9H8.5m8 0L21 12l-1-3.5h3.5M11 12h3.5" fill="none" stroke="currentColor"/></g></svg>',
+  'ages-11-to-12': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12" fill="var(--icon-1)" stroke="currentColor"/><path d="m21.5 10.5-3.5 7.5-7.5 3.5L14 14z" fill="var(--icon-2)" stroke="currentColor"/></g></svg>',
   'my-first-movie': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="7" width="25" height="18" rx="3" fill="var(--icon-1)" stroke="currentColor"/><path d="m16 10 1.5 4.1 4.5.1-3.6 2.8 1.3 4.2-3.7-2.6-3.7 2.6 1.3-4.2L10 14.2l4.5-.1z" fill="var(--icon-2)" stroke="currentColor"/></g></svg>',
   'under-an-hour': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5h16M8 27h16M10 5c0 6 1.5 8.8 6 11-4.5 2.2-6 5-6 11m12-22c0 6-1.5 8.8-6 11 4.5 2.2 6 5 6 11" fill="var(--icon-1)" stroke="currentColor"/><path d="m12 24 4-3 4 3z" fill="var(--icon-2)" stroke="currentColor"/></g></svg>',
   'almost-no-talking': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 16S8.5 8 16 8s12.5 8 12.5 8-5 8-12.5 8S3.5 16 3.5 16z" fill="var(--icon-1)" stroke="currentColor"/><circle cx="16" cy="16" r="3.75" fill="var(--icon-2)" stroke="currentColor"/></g></svg>',

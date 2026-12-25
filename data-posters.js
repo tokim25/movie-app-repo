@@ -2046,4 +2046,6 @@ const MOVIE_POSTERS = Object.freeze({
   2069: {"u":"https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg","w":220,"h":326,"p":"Interstellar (film)","tmdb":{"u":"https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg","w":500,"h":750,"id":157336}},
   2070: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/kNOFPQrel9YFCVzI0DF8FnCEpCw.jpg","w":500,"h":750,"id":213}},
   2071: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/fQZ3sLR1Fi63NMsNRbjm9q5qODJ.jpg","w":500,"h":750,"id":17578}},
+  1796: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/giA61wWIJvafQtwdHOjiFh0EE7b.jpg","w":500,"h":750,"id":63872}},
+  1946: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/y4NN0tnhWXPiRynnsqFcp9efyBk.jpg","w":500,"h":750,"id":1100775}},
 });

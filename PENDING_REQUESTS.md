@@ -2471,3 +2471,15 @@ Seven Common Sense Media requests and 12 Wikipedia and Wikimedia requests. tokim
 The backlog has 0 unchecked candidates.
 
 Co-authored with Claude.
+
+2026-12-25: Lists by age, a Passover addition and two posters.
+
+tokim25 asked for curated lists by age range, mostly top rated with some hidden gems. Five new lists sit on a new Movies by age shelf: ages 2 to 4, 5 to 6, 7 to 8, 9 to 10 and 11 to 12. Each has 25 picks inside its Common Sense Media age range, 17 well-rated films and 8 lesser-known ones. Ratings and vote counts came from TMDB's official API on this date. Holiday films and most sequels were left out. These lists are hand-picked, so new titles should not be added to them by default.
+
+The Ten Commandments (2007), 1912, joined the Passover list. F(l)ag Football, 1620, stays in the catalog (tokim25).
+
+Posters found by a wider TMDB search: 1796 Second Chances and 1946 UnBroken. Second Chances is a 1998 film, so its year changed from 2010; AllMovie, Movieguide and TMDB all say 1998.
+
+Still without a poster (11): 1251 Lindsey Vonn: In the Moment, 1281 Unleashing Hope, 1364 Inventors, 1367 JoJo Siwa D.R.E.A.M., 1485 Amazing Antoine, 1537 Barney: Celebrating Around the World, 1620 F(l)ag Football, 1665 Imba Means Sing, 1673 Jedi Junior High, 1748 One Big Ocean, 2056 Young Abraham. TMDB lists six of these without a usable poster and has no matching entry for the others.
+
+Co-authored with Claude.
