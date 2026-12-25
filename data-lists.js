@@ -384,8 +384,8 @@ const MOVIE_LISTS = Object.freeze([
     id: 'ages-7-to-8',
     name: 'Ages 7 to 8',
     copy: 'Bigger adventures, braver heroes.',
-    blurb: 'Twenty-five picks rated ages 7 to 8 by Common Sense Media. Dragons, robots and Luke Skywalker, plus a few lesser-known films worth finding.',
-    pins: [542, 111, 14, 1050, 116, 123, 1995, 13, 829, 58, 53, 70, 2017, 489, 657, 618, 537, 113, 1277, 49, 990, 1230, 838, 54, 1223]
+    blurb: 'Twenty-five picks rated ages 7 to 8 by Common Sense Media. Robots, aliens and Luke Skywalker, plus a few lesser-known films worth finding.',
+    pins: [542, 111, 36, 1050, 302, 123, 1995, 13, 829, 58, 53, 820, 2017, 489, 657, 618, 537, 113, 1277, 49, 990, 1230, 838, 54, 1223]
   },
   {
     id: 'ages-9-to-10',
@@ -517,7 +517,7 @@ const MOVIE_LISTS = Object.freeze([
     name: 'Superheroes, kid-sized',
     copy: 'Capes and powers, without the PG-13 punch.',
     blurb: 'Superhero films rated for ages 8 and under by Common Sense Media, for kids who want heroes before the big Marvel and DC films.',
-    pins: [1192, 1427, 517, 795, 167, 302, 427, 762, 1262, 65, 417, 489, 490, 1154, 770, 1539, 1613, 1815, 1821, 1826, 1835, 2007, 2008, 2030]
+    pins: [1192, 1427, 517, 795, 167, 302, 427, 762, 1262, 65, 417, 489, 490, 1154, 770, 1539, 1613, 1815, 1821, 1826, 1835, 2008, 2030]
   },
   {
     id: 'space-and-stars',
