@@ -2539,3 +2539,19 @@ The Red Balloon no longer fits the Ages 5 to 6 list, so 865 The Great Muppet Cap
 Two older flag sets sit one level below what the page scores would give today: 643 (violence and romance) and 863 A Charlie Brown Christmas (violence and romance). Both are legacy flags, so they were left alone.
 
 Co-authored with Claude.
+
+2026-12-25: Age check, batches 2 and 3. This finishes the reread of titles rated 8 and under. All 665 Common Sense Media pages were read, with no blocks and no missing pages. 65 ages were wrong in total, counting the 14 from batch 1.
+
+Raised (29): 139 Under Wraps (7 to 11), 115 Home Alone (8 to 10), 182 Jett Jackson: The Movie (7 to 10), 188 Tru Confessions (8 to 10), 189 Get a Clue (7 to 10), 198 Pixel Perfect (7 to 10), 206 Go Figure (8 to 10), 1037 The Greatest Showman (8 to 10), 70 The Princess Bride (8 to 9), 118 Matilda (8 to 9), 225 The Suite Life Movie (7 to 9), 1034 Alexander and the Terrible, Horrible, No Good, Very Bad Day (8 to 9), 140 High School Musical (7 to 8), 152 The Cheetah Girls (7 to 8), 163 Genius (7 to 8), 170 Rip Girls (7 to 8), 173 Ready to Run (7 to 8), 183 The Jennie Project (7 to 8), 193 You Wish! (7 to 8), 194 Right on Track (7 to 8), 195 The Even Stevens Movie (7 to 8), 203 Now You See It… (7 to 8), 205 Kim Possible Movie: So the Drama (7 to 8), 207 Life Is Ruff (7 to 8), 228 Geek Charming (7 to 8), 239 Invisible Sister (7 to 8), 246 Zombies 2 (7 to 8), 251 Zombies 3 (7 to 8), 1051 Dog Gone Trouble (7 to 8).
+
+Lowered (22): 8 The Good Dinosaur (8 to 7), 41 Mighty Joe Young (8 to 7), 111 Coco (8 to 7), 197 Full-Court Miracle (8 to 7), 224 Avalon High (8 to 7), 230 Frenemies (8 to 7), 1029 Scooby-Doo 2: Monsters Unleashed (8 to 7), 14 How to Train Your Dragon (7 to 6), 110 Babe (7 to 6), 116 The Iron Giant (8 to 6), 142 Halloweentown (7 to 6), 172 Stepsister from Planet Weird (7 to 6), 175 The Other Me (7 to 6), 178 The Ultimate Christmas Present (7 to 6), 185 The Poof Point (7 to 6), 223 Den Brother (7 to 6), 245 Kim Possible (7 to 6), 1005 The Angry Birds Movie (7 to 6), 1006 The Angry Birds Movie 2 (7 to 6), 1046 Pets United (7 to 6), 32 The Boy, the Mole, the Fox and the Horse (7 to 5), 227 Phineas and Ferb the Movie: Across the 2nd Dimension (7 to 5).
+
+Eight titles are now 10+ and still carry older content flags: 115 Home Alone, 139 Under Wraps, 182 Jett Jackson: The Movie, 188 Tru Confessions, 189 Get a Clue, 198 Pixel Perfect, 206 Go Figure and 1037 The Greatest Showman. The flags were left for tokim25 to review. Under Wraps looks too mild: its page scores violence 4, language 3, romance 2 and drinking 1, and the app has 2, 1, 1 and 1.
+
+Four other older flag sets sit one level low in one category: 150 Camp Rock (violence), 962 Miracle on 34th Street (language), 974 Diary of a Wimpy Kid (violence) and 1006 The Angry Birds Movie 2 (drinking).
+
+Lists: 14 How to Train Your Dragon, 70 The Princess Bride and 116 The Iron Giant left Ages 7 to 8. 36 E.T., 302 Big Hero 6 and 820 Castle in the Sky replaced them. 2007 Phantom Boy (10+) left the superhero list for ages 8 and under. Nine parent notes that quoted an old age were updated.
+
+tokim25 approved going past the 220-request day for this run.
+
+Co-authored with Claude.
