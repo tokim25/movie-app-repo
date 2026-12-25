@@ -15,13 +15,13 @@
 // "on" is the date the CSM page was read. Titles the rule holds out (a CSM
 // score of 4+, or an age of 10+) are recorded as held and get no flags.
 //
-// Only titles in data-extra.js or data-sonyanim.js (plain JSON arrays) can be
-// written. Legacy flags are never touched.
+// Only titles in data-extra.js, data-sonyanim.js or data-dcom.js (plain JSON
+// arrays) can be written. Legacy flags are never touched.
 import fs from 'node:fs';
 import vm from 'node:vm';
 import { FLAG_RULE_VERSION, CATEGORY_SOURCES, deriveFlags, holdReason } from './flag-rule.mjs';
 
-const WRITABLE = ['data-extra.js', 'data-sonyanim.js'];
+const WRITABLE = ['data-extra.js', 'data-sonyanim.js', 'data-dcom.js'];
 const BASIS = 'data-flag-basis.json';
 
 const args = process.argv.slice(2);

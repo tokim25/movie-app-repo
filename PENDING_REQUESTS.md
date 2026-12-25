@@ -2509,3 +2509,20 @@ Co-authored with Claude.
 tokim25 approved clearing the pause for this lookup. It took three requests with no blocks. The article for 1281 Unleashing Hope has no poster, and no article turned up for the other nine titles, so those ten keep their title cards.
 
 Co-authored with Claude.
+
+2026-12-25: Content flags for the unflagged titles rated under 10.
+
+55 titles rated under 10 had no content flags, so Tonight could not suggest them for kids. Most were added between August and October and had never had a flags pass.
+
+- 28 now have flags, read from their Common Sense Media pages: 1058, 1059, 1062, 1065, 1066, 1067, 1069 to 1072, 1074, 1075, 1077, 1079 to 1086, 1088 to 1090, 1093, 1095, 1098 and 1099. Eight categories across five titles went up one level because the text describes more than the score does: 1066, 1069, 1074, 1085 and 1090.
+- 3 turned out to be rated 10+ on CSM, so the rule holds them: 1056 Home Alone 2, 1068 Little Giants and 1091 Alexander's Very Bad Road Trip.
+- 14 stay on hold with a CSM score of 4 or 5.
+- 10 have no CSM review, so the rule derives nothing: 923, 924, 930, 932, 942, 946, 949, 950, 963 and 1061.
+
+Ages corrected to match CSM's pages: 1056 (8 to 10), 1058 (7 to 8), 1059 (5 to 7), 1062 (5 to 7), 1066 (5 to 7), 1068 (8 to 10), 1075 (7 to 8), 1089 (6 to 5) and 1091 (8 to 10).
+
+The holds for the eight titles added earlier today (2064 to 2071) are now recorded too. scripts/derive-flags.mjs can now write data-dcom.js, where the two Boogedy films live.
+
+32 Common Sense Media page requests. One returned page not found and paused the run, because a script asked for the movie address of 1062, whose review is in the TV section. The catalog link was correct. tokim25 approved clearing that pause.
+
+Co-authored with Claude.
