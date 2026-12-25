@@ -2483,3 +2483,15 @@ Posters found by a wider TMDB search: 1796 Second Chances and 1946 UnBroken. Sec
 Still without a poster (11): 1251 Lindsey Vonn: In the Moment, 1281 Unleashing Hope, 1364 Inventors, 1367 JoJo Siwa D.R.E.A.M., 1485 Amazing Antoine, 1537 Barney: Celebrating Around the World, 1620 F(l)ag Football, 1665 Imba Means Sing, 1673 Jedi Junior High, 1748 One Big Ocean, 2056 Young Abraham. TMDB lists six of these without a usable poster and has no matching entry for the others.
 
 Co-authored with Claude.
+
+2026-12-25: Checked 51 years and 29 runtimes that differed from TMDB.
+
+Years. The catalog mostly uses the U.S. release year, and TMDB uses the first showing anywhere, so most of the 51 were left alone. Seven were changed because a second source agreed: 1606 Emily's First 100 Days of School (2007 to 2006), 1689 Kindness Is Contagious (2015 to 2014), 1699 Linsanity (2014 to 2013), 1739 My Little Pony: The Runaway Rainbow (2007 to 2006), 1791 Santa's Magic Toy Bag (2014 to 1983), 1809 Snow 2: Brain Freeze (2009 to 2008) and 1911 The Tale of Silyan (2026 to 2025).
+
+Runtimes. Thirteen were changed: 1639 Glory Road (106 to 118), 1723 Moneyball (126 to 133), 1736 My Little Pony: A Very Minty Christmas (66 to 44, the feature without the DVD extra), 1777 RBG (107 to 98), 1810 Snow Buddies (70 to 87), 1819 Star Trek: The Motion Picture (143 to 132, the theatrical cut), 1823 Storks (100 to 87), 1859 The Express (121 to 130), 1861 The Farthest (96 to 121), 1913 The Tiger's Apprentice (99 to 84), 1916 The Wiz Live! (121 to 111), 1943 Transformers: Rise of the Beasts (117 to 127) and 1992 Kuch Kuch Hota Hai (177 to 185).
+
+Not settled, so left as they were: the year for 1631 Garrett's Gift and 1666 Immutable, and the runtime for 1662 I Am Frankelda (104 or 114), 1714 Mickey Mouse Clubhouse: Road Rally (48 to 70), 1864 The Gold Rush (72 to 95 across versions), 1892 The Passion Live (78, or 120 with ads) and 1955 Deep Blue (83 to 91).
+
+Sources were TMDB's API and web search results quoting Wikipedia, Box Office Mojo, AllMovie, AFI and distributors. No Common Sense Media or Wikipedia requests were made.
+
+Co-authored with Claude.
