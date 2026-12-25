@@ -2559,3 +2559,15 @@ Co-authored with Claude.
 2026-12-25: 139 Under Wraps (1997). tokim25 approved removing its older content flags, which were milder than its Common Sense Media page (violence 4, romance 2, language 3, drinking 1, age 11). It is now recorded as held. The parent note and card were rewritten from the page, and it left the Spooky but not too scary list.
 
 Co-authored with Claude.
+
+2026-12-25: Age check for older titles rated 9 and up. All 347 Common Sense Media pages were read, with no blocks and no missing pages. 18 ages were wrong.
+
+Raised (7): 91 The Kid Who Would Be King (9 to 10), 100 The Water Man (9 to 10), 1039 Wicked (9 to 10), 84 He Named Me Malala (10 to 12), 1040 Wicked: For Good (10 to 11), 78 The Boy Who Harnessed the Wind (11 to 12), 82 Girl Rising (11 to 12).
+
+Lowered (11): 191 A Ring of Endless Light (9 to 8), 1031 Charlie and the Chocolate Factory (9 to 8), 33 The Secret of Kells (10 to 9), 83 Chasing Coral (10 to 9), 165 Don't Look Under the Bed (10 to 9), 168 The Color of Friendship (10 to 9), 1057 Home Alone 3 (10 to 9), 1078 Paulie (10 to 8), 1092 Cheaper by the Dozen 2 (10 to 8), 128 Napoleon Dynamite (11 to 10), 1024 Addams Family Values (13 to 12).
+
+Three of these dropped below 10 and had no content flags, so they were flagged from their pages: 1057 Home Alone 3, 1078 Paulie and 1092 Cheaper by the Dozen 2. No older flags in this group sit below what the page scores give. Seven parent notes that quoted an old age were updated.
+
+With this, every title linked to a Common Sense Media review has had its page read since November. tokim25 approved going past the 220-request day for this run.
+
+Co-authored with Claude.
