@@ -9187,7 +9187,15 @@
   "all-for-christmas",
   "jumanji-open-world",
   "the-12-dates-of-christmas-2026",
-  "holiday-ever-after-a-disney-world-wish-come-true"
+  "holiday-ever-after-a-disney-world-wish-come-true",
+  "simon-birch",
+  "the-lord-of-the-rings-the-fellowship-of-the-ring",
+  "the-lord-of-the-rings-the-two-towers",
+  "the-lord-of-the-rings-the-return-of-the-king",
+  "hunt-for-the-wilderpeople",
+  "interstellar",
+  "north-by-northwest",
+  "the-adventures-of-tintin"
  ],
  "skipped": [
   {
@@ -12021,6 +12029,134 @@
   {
    "slug": "words-on-bathroom-walls",
    "reason": "CSM age above 12. Source: https://www.commonsensemedia.org/movie-reviews/words-on-bathroom-walls"
+  },
+  {
+   "slug": "believe-in-me",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "curious-george-3-back-to-the-jungle",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "spookley-and-the-christmas-kittens",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "youre-a-good-sport-charlie-brown",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "barbie-and-the-three-musketeers",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "barney-jungle-friends",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "bugs-bunnys-easter-funnies",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "bugs-bunnys-halloween-hijinx",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "care-bears-journey-to-joke-a-lot",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "cars-toon-maters-tall-tales",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "elf-pets-a-fox-cubs-tale",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "goodnight-moon-and-other-sleepytime-tales",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "jake-and-the-never-land-pirates-battle-for-the-book",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "jake-and-the-never-land-pirates-jakes-never-land-rescue",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "little-amelie-or-the-character-of-rain",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "my-life-as-a-dog",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "my-little-pony-twinkle-wish-adventure",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "scholastic-video-collection-danny-and-the-dinosaur",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "sesame-street-kids-guide-to-life-big-bird-gets-lost",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "the-pistol-the-birth-of-a-legend",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "the-wiggles-furry-tales",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "the-wiggles-getting-strong",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "the-wiggles-wiggle-house",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "veggietales-sumo-of-the-opera",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "wallace-gromit",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "where-hope-grows",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "where-is-anne-frank",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "winnie-the-pooh-a-valentine-for-you",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "writing-with-fire",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "youre-not-elected-charlie-brown",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "yusuf-hawkins-storm-over-brooklyn",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
+  },
+  {
+   "slug": "zulu",
+   "reason": "Left out for good after review of the last holds (tokim25, 2026-12-25)."
   }
  ],
  "notes": "210 of 216 lists read (the remaining 6 are re-found from the sitemap next time, one request). Score = how many lists read so far include the title. Titles are slug-derived placeholders. The catalog filter at crawl time matched on title text only, so already-catalogued films under different spellings can still appear; check each against every data-*.js file (match on key words, not just the full title) before reading its CSM page. Many entries are adult films, documentaries or concerts; they drop out at the CSM age check. \"read\" lists titles whose CSM page was read on 11/9 and qualify; they still need Wikipedia facts, an entry and flags.",

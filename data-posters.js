@@ -2038,4 +2038,12 @@ const MOVIE_POSTERS = Object.freeze({
   2060: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/h0IsIi6QxeFfsobZHABfyP3krHV.jpg","w":500,"h":750,"id":1599329}},
   2062: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg","w":500,"h":750,"id":1600653}},
   2063: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg","w":500,"h":750,"id":1594516}},
+  2064: {"u":"https://upload.wikimedia.org/wikipedia/en/b/b2/Simon_Birch.jpg","w":260,"h":400,"p":"Simon Birch","tmdb":{"u":"https://image.tmdb.org/t/p/w500/rwUmbLDSfFyDeXrO3HxXNNN254D.jpg","w":500,"h":750,"id":22796}},
+  2065: {"u":"https://upload.wikimedia.org/wikipedia/en/f/fb/Lord_Rings_Fellowship_Ring.jpg","w":218,"h":326,"p":"The Lord of the Rings: The Fellowship of the Ring","tmdb":{"u":"https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg","w":500,"h":750,"id":120}},
+  2066: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg","w":500,"h":750,"id":121}},
+  2067: {"u":"https://upload.wikimedia.org/wikipedia/en/4/48/Lord_Rings_Return_King.jpg","w":220,"h":326,"p":"The Lord of the Rings: The Return of the King","tmdb":{"u":"https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg","w":500,"h":750,"id":122}},
+  2068: {"u":"https://upload.wikimedia.org/wikipedia/en/4/44/Hunt_for_the_Wilderpeople.png","w":265,"h":376,"p":"Hunt for the Wilderpeople","tmdb":{"u":"https://image.tmdb.org/t/p/w500/hkmz9rxgcweizXNElozGeKwmAJE.jpg","w":500,"h":750,"id":371645}},
+  2069: {"u":"https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg","w":220,"h":326,"p":"Interstellar (film)","tmdb":{"u":"https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg","w":500,"h":750,"id":157336}},
+  2070: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/kNOFPQrel9YFCVzI0DF8FnCEpCw.jpg","w":500,"h":750,"id":213}},
+  2071: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/fQZ3sLR1Fi63NMsNRbjm9q5qODJ.jpg","w":500,"h":750,"id":17578}},
 });

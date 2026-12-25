@@ -2446,3 +2446,28 @@ Still without a poster (13): 1251 Lindsey Vonn: In the Moment, 1281 Unleashing H
 Six posters show another title for the same film: 1538 (A Little Inside), 1618 (Dragon Rider), 1925 (The House of Magic), 1993 (Ballerina), 2031 (Tall Tales), 2048 (Personally Yours).
 
 Co-authored with Claude.
+
+2026-12-25: Added 8 titles, nums 2064 to 2071, and closed the backlog. tokim25 asked for every title held for violence, death or drinking, and to leave the rest out for good.
+
+- 2064 Simon Birch (1998), CSM 10+, 114 min, Hollywood Pictures. Poster verified.
+- 2065 The Lord of the Rings: The Fellowship of the Ring (2001), CSM 11+, 178 min, New Line Cinema. Poster verified.
+- 2066 The Lord of the Rings: The Two Towers (2002), CSM 11+, 179 min, New Line Cinema. Poster verified.
+- 2067 The Lord of the Rings: The Return of the King (2003), CSM 11+, 201 min, New Line Cinema. Poster verified.
+- 2068 Hunt for the Wilderpeople (2016), CSM 12+, 101 min, The Orchard. Poster verified.
+- 2069 Interstellar (2014), CSM 11+, 169 min, Paramount Pictures. Poster verified.
+- 2070 North by Northwest (1959), CSM 11+, 136 min, MGM. Poster verified.
+- 2071 The Adventures of Tintin (2011), CSM 9+, 107 min, Paramount Pictures. Poster verified.
+
+All eight stay without content flags, because each has a CSM age of 10 or higher or a category score of 4.
+
+Left out for good, from the queue (32): barbie and the three musketeers, barney jungle friends, believe in me, bugs bunnys easter funnies, bugs bunnys halloween hijinx, care bears journey to joke a lot, cars toon maters tall tales, curious george 3 back to the jungle, elf pets a fox cubs tale, goodnight moon and other sleepytime tales, jake and the never land pirates battle for the book, jake and the never land pirates jakes never land rescue, little amelie or the character of rain, my life as a dog, my little pony twinkle wish adventure, scholastic video collection danny and the dinosaur, sesame street kids guide to life big bird gets lost, spookley and the christmas kittens, the pistol the birth of a legend, the wiggles furry tales, the wiggles getting strong, the wiggles wiggle house, veggietales sumo of the opera, wallace gromit, where hope grows, where is anne frank, winnie the pooh a valentine for you, writing with fire, youre a good sport charlie brown, youre not elected charlie brown, yusuf hawkins storm over brooklyn, zulu. Titles are shown as the queue spells them.
+
+Left out for good, from new releases (3): Flavia: Girl Detective, Hershey and Ebenezer (2026). Weekly runs should not raise them again.
+
+The Fellowship of the Ring uses the 178-minute theatrical runtime from Wikipedia. CSM's 208 minutes looks like the extended cut. North by Northwest uses Wikipedia's 136 minutes; CSM lists 131. The Adventures of Tintin is credited to Paramount Pictures, its U.S. distributor; CSM lists Columbia Pictures.
+
+Seven Common Sense Media requests and 12 Wikipedia and Wikimedia requests. tokim25 approved clearing the pause for this run. Wikipedia returned HTTP 429 again after six titles, so requests stopped and the pause is back on until the next UTC day.
+
+The backlog has 0 unchecked candidates.
+
+Co-authored with Claude.
