@@ -25,6 +25,18 @@
   "rule": 1,
   "held": true
  },
+ "1057": {
+  "csm": {
+   "v": 3,
+   "s": 2,
+   "l": 2,
+   "d": 2,
+   "age": 9,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1
+ },
  "1058": {
   "csm": {
    "v": 3,
@@ -232,6 +244,25 @@
   },
   "rule": 1
  },
+ "1078": {
+  "csm": {
+   "v": 2,
+   "s": 0,
+   "l": 1,
+   "d": 1,
+   "age": 8,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "young Marie is torn from Paulie against her will while crying and calling for him",
+    "why": "CSM scores 2 but describes a rooftop fall, a bird in agony and an abandoned, trapped bird on screen."
+   }
+  }
+ },
  "1079": {
   "csm": {
    "v": 1,
@@ -400,6 +431,30 @@
   },
   "rule": 1,
   "held": true
+ },
+ "1092": {
+  "csm": {
+   "v": 0,
+   "s": 3,
+   "l": 0,
+   "d": 0,
+   "age": 8,
+   "src": "page",
+   "on": "2026-12-25"
+  },
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "leaning harder into slapstick roughhousing",
+    "why": "CSM scores 0 but its text describes fireworks explosions, rough play and a hard fall on screen."
+   },
+   "language": {
+    "kind": "depicted",
+    "quote": "homophobic-tinged joking, and mild profanity",
+    "why": "CSM scores 0 but its text notes mild language."
+   }
+  }
  },
  "1093": {
   "csm": {
