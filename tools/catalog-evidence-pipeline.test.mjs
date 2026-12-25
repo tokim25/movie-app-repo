@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
-import { git, pendingQueue, readEvidence, readJson, repoRoot, writeEvidence, writeJson } from './catalog-evidence.mjs';
+import { git, readEvidence, readJson, repoRoot, writeEvidence, writeJson } from './catalog-evidence.mjs';
 import { extractWikipediaFilm, hasVerifiedImageHeaders } from './enrich-catalog-candidates.mjs';
 
 const slug = 'tiny-sky-catalog-fixture';
@@ -31,6 +31,26 @@ function tool(script, args, env = process.env) {
 function passed(result) {
   assert.equal(result.status, 0, `${result.stdout}\n${result.stderr}`);
   return JSON.parse(result.stdout.trim());
+}
+
+// A dangling commit whose queue holds one unchecked fixture title, so the test
+// doesn't depend on the real backlog having anything left in it.
+function revisionWithBacklogEntry(directory, backlogSlug) {
+  const queueFile = 'tools/csm-sweep-queue.json';
+  const queue = JSON.parse(git('show', `HEAD:${queueFile}`));
+  queue.candidates.push({ slug: backlogSlug, title, score: 0 });
+  const identity = { NAME: 'Catalog fixture', EMAIL: 'fixture@example.invalid' };
+  const env = { ...process.env, GIT_INDEX_FILE: path.join(directory, 'index') };
+  for (const role of ['AUTHOR', 'COMMITTER']) for (const [key, value] of Object.entries(identity)) env[`GIT_${role}_${key}`] = value;
+  const run = (args, input) => {
+    const result = spawnSync('git', args, { cwd: repoRoot, env, input, encoding: 'utf8' });
+    assert.equal(result.status, 0, result.stderr);
+    return result.stdout.trim();
+  };
+  run(['read-tree', 'HEAD']);
+  const blob = run(['hash-object', '-w', '--stdin'], JSON.stringify(queue));
+  run(['update-index', '--cacheinfo', `100644,${blob},${queueFile}`]);
+  return run(['commit-tree', run(['write-tree']), '-p', 'HEAD', '-m', 'Catalog backlog fixture']);
 }
 
 test('Wikipedia extraction confirms film identity and checks final image response headers', () => {
@@ -169,9 +189,8 @@ ${tmdbPoster.u}
 
 test('a backlog selection produces a reviewed manifest without a new-release scan', t => {
   const directory = fixture(t);
-  const revision = git('rev-parse', 'HEAD');
-  const queue = pendingQueue(JSON.parse(git('show', `${revision}:tools/csm-sweep-queue.json`)));
-  const [backlogSlug] = queue.unchecked.keys();
+  const backlogSlug = `${slug}-backlog`;
+  const revision = revisionWithBacklogEntry(directory, backlogSlug);
   const cache = path.join(directory, 'cache');
   const selection = path.join(directory, 'selection.json');
   const packet = path.join(directory, 'packet.json');
@@ -186,7 +205,7 @@ test('a backlog selection produces a reviewed manifest without a new-release sca
   writeEvidence(cache, backlogSlug, 'wikipedia', {
     status: 'complete', pageTitle: title, year: 2006, runtimeMinutes: 97, studios: ['Netflix']
   });
-  const editorial = ['--ref', 'HEAD', '--cache', cache, '--selection', selection];
+  const editorial = ['--ref', revision, '--cache', cache, '--selection', selection];
   const pack = ['pack', ...editorial, '--output', packet];
 
   writeJson(selection, { ...baseSelection, releaseScan: { checkedAt: baseSelection.date, requestsUsed: 16, note: 'Over budget.' } });
