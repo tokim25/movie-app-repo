@@ -2612,3 +2612,23 @@ Co-authored with Claude.
 2026-12-26: Four new lists, which tokim25 approved. Lunar New Year (12 titles) is seasonal and runs from a week before the new year to the Lantern Festival. Black history and civil rights (28), Spies and heists (26) and Time travel (19) are year-round and sit on existing shelves. The Black history list is year-round because February already has three lists in season, and Tonight shows at most three.
 
 Co-authored with Claude.
+
+2026-12-26: Added nine more titles, nums 2098 to 2106, from the rest of the gap check. tokim25 approved clearing the guard's block to read them and approved all nine.
+
+- 2098 The Addams Family (2019), CSM 7+, 86 min, MGM.
+- 2099 Muppets Haunted Mansion (2021), CSM 8+, 54 min, Disney.
+- 2100 Henry Danger: The Movie (2025), CSM 8+, 86 min, Nickelodeon.
+- 2101 Journey to the Center of the Earth (2008), CSM 8+, 93 min, New Line Cinema.
+- 2102 Wilding (2024), CSM 8+, 75 min, PBS.
+- 2103 Disney's A Christmas Carol (2009), CSM 9+, 96 min, Disney.
+- 2104 Peter Pan (2003), CSM 9+, 113 min, Universal Pictures.
+- 2105 Over/Under (2022), CSM 10+, 88 min, Bulldog Film Distribution.
+- 2106 Little Women (1994), CSM 11+, 115 min, Sony Pictures.
+
+Checked and left out: Remarkably Bright Creatures (14+), and The Castle of Cagliostro (13+ in search results). No Common Sense Media review turned up for Omaha, Rex: A Dinosaur's Story, Stand by Me Doraemon, The Color of Paradise, Not One Less, English Vinglish, The 7th Voyage of Sinbad, Captains Courageous, The Circus, The Shop Around the Corner, The Bishop's Wife or Scooby-Doo on Zombie Island. Still unread: Iron Boy, whose page returned a 403 twice, and The Illusionist (2010).
+
+142 Common Sense Media requests were made on 2026-12-26. The guard is blocked again after the second Iron Boy 403.
+
+Posters come from TMDB and were checked by eye. The batch builder now accepts /tv-reviews/ pages, because Common Sense Media files some TV movies and specials there.
+
+Co-authored with Claude.

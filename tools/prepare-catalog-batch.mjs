@@ -36,7 +36,7 @@ const listNames=new Map(lists.map(list=>[list.id,list.name]));
 const normalized=title=>title.normalize('NFKD').replace(/\p{M}|[’']/gu,'').toLowerCase().replace(/&/g,' and ').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const titleKey=movie=>`${normalized(movie.t)} (${movie.y})`;
 const titleKeys=new Set(catalog.map(titleKey));
-const sourceSlugs=new Set(catalog.map(movie=>/\/movie-reviews\/([a-z0-9-]+)\/?(?:[?#]|$)/.exec(movie.srcUrl??'')?.[1]).filter(Boolean));
+const sourceSlugs=new Set(catalog.map(movie=>/\/(?:movie|tv)-reviews\/([a-z0-9-]+)\/?(?:[?#]|$)/.exec(movie.srcUrl??'')?.[1]).filter(Boolean));
 const prerequisiteMovies=new Map(catalog.map(movie=>[movie.num,movie]));
 const firstNum=Math.max(...catalog.map(movie=>movie.num))+1;
 assert(catalog.length && datePattern.test(date) && Array.isArray(entries) && entries.length>0 && entries.length<=15);
@@ -52,7 +52,7 @@ const batch=entries.map((entry,index)=>{
   const y=String(entry.y);
   reserve(slug);
   const source=new URL(srcUrl);
-  const sourceSlug=/^\/movie-reviews\/([a-z0-9-]+)\/?$/.exec(source.pathname)?.[1];
+  const sourceSlug=/^\/(?:movie|tv)-reviews\/([a-z0-9-]+)\/?$/.exec(source.pathname)?.[1];
   assert(source.origin==='https://www.commonsensemedia.org'&&sourceSlug,`Missing exact CSM review for ${t}`);
   assert(!sourceSlugs.has(slug)&&!sourceSlugs.has(sourceSlug)&&!titleKeys.has(titleKey({t,y})),`Already cataloged: ${t}`);
   assert(typeof t==='string'&&t.trim()&&/^\d{4}$/.test(y)&&Array.isArray(genre)&&typeof studio==='string'&&studio.trim());
