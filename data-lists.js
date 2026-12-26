@@ -435,7 +435,7 @@ const MOVIE_LISTS = Object.freeze([
     name: 'Almost no talking',
     copy: 'Stories you can follow by watching.',
     blurb: 'The action, faces and music do most of the storytelling. Some films have a few words, songs or title cards.',
-    pins: [7, 107, 673, 665, 1429, 1230, 380, 836, 607, 1265, 1564, 1646, 1863, 1864, 1954, 2005, 2017, 2047, 2083]
+    pins: [7, 107, 673, 665, 1429, 1230, 380, 836, 607, 1265, 1564, 1646, 1863, 1864, 1954, 2005, 2017, 2047, 2083, 2107]
   },
   {
     id: 'start-a-movie-series',
@@ -449,7 +449,7 @@ const MOVIE_LISTS = Object.freeze([
     name: 'Under 90 minutes',
     copy: 'A whole movie before bedtime.',
     blurb: 'Full stories that fit a short movie night. Every film runs under 90 minutes.',
-    pins: [116, 290, 1131, 4, 7, 113, 632, 301, 389, 272, 264, 1484, 1525, 1526, 1527, 1528, 1529, 1530, 1531, 1532, 1533, 1534, 1535, 1536, 1539, 1547, 1548, 1549, 1550, 1613, 1625, 1626, 1628, 1634, 1636, 1644, 1650, 1652, 1660, 1673, 1826, 1828, 1829, 1833, 1834, 1835, 2073, 2083, 2087, 2090, 2102]
+    pins: [116, 290, 1131, 4, 7, 113, 632, 301, 389, 272, 264, 1484, 1525, 1526, 1527, 1528, 1529, 1530, 1531, 1532, 1533, 1534, 1535, 1536, 1539, 1547, 1548, 1549, 1550, 1613, 1625, 1626, 1628, 1634, 1636, 1644, 1650, 1652, 1660, 1673, 1826, 1828, 1829, 1833, 1834, 1835, 2073, 2083, 2087, 2090, 2102, 2107]
   },
   {
     id: 'overlooked-favorites',

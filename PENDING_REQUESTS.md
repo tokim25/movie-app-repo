@@ -2632,3 +2632,9 @@ Checked and left out: Remarkably Bright Creatures (14+), and The Castle of Cagli
 Posters come from TMDB and were checked by eye. The batch builder now accepts /tv-reviews/ pages, because Common Sense Media files some TV movies and specials there.
 
 Co-authored with Claude.
+
+2026-12-26: Added 2107 The Illusionist (2010), CSM 10+, 80 min, Sony Pictures Classics, which tokim25 approved. The runtime is from IMDb, because the review page says 90 and most other sources say 76 to 80. The poster is from TMDB. The age rule holds it, so it has no content flags. The parent note covers a scene where a character nearly hangs himself.
+
+Iron Boy returned a 403 a third time and has no review in search results, so it is left out. That closes the gap check. 144 Common Sense Media requests were made on 2026-12-26.
+
+Co-authored with Claude.
