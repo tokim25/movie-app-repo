@@ -137,12 +137,13 @@ This is how new titles reach the app's Lists tab, its themed shelves and the in-
 
 Current lists (`id`: what fits):
 
-- Holidays and seasons: `hanukkah`, `ramadan-eid`, `passover`, `easter`, `thanksgiving`, `christmas`, `snow-day` (snow, ice, sled dogs), `spooky-not-too-scary` (friendly Halloween), `dia-de-los-muertos`, `summer-break`, `back-to-school`, `baseball`.
+- Holidays and seasons: `hanukkah`, `lunar-new-year`, `ramadan-eid`, `passover`, `easter`, `thanksgiving`, `christmas`, `snow-day` (snow, ice, sled dogs), `spooky-not-too-scary` (friendly Halloween), `dia-de-los-muertos`, `summer-break`, `back-to-school`, `baseball`.
 - Sports: `nothing-but-net` (basketball), `the-beautiful-game` (soccer), `friday-night-football` (American football), `ice-snow-and-underdogs` (hockey, skating, skiing), `wheels-and-waves` (racing, surfing, skating), `girls-in-the-game` (girls in sports).
-- Families and neighbors: `black-joy-family-big-dreams`, `latino-families-many-stories`, `asian-families-many-stories`, `more-than-one-culture-at-home`, `families-with-pride` (LGBTQ+ families), `muslim-kids-at-the-center`, `sibling-teams`, `food-family-and-the-table`, `around-the-world`.
+- Families and neighbors: `black-joy-family-big-dreams`, `black-history` (Black Americans who made history, and the civil rights movement), `latino-families-many-stories`, `asian-families-many-stories`, `more-than-one-culture-at-home`, `families-with-pride` (LGBTQ+ families), `muslim-kids-at-the-center`, `sibling-teams`, `food-family-and-the-table`, `around-the-world`.
 - Brave and curious: `girls-lead-the-way`, `inventors-and-problem-solvers`.
 - Cheer them on: `good-teammates`, `underdogs`, `dogs`, `real-life-adventures` (true stories and nature documentaries).
 - Story time: `read-the-book-first` (based on a book), `studio-ghibli`, `made-by-hand` (stop-motion and hand-made animation), `sing-along-musicals`.
+- For the mood: `spies-and-heists`, `time-travel`.
 - Movies by age: `ages-2-to-4`, `ages-5-to-6`, `ages-7-to-8`, `ages-9-to-10`, `ages-11-to-12`. These are 25 hand-picked titles each, so don't add to them. Suggest a swap in the PR body instead.
 - From the grown-ups: `eighties` (released 1980 to 1989), `nineties` (1990 to 1999), `funny-for-grown-ups-too`, `award-winners` (Oscar for Best Animated Feature only).
 
