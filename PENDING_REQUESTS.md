@@ -2571,3 +2571,40 @@ Three of these dropped below 10 and had no content flags, so they were flagged f
 With this, every title linked to a Common Sense Media review has had its page read since November. tokim25 approved going past the 220-request day for this run.
 
 Co-authored with Claude.
+
+2026-12-26: Added 26 titles, nums 2072 to 2097. tokim25 picked them from a gap check of the catalog against Common Sense Media, Rotten Tomatoes and RogerEbert.com lists.
+
+- 2072 The Lion King 2: Simba's Pride (1998), CSM 5+, 81 min, Disney.
+- 2073 The Big Bad Fox and Other Tales (2017), CSM 5+, 83 min, StudioCanal.
+- 2074 Despicable Me 4 (2024), CSM 6+, 95 min, Illumination.
+- 2075 Rio (2011), CSM 6+, 96 min, Blue Sky Studios.
+- 2076 Rio 2 (2014), CSM 6+, 101 min, Blue Sky Studios.
+- 2077 The Parent Trap (1961), CSM 6+, 129 min, Disney.
+- 2078 Meet Me in St. Louis (1944), CSM 6+, 113 min, MGM.
+- 2079 What's Up, Doc? (1972), CSM 6+, 94 min, Warner Bros..
+- 2080 Sing (2016), CSM 7+, 108 min, Illumination.
+- 2081 The Secret Life of Pets (2016), CSM 7+, 86 min, Illumination.
+- 2082 The Secret Life of Pets 2 (2019), CSM 7+, 86 min, Illumination.
+- 2083 Winged Migration (2001), CSM 7+, 89 min, Sony Pictures Classics.
+- 2084 Maleficent (2014), CSM 8+, 97 min, Disney.
+- 2085 Leo (2023), CSM 8+, 106 min, Netflix.
+- 2086 Back to the Outback (2021), CSM 8+, 95 min, Netflix.
+- 2087 We Bare Bears: The Movie (2020), CSM 8+, 69 min, Cartoon Network.
+- 2088 Two Brothers (2004), CSM 8+, 109 min, Universal Pictures.
+- 2089 Duma (2005), CSM 8+, 100 min, Warner Bros..
+- 2090 Sgt. Stubby: An American Hero (2018), CSM 8+, 85 min, Fun Academy.
+- 2091 My Fair Lady (1964), CSM 8+, 172 min, Warner Bros..
+- 2092 The King and I (1956), CSM 8+, 133 min, 20th Century Fox.
+- 2093 Oliver! (1968), CSM 8+, 153 min, Sony Pictures.
+- 2094 The Adventures of Robin Hood (1938), CSM 8+, 102 min, Warner Bros..
+- 2095 20,000 Leagues Under the Sea (1954), CSM 9+, 127 min, Disney.
+- 2096 Dream Horse (2020), CSM 10+, 113 min, Bleecker Street.
+- 2097 Wolf Children (2012), CSM 10+, 117 min, Funimation.
+
+Every Common Sense Media page was read on 2026-12-26 (129 requests that day, including pages for titles not added here). The site returned a 403 near the end of that run, so reading stopped and the guard was left blocked. No further requests were made for this batch.
+
+Posters come from TMDB and were checked by eye. Wikipedia was not used, because the guard was blocked. Runtimes come from Common Sense Media, except The Parent Trap (129) and The Secret Life of Pets (86), which use IMDb because the review pages disagree with other sources.
+
+Watch-first links were added for the four sequels, and Maleficent: Mistress of Evil now follows Maleficent.
+
+Co-authored with Claude.

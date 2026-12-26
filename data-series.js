@@ -249,4 +249,9 @@ const MOVIE_PREREQUISITES = Object.freeze({
   2061: 1008, // Jumanji: Open World (2026) <- Jumanji: The Next Level (2019)
   2066: 2065, // The Lord of the Rings: The Two Towers (2002) <- The Lord of the Rings: The Fellowship of the Ring (2001)
   2067: 2066, // The Lord of the Rings: The Return of the King (2003) <- The Lord of the Rings: The Two Towers (2002)
+  2072: 282, // The Lion King 2: Simba's Pride (1998) <- The Lion King (1994)
+  2074: 1070, // Despicable Me 4 (2024) <- Despicable Me 3 (2017)
+  2076: 2075, // Rio 2 (2014) <- Rio (2011)
+  2082: 2081, // The Secret Life of Pets 2 (2019) <- The Secret Life of Pets (2016)
+  1708: 2084, // Maleficent: Mistress of Evil (2019) <- Maleficent (2014)
 });
