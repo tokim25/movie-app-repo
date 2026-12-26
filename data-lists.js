@@ -27,6 +27,21 @@ const MOVIE_LISTS = Object.freeze([
     pins: [1155, 1156, 617, 197]
   },
   {
+    // Lunar New Year moves with the Chinese calendar. Dates run from a week
+    // before the first day of the new year to the Lantern Festival (day 15).
+    // New year days checked 2026-12-26: 2027-02-06, 2028-01-26, 2029-02-13,
+    // 2030-02-03, 2031-01-23. Add a year each January. It sits ahead of
+    // Ramadan so its shorter window gets the first Tonight card.
+    id: 'lunar-new-year',
+    short: 'Lunar New Year',
+    name: 'Lunar New Year movies',
+    copy: 'Dragons, dumplings and family.',
+    blurb: 'A Peppa Pig film about the holiday itself, then dragons, pandas and family stories set in China or in Chinese families elsewhere.',
+    dates: [['2027-01-30', '2027-02-20'], ['2028-01-19', '2028-02-09'], ['2029-02-06', '2029-02-27'], ['2030-01-27', '2030-02-17'], ['2031-01-16', '2031-02-06']],
+    minFit: 2,
+    pins: [1760, 15, 513, 286, 51, 50, 1913, 497, 528, 1060, 211, 2001]
+  },
+  {
     // Ramadan and Eid move through the Gregorian calendar. These calculated
     // North American dates come from the Fiqh Council of North America and
     // can vary by a day with local moon sighting; checked 2026-11-16.
@@ -571,6 +586,28 @@ const MOVIE_LISTS = Object.freeze([
     copy: 'Wild horses and the kids who ride them.',
     blurb: 'Wild mustangs, racehorses and the riders who love them, plus a zebra who thinks he is one.',
     pins: [918, 669, 32, 503, 628, 1258, 173, 1085, 1080, 535, 166, 435, 1487, 1530, 1584, 1796, 1839, 1840, 1919, 1988, 2029, 2047, 2096]
+  },
+  {
+    id: 'black-history',
+    short: 'Black history',
+    name: 'Black history and civil rights',
+    copy: 'People who changed things, and how they did it.',
+    blurb: 'Black Americans who made history and stories about the fight for civil rights, from animated shorts for younger kids to films for ages 10 and up. Open a film’s watch notes first, because many show racism and violence.',
+    pins: [1870, 1200, 1753, 1418, 1282, 1991, 93, 1785, 168, 1491, 1195, 1213, 1198, 406, 1926, 1247, 1953, 1639, 1908, 1782, 2053, 2049, 1294, 1781, 1219, 1376, 1772, 1859]
+  },
+  {
+    id: 'spies-and-heists',
+    name: 'Spies and heists',
+    copy: 'Secret gadgets, stolen jewels and big plans.',
+    blurb: 'Kid spies, reformed crooks and very complicated plans, from the Bad Guys to Hitchcock for older kids.',
+    pins: [47, 122, 52, 976, 865, 956, 1535, 237, 1022, 1023, 205, 245, 487, 1070, 2079, 1097, 354, 370, 1452, 1480, 2002, 182, 1895, 1482, 2070, 2032]
+  },
+  {
+    id: 'time-travel',
+    name: 'Time travel',
+    copy: 'Time machines, wrong turns and second chances.',
+    blurb: 'Trips to the past and the future, from Mr. Peabody and Sherman to Marty McFly.',
+    pins: [524, 297, 88, 1180, 941, 185, 1753, 217, 1223, 1929, 482, 134, 379, 366, 855, 1520, 1521, 1310, 1967]
   }
 ]);
 
@@ -581,11 +618,11 @@ const MOVIE_LISTS = Object.freeze([
 // one shelf (validate-data.mjs checks).
 const MOVIE_LIST_SHELVES = Object.freeze([
   { id: 'by-age', name: 'Movies by age', aside: 'Top-rated picks and hidden gems', lists: ['ages-2-to-4', 'ages-5-to-6', 'ages-7-to-8', 'ages-9-to-10', 'ages-11-to-12'] },
-  { id: 'movie-night-picks', name: 'Movie night picks', aside: 'Pick the kind of night you want', lists: ['under-90-minutes', 'overlooked-favorites', 'big-screen-night', 'big-feelings', 'mystery-night'] },
+  { id: 'movie-night-picks', name: 'Movie night picks', aside: 'Pick the kind of night you want', lists: ['under-90-minutes', 'overlooked-favorites', 'big-screen-night', 'big-feelings', 'mystery-night', 'spies-and-heists'] },
   { id: 'family-movie-shortcuts', name: 'Family movie shortcuts', aside: 'When you know what will work tonight', lists: ['my-first-movie', 'under-an-hour', 'almost-no-talking', 'start-a-movie-series'] },
   { id: 'story-time', name: 'Story time', aside: 'Books, puppets and songs', lists: ['read-the-book-first', 'studio-ghibli', 'made-by-hand', 'sing-along-musicals'] },
-  { id: 'kids-keep-asking', name: 'They keep asking for', aside: 'Space, dinosaurs, the sea and more', lists: ['space-and-stars', 'dinosaurs', 'under-the-sea', 'robots', 'pirates-and-treasure', 'horses'] },
-  { id: 'families-and-neighbors', name: 'Families and neighbors', aside: 'Home, identity and the wider world', lists: ['muslim-kids-at-the-center', 'black-joy-family-big-dreams', 'latino-families-many-stories', 'asian-families-many-stories', 'more-than-one-culture-at-home', 'families-with-pride', 'kids-with-disabilities', 'sibling-teams', 'food-family-and-the-table', 'around-the-world'] },
+  { id: 'kids-keep-asking', name: 'They keep asking for', aside: 'Space, dinosaurs, the sea and more', lists: ['space-and-stars', 'time-travel', 'dinosaurs', 'under-the-sea', 'robots', 'pirates-and-treasure', 'horses'] },
+  { id: 'families-and-neighbors', name: 'Families and neighbors', aside: 'Home, identity and the wider world', lists: ['muslim-kids-at-the-center', 'black-joy-family-big-dreams', 'black-history', 'latino-families-many-stories', 'asian-families-many-stories', 'more-than-one-culture-at-home', 'families-with-pride', 'kids-with-disabilities', 'sibling-teams', 'food-family-and-the-table', 'around-the-world'] },
   { id: 'life-at-home', name: 'Life at home', aside: 'For the big moments families go through', lists: ['losing-someone-we-love', 'grandparents', 'adopted-and-found-families', 'when-parents-live-apart'] },
   { id: 'game-day', name: 'Game day', aside: 'Courts, fields, ice and open water', lists: ['nothing-but-net', 'the-beautiful-game', 'friday-night-football', 'ice-snow-and-underdogs', 'wheels-and-waves', 'girls-in-the-game'] },
   { id: 'brave-and-curious', name: 'Brave and curious', aside: 'Leaders, makers and bright ideas', lists: ['girls-lead-the-way', 'inventors-and-problem-solvers', 'superheroes-kid-sized', 'take-care-of-the-planet'] },
@@ -663,5 +700,9 @@ const LIST_ICONS = Object.freeze({
   'robots': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="10" width="18" height="15" rx="3" fill="var(--icon-1)" stroke="currentColor"/><path d="M16 10V5m-4 15h8M4 15v5m24-5v5" fill="none" stroke="currentColor"/><circle cx="16" cy="4" r="1.5" fill="none" stroke="currentColor"/><circle cx="12" cy="15.5" r="1.5" fill="none" stroke="currentColor"/><circle cx="20" cy="15.5" r="1.5" fill="none" stroke="currentColor"/></g></svg>',
   'pirates-and-treasure': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7l7-3 10 3 7-3v21l-7 3-10-3-7 3Z" fill="var(--icon-1)" stroke="currentColor"/><path d="m18 13 5 5m0-5-5 5M8 21c2-2 4-3 7-4" fill="none" stroke="currentColor" stroke-dasharray="0"/></g></svg>',
   'take-care-of-the-planet': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="11" fill="var(--icon-1)" stroke="currentColor"/><path d="M16 23c0-6 3-9 8-10-1 6-4 9-8 10Zm0 0c-1-4-3-6-7-7 0 4 3 6 7 7" fill="none" stroke="currentColor"/></g></svg>',
-  'horses': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 26V15a7 7 0 0 1 14 0v11h-5V15a2 2 0 0 0-4 0v11Z" fill="var(--icon-1)" stroke="currentColor"/><path d="M11 18h1m8 0h1m-10 4h1m8 0h1" fill="none" stroke="currentColor"/></g></svg>'
+  'horses': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 26V15a7 7 0 0 1 14 0v11h-5V15a2 2 0 0 0-4 0v11Z" fill="var(--icon-1)" stroke="currentColor"/><path d="M11 18h1m8 0h1m-10 4h1m8 0h1" fill="none" stroke="currentColor"/></g></svg>',
+  'lunar-new-year': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3v3" fill="none" stroke="currentColor"/><ellipse cx="16" cy="14" rx="11" ry="7.5" fill="var(--icon-1)" stroke="currentColor"/><path d="M16 6.5c-5 4-5 11 0 15 5-4 5-11 0-15z" fill="var(--icon-2)" stroke="currentColor"/><path d="M12 21.5h8M16 21.5V29m-3-5v4m6-4v4" fill="none" stroke="currentColor"/></g></svg>',
+  'black-history': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10c-3-2.5-7-3-12-3v18c5 0 9 .5 12 3 3-2.5 7-3 12-3V7c-5 0-9 .5-12 3z" fill="var(--icon-1)" stroke="currentColor"/><path d="M16 10v18" fill="none" stroke="currentColor"/><path d="m22 11.5 1.2 2.6 2.8.3-2.1 1.9.6 2.8-2.5-1.4-2.5 1.4.6-2.8-2.1-1.9 2.8-.3z" fill="var(--icon-2)" stroke="currentColor" stroke-width="1.25"/><path d="M8 13h4m-4 5h4" fill="none" stroke="currentColor"/></g></svg>',
+  'spies-and-heists': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 13 11 5.5c2-1.5 3.5.5 5 .5s3-2 5-.5L23 13z" fill="var(--icon-1)" stroke="currentColor"/><path d="M3.5 14.5c8-2 17-2 25 0" fill="none" stroke="currentColor"/><circle cx="10" cy="22" r="4.5" fill="var(--icon-2)" stroke="currentColor"/><circle cx="22" cy="22" r="4.5" fill="var(--icon-2)" stroke="currentColor"/><path d="M14.5 21.5c1-.8 2-.8 3 0" fill="none" stroke="currentColor"/></g></svg>',
+  'time-travel': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10.5A11.5 11.5 0 1 1 4.5 16" fill="var(--icon-1)" stroke="currentColor"/><path d="M5 4.5v6.5h6.5" fill="none" stroke="currentColor"/><path d="M16 9.5V16l4.5 3" fill="none" stroke="currentColor"/></g></svg>'
 });

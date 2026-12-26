@@ -702,3 +702,14 @@ for (const scheme of ['light', 'dark']) {
     });
   });
 }
+
+test('Lunar New Year leads Tonight in early February and leaves after the Lantern Festival', async ({ page }) => {
+  await startOn(page, '2027-02-08T19:00:00');
+  await watchAsAdultsOnly(page);
+  const names = await page.locator('#tonightSeasonCards .seasonCardName').allTextContents();
+  expect(names).toEqual(['Lunar New Year movies', 'Ramadan nights and Eid mornings', 'Snow day']);
+  await page.clock.setFixedTime(new Date('2027-02-21T19:00:00'));
+  await page.reload();
+  await expect(page.locator('#tonightSeasonCards .seasonCard').first()).toBeVisible();
+  await expect(page.locator('#tonightSeasonCards')).not.toContainText('Lunar New Year');
+});

@@ -2608,3 +2608,7 @@ Posters come from TMDB and were checked by eye. Wikipedia was not used, because 
 Watch-first links were added for the four sequels, and Maleficent: Mistress of Evil now follows Maleficent.
 
 Co-authored with Claude.
+
+2026-12-26: Four new lists, which tokim25 approved. Lunar New Year (12 titles) is seasonal and runs from a week before the new year to the Lantern Festival. Black history and civil rights (28), Spies and heists (26) and Time travel (19) are year-round and sit on existing shelves. The Black history list is year-round because February already has three lists in season, and Tonight shows at most three.
+
+Co-authored with Claude.
