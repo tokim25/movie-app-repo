@@ -12968,7 +12968,14 @@
    "src": "page",
    "on": "2026-12-26"
   },
-  "rule": 1
+  "rule": 1,
+  "adj": {
+   "violence": {
+    "kind": "depicted",
+    "quote": "stomps on and squeezes them, and dangles small monkeys from high places",
+    "why": "Nigel hurts and threatens other animals on screen, and he is the main threat of the film."
+   }
+  }
  },
  "2076": {
   "csm": {
