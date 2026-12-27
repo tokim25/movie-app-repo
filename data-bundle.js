@@ -1647,6 +1647,7 @@ const MOVIE_POSTERS = Object.freeze({
   1481: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/p9MPMTMZyQ4bGv9TqePvGiPcXUI.jpg","w":500,"h":750,"id":76721}},
   1482: {"u":"https://upload.wikimedia.org/wikipedia/en/b/b7/Stormbreakerposter2.jpg","w":236,"h":350,"p":"Stormbreaker (film)"},
   1484: {"u":"https://upload.wikimedia.org/wikipedia/en/7/78/Alvin_and_the_chipmunks_meet_frankenstein_vhs_cover.jpg","w":254,"h":390,"p":"Alvin and the Chipmunks Meet Frankenstein"},
+  1485: {"tmdb":{"u":"https://image.tmdb.org/t/p/w500/19aWQreyhTHnN5rfRFPPQzffVqr.jpg","w":500,"h":750,"id":1311187}},
   1486: {"u":"https://upload.wikimedia.org/wikipedia/en/d/d0/AG_Isabelle_Dances_Into_the_Spotlight_cover.jpg","w":258,"h":387,"p":"An American Girl: Isabelle Dances Into the Spotlight"},
   1488: {"u":"https://upload.wikimedia.org/wikipedia/en/b/b6/AmGirl_Melody_1963_Poster.jpg","w":260,"h":384,"p":"An American Girl Story – Melody 1963: Love Has to Win"},
   1490: {"u":"https://upload.wikimedia.org/wikipedia/en/d/de/An_Inconvenient_Sequel_Truth_to_Power_Movie_Poster.png","w":220,"h":343,"p":"An Inconvenient Sequel: Truth to Power"},
