@@ -39,7 +39,9 @@ test('movies without mapped artwork show a decorative title card beside the titl
 });
 
 test('a failed remote poster request keeps the poster slot and shows the fallback', async ({ page }) => {
+  // Toy Story has a TMDB backup, so both poster hosts have to fail.
   await page.route('https://upload.wikimedia.org/**', route => route.abort('failed'));
+  await page.route('https://image.tmdb.org/**', route => route.abort('failed'));
   await page.goto('/');
   await switchToFlatView(page);
 
