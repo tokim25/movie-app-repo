@@ -2638,3 +2638,7 @@ Co-authored with Claude.
 Iron Boy returned a 403 a third time and has no review in search results, so it is left out. That closes the gap check. 144 Common Sense Media requests were made on 2026-12-26.
 
 Co-authored with Claude.
+
+2026-12-29: Added three titles from Common Sense Media's new kids' movies list, approved by tokim25: 2108 Flavia: Girl Detective (2026), CSM 10+, 92 min, Magenta Light Studios; 2109 Hershey (2026), CSM 10+, 108 min, Angel Studios; 2110 A Merry Christmas Wish (2022), CSM 8+, 85 min, Great American Family. Posters come from TMDB and were checked by eye. The age rule holds the first two, so only A Merry Christmas Wish has content flags. Four Common Sense Media requests. No new rows in the request sheet since 2026-09-25.
+
+Co-authored with Claude.
